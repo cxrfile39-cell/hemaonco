@@ -48,7 +48,7 @@ h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.01em}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .status{font-size:12.5px;color:var(--muted);width:100%}
 .qbox{flex:1 1 140px;min-width:120px;max-width:360px}
-@media (max-width:560px){.wide{display:none}}
+@media (max-width:560px){.wide{display:none}.qbox{flex-basis:100%;max-width:none}}
 .qbox input{width:100%;font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
 .qbox input:focus{outline:none;border-color:var(--muted)}
 mark{background:color-mix(in srgb,#ffd43b 55%,transparent);color:inherit;border-radius:2px;padding:0 1px}
@@ -112,6 +112,12 @@ li.art:last-child{border-bottom:0}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13.5px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 .a2hs{margin-top:10px}
+.appseg{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.steps{margin:0;padding-left:22px;font-size:14px;line-height:1.7;display:none}
+.steps li{margin-bottom:6px}
+.steps .key{display:inline-block;min-width:22px;text-align:center;border:1px solid var(--line);border-radius:6px;padding:0 5px;background:var(--soft);font-weight:600}
+#appdlg[data-os="ios"] .steps[data-os="ios"],#appdlg[data-os="android"] .steps[data-os="android"],#appdlg[data-os="desktop"] .steps[data-os="desktop"]{display:block}
+@media (display-mode: standalone){#appbtn,.a2hs{display:none}}
 .ab{grid-column:1;margin-top:3px;font-size:12.5px}
 .ab summary{cursor:pointer;color:var(--c);font-weight:600;width:max-content;list-style:none;padding:2px 0}
 .ab summary::-webkit-details-marker{display:none}
@@ -191,6 +197,7 @@ textarea{min-height:64px;resize:vertical}
     <div class="rng" id="rng"></div>
     <div class="qbox"><input id="q" type="search" placeholder="搜尋標題、期刊、作者" autocomplete="off" enterkeyhint="search" aria-label="搜尋文章"></div>
     <div class="spacer"></div>
+    <button class="btn" id="appbtn" title="把週報加到手機主畫面，像 App 一樣打開">📱 App</button>
     <button class="btn" id="share" title="複製目前畫面的網址">🔗 分享</button>
     <button class="btn primary" id="manage">＋ 自訂<span class="wide">關鍵字</span></button>
     <div class="status" id="status"></div>
@@ -238,8 +245,36 @@ textarea{min-height:64px;resize:vertical}
 <p>期刊名稱旁的 IF 為 Clarivate Journal Citation Reports 2026 版公布的 2025 年 Journal Impact Factor，取自期刊、出版社或代理商公開的資料並經核對；尚未核對到的期刊不顯示。IF 是期刊層級的指標，不代表單篇文章的品質。</p>
 <h5>7. 限制</h5>
 <p>關鍵字比對可能納入不完全相關的文章，也可能漏掉用字不同的文章；PubMed 的文章類型標註有時較晚完成，剛收錄的文章可能先被歸在 Original；每個類別每期最多收錄 200 篇。</p>
-</details><div class="credit">製作者：JH CHIU MD ・ 協作：Claude Opus 5.5</div><div class="views" id="views"></div><div class="a2hs"><button class="btn" id="a2hs">📱 加到手機主畫面</button><div class="hint" id="a2hsTip" style="display:none;margin-top:6px"></div></div></div>
+</details><div class="credit">製作者：JH CHIU MD ・ 協作：Claude Opus 5.5</div><div class="views" id="views"></div><div class="a2hs"><button class="btn" id="a2hs">📱 加到手機主畫面</button></div></div>
 
+<div class="dlg" id="appdlg" role="dialog" aria-modal="true" aria-labelledby="appttl">
+  <div class="sheet">
+    <h3 id="appttl">📱 加到主畫面，像 App 一樣使用</h3>
+    <p class="hint" style="margin:-4px 0 12px">加好後，主畫面會出現週報的圖示，點開就是全螢幕，不會有瀏覽器的網址列。</p>
+    <div id="appInstall" style="display:none;margin-bottom:14px"><button class="btn primary" id="appInstallBtn">立即安裝</button> <span class="hint">你的瀏覽器可以直接安裝</span></div>
+    <div class="appseg" id="appseg">
+      <button class="fb" data-os="ios">iPhone／iPad</button><button class="fb" data-os="android">Android</button><button class="fb" data-os="desktop">電腦</button>
+    </div>
+    <ol class="steps" data-os="ios">
+      <li>用 <b>Safari</b> 打開這個網頁（LINE、Facebook 裡開的請先點右上角「⋯」→「用 Safari 開啟」）。</li>
+      <li>點畫面下方（iPad 在右上方）的<b>分享</b>按鈕 <span class="key">⬆︎</span>。</li>
+      <li>往下滑，點「<b>加入主畫面</b>」。看不到的話，先點「編輯動作」把它加進來。</li>
+      <li>右上角點「<b>新增</b>」，主畫面就會出現「血腫週報」圖示。</li>
+    </ol>
+    <ol class="steps" data-os="android">
+      <li>用 <b>Chrome</b> 打開這個網頁（LINE 裡開的請先點右上角「⋮」→「用預設瀏覽器開啟」）。</li>
+      <li>如果上面有「立即安裝」按鈕，直接點它就完成了。</li>
+      <li>沒有的話，點右上角 <span class="key">⋮</span> →「<b>加到主畫面</b>」或「<b>安裝應用程式</b>」。</li>
+      <li>點「<b>安裝</b>」或「<b>新增</b>」，主畫面就會出現「血腫週報」圖示。</li>
+    </ol>
+    <ol class="steps" data-os="desktop">
+      <li>用 <b>Chrome</b> 或 <b>Edge</b> 打開這個網頁。</li>
+      <li>點網址列右側的「<b>安裝</b>」圖示 <span class="key">⊕</span>，或選單 <span class="key">⋮</span> →「投放、儲存與分享」→「<b>安裝網頁為應用程式</b>」。</li>
+      <li>Mac 的 Safari：選單「檔案」→「<b>加入 Dock</b>」。</li>
+    </ol>
+    <div class="row" style="margin-top:16px"><button class="btn" id="appclose">知道了</button></div>
+  </div>
+</div>
 <div class="dlg" id="dlg">
   <div class="sheet">
     <h3>自訂關鍵字面板</h3>
@@ -612,13 +647,17 @@ async function share(){
 // ---------- add to home screen ----------
 let installEvt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;});
+function detectOS(){
+  const ua=navigator.userAgent;
+  if(/iphone|ipad|ipod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)) return "ios";
+  if(/android/i.test(ua)) return "android";
+  return "desktop";
+}
+function setOS(os){ $("#appdlg").dataset.os=os; document.querySelectorAll("#appseg .fb").forEach(b=>b.classList.toggle("on",b.dataset.os===os)); }
 function addToHome(){
-  if(installEvt){ installEvt.prompt(); installEvt.userChoice.finally(()=>{installEvt=null}); return; }
-  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
-  $("#a2hsTip").innerHTML=ios
-    ?"iPhone／iPad：用 <b>Safari</b> 打開本頁 → 點下方的「分享」按鈕 <b>⬆︎</b> → 選「<b>加入主畫面</b>」→「新增」。"
-    :"Android：用 <b>Chrome</b> 打開本頁 → 點右上角 <b>⋮</b> → 選「<b>加到主畫面</b>」或「<b>安裝應用程式</b>」。電腦版 Chrome／Edge：網址列右側的「安裝」圖示。";
-  $("#a2hsTip").style.display="block";
+  setOS(detectOS());
+  $("#appInstall").style.display=installEvt?"block":"none";
+  $("#appdlg").classList.add("on");
 }
 
 document.addEventListener("click",e=>{
@@ -645,6 +684,11 @@ let qTimer=0;
 $("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{setQ(e.target.value);NAVOPEN=false;[...expanded].forEach(k=>k[0]==="-"&&expanded.delete(k));render()},200)});
 $("#share").onclick=share;
 $("#a2hs").onclick=addToHome;
+$("#appbtn").onclick=addToHome;
+$("#appclose").onclick=()=>$("#appdlg").classList.remove("on");
+$("#appdlg").onclick=e=>{ if(e.target.id==="appdlg") $("#appdlg").classList.remove("on"); const o=e.target.closest("[data-os]"); if(o&&o.tagName==="BUTTON") setOS(o.dataset.os); };
+$("#appInstallBtn").onclick=()=>{ if(!installEvt) return; installEvt.prompt(); installEvt.userChoice.finally(()=>{installEvt=null;$("#appInstall").style.display="none";$("#appdlg").classList.remove("on")}); };
+window.addEventListener("appinstalled",()=>{installEvt=null;toast("已加到主畫面");});
 $("#prev").onclick=()=>{if(cur<ISSUES.length-1)go(cur+1)};
 $("#next").onclick=()=>{if(cur>0)go(cur-1)};
 $("#manage").onclick=()=>$("#dlg").classList.add("on");
