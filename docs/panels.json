@@ -371,5 +371,9 @@
    "key": "hemaonco"
   },
   "goatcounter": "cxrfile2"
+ },
+ "highlight": {
+  "note": "「焦點」：IF 大於等於 if_min 的期刊文章，以及指引／共識文章。",
+  "if_min": 20
  }
 }
