@@ -40,6 +40,12 @@ h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.01em}
 .btn:hover{border-color:var(--muted)}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .status{font-size:12.5px;color:var(--muted);width:100%}
+.qbox{flex:1 1 220px;min-width:180px;max-width:360px}
+.qbox input{width:100%;font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.qbox input:focus{outline:none;border-color:var(--muted)}
+mark{background:color-mix(in srgb,#ffd43b 55%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.qsum{grid-column:1/-1;font-size:13.5px;color:var(--muted);margin:-4px 0 2px}
+.qsum b{color:var(--ink)}
 .rng{display:flex;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;flex-wrap:wrap}
 .rl{font-size:12px;color:var(--muted);padding:0 6px 0 8px}
 .rb{border:0;background:none;border-radius:999px;padding:4px 10px;font-size:13px;color:var(--muted)}
@@ -163,6 +169,7 @@ textarea{min-height:64px;resize:vertical}
       <button id="next" aria-label="下一期">›</button>
     </div>
     <div class="rng" id="rng"></div>
+    <div class="qbox"><input id="q" type="search" placeholder="搜尋標題、期刊、作者（例：venetoclax）" autocomplete="off" enterkeyhint="search" aria-label="搜尋文章"></div>
     <div class="spacer"></div>
     <button class="btn primary" id="manage">＋ 自訂關鍵字</button>
     <div class="status" id="status"></div>
@@ -176,7 +183,7 @@ textarea{min-height:64px;resize:vertical}
 <div class="foot"><svg class="helix" viewBox="0 0 340 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 11 C 21 -3, 21 25, 42.5 11 S 64 -3, 85 11 S 106 25, 127.5 11 S 149 -3, 170 11 S 191 25, 212.5 11 S 234 -3, 255 11 S 276 25, 297.5 11 S 319 -3, 340 11" fill="none" stroke="var(--heme)" stroke-width="2"/><path d="M0 11 C 21 25, 21 -3, 42.5 11 S 64 25, 85 11 S 106 -3, 127.5 11 S 149 25, 170 11 S 191 -3, 212.5 11 S 234 25, 255 11 S 276 -3, 297.5 11 S 319 25, 340 11" fill="none" stroke="var(--onc)" stroke-width="2"/></svg>每週一自動出刊，收錄上一週（週一至週日，台北時間）新進入 PubMed 的文章。點標題開啟原文；勾選「保留」的文章收在「★ 保留」分頁。保留與類別勾選存在這台裝置的瀏覽器中。資料來源：<a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a>（NCBI, U.S. National Library of Medicine）。<details class="logic">
 <summary>搜尋邏輯說明</summary>
 <h5>1. 收錄期間</h5>
-<p>每週一 00:30（台北時間）出刊，收錄上一週週一至週日<b>新進入 PubMed 的文章</b>（依 PubMed 收錄日 Entry Date，而非期刊出版日）。因此線上先行發表（Epub ahead of print）的文章，會在進入 PubMed 的那一週出現；較晚被收錄的文章會出現在之後的期數。</p>
+<p>每週一早上（台北時間）自動出刊，收錄上一週週一至週日<b>新進入 PubMed 的文章</b>（依 PubMed 收錄日 Entry Date，而非期刊出版日）。因此線上先行發表（Epub ahead of print）的文章，會在進入 PubMed 的那一週出現；較晚被收錄的文章會出現在之後的期數。</p>
 <p>上方「搜尋範圍」可改選 <b>7 天、30 天、1 年、2 年</b>：以今天（台北時間）往回推算，同樣依 PubMed 收錄日，在開啟時即時向 PubMed 查詢（不經每週的週報資料），每個類別先載入最新 100 篇，可按「再載入」看更多；面板上的總篇數為 PubMed 的完整結果數，四個區塊的數量則依已載入的文章計算。</p>
 <h5>2. 搜尋的期刊</h5>
 <ul>
@@ -199,6 +206,8 @@ textarea{min-height:64px;resize:vertical}
 <p>Phase III、RCT 等標籤依 Publication Type 及標題判斷。</p>
 <h5>5. 自訂關鍵字</h5>
 <p>以逗號分隔的關鍵字任一符合即列入（比對標題或摘要），也可直接輸入 PubMed 語法；可選擇只搜上述精選期刊或全部 PubMed。</p>
+<h5>搜尋框</h5>
+<p>上方搜尋框會在<b>已勾選的類別</b>中，比對文章標題、期刊名、第一作者與標籤（多個字以空白分隔時須全部符合），並自動展開有符合文章的區塊。</p>
 <h5>6. Impact Factor</h5>
 <p>期刊名稱旁的 IF 為 Clarivate Journal Citation Reports 2026 版公布的 2025 年 Journal Impact Factor，取自期刊、出版社或代理商公開的資料並經核對；尚未核對到的期刊不顯示。IF 是期刊層級的指標，不代表單篇文章的品質。</p>
 <h5>7. 限制</h5>
@@ -229,12 +238,12 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const md=iso=>{const [y,m,d]=iso.split("-");return `${+m}/${+d}`};
 const slash=iso=>iso.replace(/-/g,"/");
-function nextUpdate(){ // next Monday 00:30 Taipei time, whatever the viewer's time zone
-  const t=new Date(Date.now()+8*36e5); // Taipei clock read through UTC fields
-  const n=new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate(),0,30));
-  n.setUTCDate(n.getUTCDate()+((8-n.getUTCDay())%7||0));
-  if(n<=t) n.setUTCDate(n.getUTCDate()+7);
-  return `${n.getUTCMonth()+1}/${n.getUTCDate()}（一）00:30`;
+function nextUpdate(){ // weekly build runs early Monday (Taipei); GitHub may start it a few hours late
+  const today=tpeToday(), d=new Date(today+"T00:00:00Z"), wd=d.getUTCDay();
+  let add=(8-wd)%7;                                   // days until Monday (0 if today is Monday)
+  if(add===0 && ISSUES[0] && ISSUES[0].issue===today) add=7;   // this Monday's issue is already out
+  d.setUTCDate(d.getUTCDate()+add);
+  return `${d.getUTCMonth()+1}/${d.getUTCDate()}（一）早上`;
 }
 function fmtGen(g){ // e.g. "2026-11-16T00:34+08:00" → 2026/11/16 (一) 00:34, shown in Taipei time
   const m=String(g).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/); if(!m) return g;
@@ -252,7 +261,7 @@ let CFG=null, ISSUES=[], cur=0, DATA={}, LIVE={};
 async function getJSON(u){const r=await fetch(u,{cache:"no-cache"}); if(!r.ok) throw new Error(r.status+" "+u); return r.json()}
 async function loadIssue(i){
   const id=ISSUES[i].issue;
-  if(!DATA[id]) DATA[id]=await getJSON(`data/issues/${id}.json`);
+  if(!DATA[id]){ DATA[id]=await getJSON(`data/issues/${id}.json`); for(const a of Object.values(DATA[id].articles)) a.iss=id; }
   return DATA[id];
 }
 
@@ -340,6 +349,15 @@ const pubmedUrl=(q,W)=>"https://pubmed.ncbi.nlm.nih.gov/?term="+encodeURICompone
 
 // ---------- render ----------
 const expanded=new Set();
+let Q="", QT=[];
+function setQ(v){Q=v.trim();QT=Q.toLowerCase().split(/\s+/).filter(Boolean)}
+function matchQ(a){ if(!QT.length) return true;
+  const h=[a.title,a.journal,a.author,(a.tags||[]).join(" ")].join(" ").toLowerCase(); return QT.every(t=>h.includes(t)); }
+function hl(text){ // escape, then highlight search terms
+  let h=esc(text); const ts=QT.filter(t=>t.length>1); if(!ts.length) return h;
+  const re=new RegExp("("+ts.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");
+  return h.replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag||txt.replace(re,"<mark>$1</mark>"));
+}
 let IFMAP=null;
 const normJ=s=>String(s||"").toLowerCase().replace(/[.\s]+/g," ").trim();
 function ifOf(j){
@@ -352,15 +370,30 @@ function artHTML(a,pid,pname){
   const jif=ifOf(a.journal);
   const meta=[a.journal&&`<b class="jn">${esc(a.journal)}</b>${jif?` <span class="if" title="Journal Impact Factor（${esc(CFG.impact_factor.edition)}）">IF ${jif.toFixed(1)}</span>`:""}`,a.date&&esc(a.date),a.author&&esc(a.author)+" et al.",(a.doi&&pm)?`<a class="pml" href="${pm}" target="_blank" rel="noopener">PubMed</a>`:""].filter(Boolean).join(" · ");
   const tags=(a.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
-  return `<li class="art"><a class="t" title="開啟原文" href="${href}" target="_blank" rel="noopener">${esc(a.title)}</a>
+  return `<li class="art"><a class="t" title="開啟原文" href="${href}" target="_blank" rel="noopener">${hl(a.title)}</a>
     <label class="keep"><input type="checkbox" data-key="${esc(key)}" data-pid="${esc(pid)}" ${P.saved[key]?"checked":""}>保留</label>
-    <div class="meta">${meta}${tags?" "+tags:""}${pid==="__saved"&&a.panelName?` · ${esc(a.panelName)}`:""}</div>${absHTML(a.abstract)}</li>`;
+    <div class="meta">${meta}${tags?" "+tags:""}${pid==="__saved"&&a.panelName?` · ${esc(a.panelName)}`:""}</div>${absHTML(a)}</li>`;
 }
-function absHTML(ab){ // 摘要：預設收合；有分段標題（BACKGROUND: …）時每段一行
-  if(!ab) return "";
-  const ps=ab.split("\n").map(l=>{const m=l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/);return m?`<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>`:`<p>${esc(l)}</p>`}).join("");
-  return `<details class="ab"><summary>摘要</summary><div class="abx">${ps}</div></details>`;
+function absBody(ab){ // 有分段標題（BACKGROUND: …）時每段一行
+  return ab.split("\n").map(l=>{const m=l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/);return m?`<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>`:`<p>${esc(l)}</p>`}).join("");
 }
+function absHTML(a){ // 摘要：預設收合；點開時才載入該期的摘要檔
+  if(a.abstract) return `<details class="ab"><summary>摘要</summary><div class="abx">${absBody(a.abstract)}</div></details>`;
+  if(!a.hasAbs||!a.iss||!a.pmid) return "";
+  const cached=ABS[a.iss]&&ABS[a.iss].data;
+  return `<details class="ab" data-abs="${esc(a.pmid)}" data-iss="${esc(a.iss)}"><summary>摘要</summary><div class="abx">${cached&&cached[a.pmid]?absBody(cached[a.pmid]):"載入中…"}</div></details>`;
+}
+const ABS={}; // issue id -> {promise, data}
+function loadAbs(iss){
+  if(!ABS[iss]){ABS[iss]={promise:getJSON(`data/abstracts/${iss}.json`).then(d=>(ABS[iss].data=d)).catch(e=>{delete ABS[iss];throw e})}}
+  return ABS[iss].promise;
+}
+document.addEventListener("toggle",e=>{
+  const d=e.target; if(!d.open||!d.matches||!d.matches("details.ab[data-abs]")) return;
+  const box=d.querySelector(".abx"); if(box.dataset.done) return;
+  loadAbs(d.dataset.iss).then(m=>{const t=m[d.dataset.abs]; box.innerHTML=t?absBody(t):"這篇沒有摘要。"; box.dataset.done="1"})
+    .catch(()=>{box.textContent="摘要載入失敗，請稍後再試。"});
+},true);
 const BLOCKS=[["orig","Original","原著研究"],["review","Review","綜論"],["meta","Meta-analysis","系統性回顧／統合分析"],["guide","Consensus／Guideline","共識與指引"]];
 function typeOf(a){
   if(a.type) return a.type;                       // set by build.py
@@ -374,7 +407,7 @@ function listHTML(pid,items,pname){
   const groups={orig:[],review:[],meta:[],guide:[]};
   items.forEach(a=>groups[typeOf(a)].push(a));
   return `<div class="blocks">`+BLOCKS.map(([k,en,zh])=>{
-    const list=groups[k], id=pid+":"+k, open=expanded.has(id)&&list.length;
+    const list=groups[k], id=pid+":"+k, open=(expanded.has(id)||(QT.length&&!expanded.has("-"+id)))&&list.length;
     return `<div class="blk ${open?"open":""} ${list.length?"":"none"}">
       <button class="bh" data-more="${esc(id)}" ${list.length?"":"disabled"} aria-expanded="${!!open}">
         <span class="bt">${en}<small>${zh}</small></span><span class="bn">${list.length}</span><span class="car">${list.length?(open?"▾":"▸"):""}</span></button>
@@ -392,19 +425,21 @@ function panelEl(p,issue){
   let body;
   if(r.status==="loading") body=`<div class="sk"></div><div class="sk"></div><div class="sk"></div>`;
   else if(r.status==="error") body=`<div class="err">${esc(r.msg)}<br><a class="btn" style="text-decoration:none" href="${pubmedUrl(p.query,W)}" target="_blank" rel="noopener">在 PubMed 開啟 ↗</a> <button class="btn" data-retry="${esc(p.id)}">重試</button></div>`;
+  else if(QT.length&&!r.items.some(matchQ)) return null;   // searching: hide panels without a match
   else if(!r.items.length) body=`<div class="empty">${W.live?"這段期間沒有符合的文章。":"這一期沒有新文章。"}</div>`;
   else{
-    body=listHTML(p.id,r.items,p.name);
+    body=listHTML(p.id,r.items.filter(matchQ),p.name);
     if(W.live&&r.total>r.items.length) body+=`<div class="lm">共 ${r.total} 篇，已載入最新 ${r.items.length} 篇（區塊數量依已載入的文章計算）<br><button class="btn" data-loadmore="${esc(p.id)}" ${r.busy?"disabled":""}>${r.busy?"載入中…":r.moreErr?"載入失敗，再試一次":`再載入 ${Math.min(PAGE,r.total-r.items.length)} 篇`}</button></div>`;
   }
-  const n=r.status==="ok"?`<span class="n">${W.live?r.total:r.items.length}</span>`:"";
+  const n=r.status==="ok"?`<span class="n">${QT.length?r.items.filter(matchQ).length+" 符合":(W.live?r.total:r.items.length)}</span>`:"";
   el.innerHTML=`<div class="ph">${ICON[p.g]||""}<h2>${esc(p.name)}</h2>${n}<a class="pm" href="${pubmedUrl(p.query,W)}" target="_blank" rel="noopener">PubMed ↗</a></div>${p.sub?`<div class="sub">${esc(p.sub)}</div>`:""}${body}`;
   return el;
 }
 function savedEl(){
   const items=Object.values(P.saved).sort((a,b)=>(b.savedAt||0)-(a.savedAt||0));
   const el=document.createElement("section"); el.className="panel"; el.style.setProperty("--c",COLORS.saved);
-  el.innerHTML=`<div class="ph"><h2>★ 我的保留</h2><span class="n">${items.length}</span></div>`+(items.length?listHTML("__saved",items):`<div class="empty">勾選任一篇文章的「保留」，它就會一直留在這裡，跨期都看得到。</div>`);
+  const shownItems=items.filter(matchQ);
+  el.innerHTML=`<div class="ph"><h2>★ 我的保留</h2><span class="n">${QT.length?shownItems.length+" 符合":items.length}</span></div>`+(items.length?(shownItems.length?listHTML("__saved",shownItems):`<div class="empty">保留的文章中沒有符合「${esc(Q)}」的。</div>`):`<div class="empty">勾選任一篇文章的「保留」，它就會一直留在這裡，跨期都看得到。</div>`);
   return el;
 }
 let issueObj=null;
@@ -422,7 +457,7 @@ function render(){
   $("#tabs").innerHTML=[["asco","ASCO",cnt("asco")],["ash","ASH",cnt("ash")],["custom","自訂",cnt("custom")],["saved","★ 保留",Object.keys(P.saved).length]]
     .map(([k,l,c])=>`<button class="tab ${P.tab===k?"on":""}" data-tab="${k}">${l}<span>${c}</span></button>`).join("");
   const all=tabAll(iss), shown=tabShown(iss);
-  $("#nav").style.display=all.length?"":"none";
+  $("#nav").style.display=all.length&&!QT.length?"":"none";   // hide the category list while searching
   $("#nav").innerHTML=`<div class="navhd">點選要顯示的類別（${shown.length}/${all.length}）<button class="lk" data-all="1">全選</button><button class="lk" data-all="0">全不選</button></div>`+
     all.map(p=>{const on=!P.hidden.includes(p.id), r=itemsFor(p,iss);
       return `<button class="chip ${on?"on":""}" data-pick="${p.id}" aria-pressed="${on}" style="--c:${COLORS[p.g]}"><b class="ck">${on?"✓":""}</b>${esc(p.name)}${r.status==="ok"?`<span class="c">${W.live?r.total:r.items.length}</span>`:""}</button>`}).join("");
@@ -431,7 +466,16 @@ function render(){
   else if(!all.length){const d=document.createElement("section");d.className="panel";d.style.setProperty("--c",COLORS.custom);
     d.innerHTML=`<div class="ph"><h2>還沒有自訂面板</h2></div><div class="empty">按右上角「＋ 自訂關鍵字」新增。</div>`;els=[d]}
   else if(!shown.length){const d=document.createElement("section");d.className="panel";d.innerHTML=`<div class="empty">還沒有勾選任何類別。點上方的類別，勾選的才會顯示在這裡。</div>`;els=[d]}
-  else els=shown.map(p=>panelEl(p,iss));
+  else{
+    els=shown.map(p=>panelEl(p,iss)).filter(Boolean);
+    if(QT.length){
+      const hits=new Set(); let cats=0;
+      shown.forEach(p=>{const r=itemsFor(p,iss); if(r.status!=="ok") return; const m=r.items.filter(matchQ); if(m.length){cats++; m.forEach(a=>hits.add(a.pmid||a.title))}});
+      const sum=document.createElement("div"); sum.className="qsum";
+      sum.innerHTML=hits.size?`搜尋「<b>${esc(Q)}</b>」：<b>${hits.size}</b> 篇，分布在 ${cats} 個類別（只搜尋已勾選的類別）`:`已勾選的類別中沒有符合「<b>${esc(Q)}</b>」的文章。`;
+      els.unshift(sum);
+    }
+  }
   $("#grid").replaceChildren(...els);
   $("#toggles").innerHTML=P.custom.length?P.custom.map(c=>`<div class="tog"><i style="background:var(--custom)"></i>${esc(c.name)}<span class="hint" style="margin:0 0 0 6px">${esc(c.query.slice(0,40))}</span><button class="x" style="margin-left:auto" data-del="${c.id}">×</button></div>`).join(""):`<div class="hint">尚無</div>`;
 }
@@ -457,11 +501,16 @@ document.addEventListener("click",e=>{
   if(t.dataset.tab){P.tab=t.dataset.tab;save();render();window.scrollTo({top:0})}
   else if(t.dataset.pick){const h=new Set(P.hidden);h.has(t.dataset.pick)?h.delete(t.dataset.pick):h.add(t.dataset.pick);P.hidden=[...h];save();render()}
   else if(t.dataset.all){const h=new Set(P.hidden);tabAll(issueObj).forEach(p=>t.dataset.all==="1"?h.delete(p.id):h.add(p.id));P.hidden=[...h];save();render()}
-  else if(t.dataset.more){const id=t.dataset.more;expanded.has(id)?expanded.delete(id):expanded.add(id);render()}
+  else if(t.dataset.more){const id=t.dataset.more;
+    if(QT.length&&!expanded.has(id)){expanded.has("-"+id)?expanded.delete("-"+id):expanded.add("-"+id)}   // auto-opened while searching
+    else expanded.has(id)?expanded.delete(id):expanded.add(id);
+    render()}
   else if(t.dataset.del){if(t.dataset.confirm!=="1"){t.dataset.confirm="1";t.textContent="確定刪除？";t.style.fontSize="12px";return}
     P.custom=P.custom.filter(c=>c.id!==t.dataset.del);save();render()}
 });
 async function go(i){cur=i;try{issueObj=await loadIssue(i);render()}catch(e){$("#banner").innerHTML=`<div>這一期的資料讀取失敗（${esc(e.message)}）。</div>`}}
+let qTimer=0;
+$("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{setQ(e.target.value);[...expanded].forEach(k=>k[0]==="-"&&expanded.delete(k));render()},200)});
 $("#prev").onclick=()=>{if(cur<ISSUES.length-1)go(cur+1)};
 $("#next").onclick=()=>{if(cur>0)go(cur-1)};
 $("#manage").onclick=()=>$("#dlg").classList.add("on");

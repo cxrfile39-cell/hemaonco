@@ -181,31 +181,44 @@ def abstracts(pmids):
     return out
 
 
-def fill_abstracts(arts):
-    """替還沒有 abstract 欄位的文章補上摘要（沒有摘要的文章存成空字串，不會重抓）。"""
-    need = [k for k, a in arts.items() if "abstract" not in a]
-    if not need:
-        return 0
-    got = abstracts(need)
+ABS_DIR = os.path.join(DOCS, "data", "abstracts")
+
+
+def store_abstracts(issue_id, arts):
+    """Abstracts live in docs/data/abstracts/<issue>.json (loaded by the page only
+    when someone opens 「摘要」), so the issue file stays small. Each article
+    keeps a "hasAbs" flag. Abstracts already stored (or embedded by older builds)
+    are reused, not fetched again. Returns how many were newly fetched."""
+    os.makedirs(ABS_DIR, exist_ok=True)
+    path = os.path.join(ABS_DIR, f"{issue_id}.json")
+    store = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    for k, a in arts.items():                      # migrate abstracts embedded in the issue file
+        if "abstract" in a:
+            store.setdefault(k, a.pop("abstract") or "")
+    need = [k for k in arts if k not in store]
+    got = abstracts(need) if need else {}
     for k in need:
-        if k in got:
-            arts[k]["abstract"] = got[k]
-    return sum(1 for k in need if k in got)
+        store[k] = got.get(k, "")                   # "" = no abstract, not fetched again
+    store = {k: v for k, v in store.items() if k in arts}
+    for k, a in arts.items():
+        a["hasAbs"] = bool(store.get(k))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(store, f, ensure_ascii=False, separators=(",", ":"))
+    return sum(1 for k in need if got.get(k))
 
 
 def backfill_issues(skip=None):
-    """舊期數補摘要。"""
+    """Older issues: move embedded abstracts out, fetch any that are missing."""
     d = os.path.join(DOCS, "data", "issues")
     for name in sorted(os.listdir(d), reverse=True) if os.path.isdir(d) else []:
         p = os.path.join(d, name)
         if not name.endswith(".json") or name == skip:
             continue
         issue = json.load(open(p, encoding="utf-8"))
-        n = fill_abstracts(issue.get("articles", {}))
-        if n:
-            with open(p, "w", encoding="utf-8") as f:
-                json.dump(issue, f, ensure_ascii=False, separators=(",", ":"))
-            print(f"  backfilled {n} abstracts in {name}")
+        n = store_abstracts(name[:-5], issue.get("articles", {}))
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(issue, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"  {name}: abstracts stored separately (+{n} fetched)")
 
 
 def main():
@@ -239,7 +252,6 @@ def main():
         sys.exit("Every search failed; not writing an issue.")
 
     arts = summaries(list(dict.fromkeys(all_ids)))
-    print(f"  abstracts: {fill_abstracts(arts)}/{len(arts)}")
     for pid, ids in lists.items():   # newest first within each panel
         lists[pid] = sorted([i for i in ids if i in arts and arts[i]["title"]],
                             key=lambda i: arts[i]["date"], reverse=True)
@@ -249,6 +261,7 @@ def main():
              "panels": lists, "failed": failed, "articles": arts,
              "custom": [{"id": p["id"], "name": p["name"], "query": p["query"]}
                         for p in panels if p["set"] == "custom"]}
+    print(f"  abstracts: +{store_abstracts(monday.isoformat(), arts)} fetched")
     os.makedirs(os.path.join(DOCS, "data", "issues"), exist_ok=True)
     with open(os.path.join(DOCS, "data", "issues", f"{monday}.json"), "w", encoding="utf-8") as f:
         json.dump(issue, f, ensure_ascii=False, separators=(",", ":"))

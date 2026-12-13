@@ -2,7 +2,7 @@ name: Weekly issue
 
 on:
   schedule:
-    - cron: "30 16 * * 0"   # Monday 00:30 Taipei (Sunday 16:30 UTC)
+    - cron: "11 17 * * 0"   # Monday 01:11 Taipei (Sunday 17:11 UTC); off the busy :00/:30 slots, GitHub may still start it late
   push:                     # also build whenever these files change (e.g. first setup)
     branches: [main]
     paths:

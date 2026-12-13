@@ -12,7 +12,7 @@
    （若你的電腦能看到隱藏資料夾，也可以在第 2 步直接把 `.github` 一起拖進去，就不用這一步。）
 4. **開啟網頁**：**Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 **main**、資料夾選 **/docs**，按 **Save**。
 5. **產生第一期**：**Actions** 分頁 → 左側 **Weekly issue** → **Run workflow**。約 2–3 分鐘後完成。
-6. 打開 `https://<你的帳號>.github.io/hemonc-weekly/` 就能看到。之後每週一 00:30（台北）會自動出新的一期。
+6. 打開 `https://<你的帳號>.github.io/hemonc-weekly/` 就能看到。之後每週一早上（台北時間）會自動出新的一期。
 
 ### 補做以前的期數
 在 **Run workflow** 的 date 欄填該週任一天（例如 `2026-11-10`），就會產生那一期。
