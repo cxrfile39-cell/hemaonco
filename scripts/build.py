@@ -307,7 +307,8 @@ def main():
                             key=lambda i: arts[i]["date"], reverse=True)
 
     try:
-        print(f"  OpenAlex journal metrics checked: {journal_metrics(arts, cfg.get('impact_factor', {}).get('values', {}))}")
+        if not cfg.get("highlight", {}).get("jcr_only"):
+            print(f"  OpenAlex journal metrics checked: {journal_metrics(arts, cfg.get('impact_factor', {}).get('values', {}))}")
     except Exception as e:
         print(f"  ! journal metrics: {e}", file=sys.stderr)
     for a in arts.values():

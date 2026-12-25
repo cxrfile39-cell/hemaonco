@@ -373,8 +373,9 @@
   "goatcounter": "cxrfile2"
  },
  "highlight": {
-  "note": "「本週焦點」與「⭐ 焦點」篩選：PubMed 文章類型為 Guideline／Practice Guideline／Consensus Development Conference，或期刊 IF ≥ if_min（有 JCR IF 用 JCR，其餘用 OpenAlex 2 年平均被引次數）。focus_show 為焦點區塊預設顯示篇數。",
-  "if_min": 10,
+  "note": "「本週焦點」與「⭐ 焦點」篩選：指引／共識（PubMed 文章類型，或標題明確寫著 guideline、consensus、recommendations、position statement），或期刊 JCR IF ≥ if_min。jcr_only 為 true 時不使用 OpenAlex。focus_show 為焦點區塊預設顯示篇數。",
+  "if_min": 50,
+  "jcr_only": true,
   "focus_show": 5
  }
 }

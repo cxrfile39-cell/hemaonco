@@ -27,6 +27,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);-w
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 header::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--heme) 0 50%,var(--onc) 50% 100%)}
+@media (max-width:700px){header{transition:transform .22s ease}header.hid{transform:translateY(-100%)}}
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top{max-width:1500px;margin:0 auto;padding:14px 18px 10px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .logo{width:34px;height:34px;flex:none;margin-right:-6px}
@@ -244,8 +245,8 @@ textarea{min-height:64px;resize:vertical}
 <h5>本週焦點</h5>
 <p>只出現在「週報」模式（7 天～2 年的即時查詢與收藏頁沒有）。符合任一條件即列入：</p>
 <ul>
-<li><b>指引／共識：</b>PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference。PubMed 的文章類型常在收錄後數週才標註，因此剛出的指引不一定立刻列入。</li>
-<li><b>高 IF 期刊：</b>IF ≥ 10。有官方 JCR IF 的期刊用 JCR 數值，其餘用 OpenAlex 的 2 年平均被引次數（文章旁標示為「≈IF」，非官方數字，僅供參考）。</li>
+<li><b>指引／共識：</b>PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；或標題明確寫著 guideline、consensus statement／recommendations、Delphi／expert consensus、position statement、recommendations（排除勘誤、回覆信、社論與評論，以及研究「指引遵從率」、以 AI 或試驗評估指引的論文）。</li>
+<li><b>頂級期刊：</b>期刊 JCR IF ≥ 50（目前為 NEJM、Lancet、JAMA、BMJ、Nat Med、Ann Oncol、Cancer Cell、Nat Rev Clin Oncol）。只採用官方 JCR 數值；沒有 JCR IF 的期刊不列入。</li>
 </ul>
 <p>指引排最前，其餘依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。只從已勾選的類別、上方篩選與搜尋結果中挑選。門檻可在 <code>docs/panels.json</code> 的 <code>highlight</code> 調整。</p>
 <h5>篩選與焦點標示</h5>
@@ -431,7 +432,19 @@ const FILTERS=[["all","全部"],["orig","Original"],["review","Review"],["meta",
 const hiIF=()=>+((CFG&&CFG.highlight&&CFG.highlight.if_min)||10);
 const isHighIF=a=>metricOf(a).v>=hiIF();
 const isGuidePT=a=>a.gl===true||(a.gl===undefined&&(a.tags||[]).some(t=>t==="Guideline"||t==="Consensus"));
-const isFocus=a=>isGuidePT(a)||isHighIF(a);
+// title clearly names a guideline / consensus / recommendations (not errata, replies, studies about guidelines)
+const GT_NOT_START=/^(erratum|errata|correction|publisher correction|author correction|corrigendum|retraction|reply|response|comment on|in reply|re:)\b/;
+const GT_NOT_ANY=/systematic review|meta-analy|randomi[sz]ed|\btrial\b|cohort|retrospective|deep learning|machine learning|chatbot|artificial intelligence/;
+const GT_NOT_CTX=/\b(adherence|concordan\w*|uptake|compliance|implementation of|deviation\w*|awareness|knowledge|discordan\w*)\b[^.]{0,50}\bguideline|guideline-(recommended|concordant|directed|based|discordant)|consensus-(trained|based|derived)/;
+const GT_YES=/\bguidelines?\b|\bposition (paper|statement)\b|\brecommendations?\b|\bconsensus (statement|recommendation|guideline|guidance|report|conference|criteria|paper|definition)s?\b|\b(expert|international|delphi|panel)\b[^.]{0,40}\bconsensus\b|\bconsensus\b[^.]{0,30}\b(of|from) (the )?(expert|international|working|task)/;
+function isGuideTitle(a){
+  const t=String(a.title||"").toLowerCase().trim();
+  if((a.tags||[]).some(x=>x==="Editorial"||x==="Comment"||x==="Letter")) return false;
+  if(GT_NOT_START.test(t)||GT_NOT_ANY.test(t)||GT_NOT_CTX.test(t)) return false;
+  return GT_YES.test(t);
+}
+const isGuide=a=>isGuidePT(a)||isGuideTitle(a);
+const isFocus=a=>isGuide(a)||isHighIF(a);
 const isNewGuide=a=>typeOf(a)==="guide"&&a.iss&&ISSUES[0]&&a.iss===ISSUES[0].issue;
 function matchF(a){ if(F==="all") return true; if(F==="hot") return isFocus(a); return typeOf(a)===F; }
 const filtering=()=>QT.length>0||F!=="all";
@@ -447,7 +460,8 @@ function hl(text){ // escape, then highlight search terms
 let IFMAP=null;
 const normJ=s=>String(s||"").toLowerCase().replace(/[.\s]+/g," ").trim();
 let JM={}; // OpenAlex 2-year mean citedness for journals without a JCR IF (data/journal_metrics.json)
-function metricOf(a){ const v=ifOf(a.journal); if(v) return {v,src:"jcr"}; const m=JM[a.journal]; return m&&m.c2y?{v:+m.c2y,src:"oa"}:{v:0,src:""}; }
+const jcrOnly=()=>!!(CFG&&CFG.highlight&&CFG.highlight.jcr_only);
+function metricOf(a){ const v=ifOf(a.journal); if(v) return {v,src:"jcr"}; if(jcrOnly()) return {v:0,src:""}; const m=JM[a.journal]; return m&&m.c2y?{v:+m.c2y,src:"oa"}:{v:0,src:""}; }
 function ifOf(j){
   if(!IFMAP){IFMAP={};const v=(CFG&&CFG.impact_factor&&CFG.impact_factor.values)||{};for(const k in v)IFMAP[normJ(k)]=+v[k]}
   return IFMAP[normJ(j)]||0;
@@ -456,7 +470,7 @@ function artHTML(a,pid,pname){
   const key=a.pmid||a.doi||a.title, pm=a.pmid?`https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`:"";
   const href=a.doi?`https://doi.org/${a.doi}`:(pm||"#");
   const jif=ifOf(a.journal);
-  const meta=[a.journal&&`<b class="jn">${esc(a.journal)}</b>${jif?` <span class="if" title="Journal Impact Factor（${esc(CFG.impact_factor.edition)}）">IF ${jif.toFixed(1)}</span>`:(JM[a.journal]&&JM[a.journal].c2y?` <span class="if oa" title="OpenAlex 2 年平均被引次數（非官方 IF，供參考）">≈IF ${(+JM[a.journal].c2y).toFixed(1)}</span>`:"")}`,a.date&&esc(a.date),a.author&&esc(a.author)+" et al.",(a.doi&&pm)?`<a class="pml" href="${pm}" target="_blank" rel="noopener">PubMed</a>`:""].filter(Boolean).join(" · ");
+  const meta=[a.journal&&`<b class="jn">${esc(a.journal)}</b>${jif?` <span class="if" title="Journal Impact Factor（${esc(CFG.impact_factor.edition)}）">IF ${jif.toFixed(1)}</span>`:(!jcrOnly()&&JM[a.journal]&&JM[a.journal].c2y?` <span class="if oa" title="OpenAlex 2 年平均被引次數（非官方 IF，供參考）">≈IF ${(+JM[a.journal].c2y).toFixed(1)}</span>`:"")}`,a.date&&esc(a.date),a.author&&esc(a.author)+" et al.",(a.doi&&pm)?`<a class="pml" href="${pm}" target="_blank" rel="noopener">PubMed</a>`:""].filter(Boolean).join(" · ");
   const tags=(isHighIF(a)?`<span class="hot" title="IF ≥ ${hiIF()}">高 IF</span> `:"")+(isNewGuide(a)?`<span class="newg">🆕 新指引</span> `:"")+(a.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
   return `<li class="art"><a class="t" title="開啟原文" href="${href}" target="_blank" rel="noopener">${hl(a.title)}</a>
     <button class="star ${P.saved[key]?"on":""}" data-star="${esc(key)}" data-pid="${esc(pid)}" aria-pressed="${!!P.saved[key]}" title="${P.saved[key]?"取消收藏":"收藏"}">${P.saved[key]?"★":"☆"}</button>
@@ -529,13 +543,13 @@ function focusEl(shown,iss){ // 本週焦點: guidelines first, then by IF (JCR,
   const seen=new Map();
   shown.forEach(p=>{const r=itemsFor(p,iss); if(r.status!=="ok") return;
     r.items.forEach(a=>{const k=a.pmid||a.title; if(!seen.has(k)&&pass(a)&&isFocus(a)) seen.set(k,{a,pid:p.id,pname:p.name})})});
-  const list=[...seen.values()].sort((x,y)=>(isGuidePT(y.a)-isGuidePT(x.a))||(metricOf(y.a).v-metricOf(x.a).v)||String(y.a.date).localeCompare(String(x.a.date)));
+  const list=[...seen.values()].sort((x,y)=>(isGuide(y.a)-isGuide(x.a))||(metricOf(y.a).v-metricOf(x.a).v)||String(y.a.date).localeCompare(String(x.a.date)));
   if(!list.length) return null;
   const n=+((CFG.highlight&&CFG.highlight.focus_show)||5), showN=FOCUSALL?list.length:Math.min(n,list.length);
   const el=document.createElement("section"); el.className="panel focus"; el.id="p-focus"; el.style.setProperty("--c","#e8590c");
-  const g=list.filter(x=>isGuidePT(x.a)).length;
+  const g=list.filter(x=>isGuide(x.a)).length;
   el.innerHTML=`<div class="ph"><h2>⭐ 本週焦點</h2><span class="n">${list.length}</span><button class="ris" data-ris="__focus" title="匯出焦點文章（RIS）">📥 RIS</button></div>
-    <div class="fnote">指引／共識 ${g} 篇（排最前），其餘為 IF ≥ ${hiIF()} 期刊的文章，依 IF 由高到低；只從已勾選的類別${QT.length?"與搜尋結果":""}${F!=="all"?"與篩選":""}中挑選。</div>
+    <div class="fnote">指引／共識 ${g} 篇（排最前），其餘為 JCR IF ≥ ${hiIF()} 期刊的文章，依 IF 由高到低；只從已勾選的類別${QT.length?"與搜尋結果":""}${F!=="all"?"與篩選":""}中挑選。</div>
     <ul>${list.slice(0,showN).map(x=>artHTML(x.a,x.pid,x.pname)).join("")}</ul>
     ${list.length>n?`<button class="more" data-focusall="1">${FOCUSALL?"收合":`顯示全部 ${list.length} 篇`}</button>`:""}`;
   FOCUSLIST=list.map(x=>x.a);
@@ -565,7 +579,7 @@ function render(){
     .map(([k,l,c])=>`<button class="tab ${P.tab===k?"on":""}" data-tab="${k}">${l}<span>${c}</span></button>`).join("");
   const all=tabAll(iss), shown=tabShown(iss);
   $("#nav").style.display=all.length?"":"none";
-  $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="指引／共識（PubMed 文章類型），以及 IF ≥ ${hiIF()} 的期刊"`:""}>${l}</button>`).join("");
+  $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="指引／共識，以及 JCR IF ≥ ${hiIF()} 的期刊"`:""}>${l}</button>`).join("");
   if(filtering()&&!NAVOPEN){ // searching / filtering: fold the category list into one line
     $("#nav").innerHTML=`<div class="navhd">類別：已勾選 ${shown.length}/${all.length} <button class="lk" data-navopen="1">展開類別清單</button></div>`;
   } else
@@ -730,6 +744,14 @@ $("#next").onclick=()=>{if(cur>0)go(cur-1)};
 $("#manage").onclick=()=>$("#dlg").classList.add("on");
 $("#close").onclick=()=>$("#dlg").classList.remove("on");
 $("#dlg").onclick=e=>{if(e.target.id==="dlg")$("#dlg").classList.remove("on")};
+// phones: hide the top bar while scrolling down, show it again when scrolling up
+(()=>{let lastY=scrollY,ticking=false;
+  addEventListener("scroll",()=>{ if(ticking) return; ticking=true; requestAnimationFrame(()=>{
+    const y=scrollY, h=document.querySelector("header"), small=innerWidth<=700;
+    if(!small||y<h.offsetHeight||y<lastY-4) h.classList.remove("hid");
+    else if(y>lastY+4&&!document.activeElement.matches("#q")) h.classList.add("hid");
+    lastY=y; ticking=false; }); },{passive:true});
+})();
 $("#totop").onclick=()=>$("#nav").scrollIntoView({behavior:"smooth"});
 window.addEventListener("scroll",()=>{const n=$("#nav");$("#totop").classList.toggle("on",n.offsetHeight>0&&n.getBoundingClientRect().bottom<0)},{passive:true});
 $("#addForm").onsubmit=e=>{
