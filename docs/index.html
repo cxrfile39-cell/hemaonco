@@ -81,6 +81,24 @@ mark{background:color-mix(in srgb,#ffd43b 55%,transparent);color:inherit;border-
 .totop.on{display:block}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px;font-size:12.5px;text-align:left;line-height:1.35}
 .chip:hover{border-color:var(--c)}
+.dd{width:100%}
+.dd summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;font-size:14px}
+.dd summary::-webkit-details-marker{display:none}
+.dd .ddl{color:var(--muted);font-size:12.5px;flex:none}
+.dd .ddv{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.dd .ddn{flex:none;font-size:12px;color:var(--muted);background:var(--soft);border-radius:999px;padding:1px 8px}
+.dd .car{flex:none;color:var(--muted);transition:transform .15s}
+.dd[open] .car{transform:rotate(180deg)}
+.dd[open] summary{border-radius:10px 10px 0 0}
+.ddbody{border:1px solid var(--line);border-top:0;background:var(--card);border-radius:0 0 10px 10px;max-height:60vh;overflow:auto}
+.ddact{display:flex;gap:16px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--soft);position:sticky;top:0;background:var(--card);z-index:1}
+.ddi{display:flex;align-items:center;gap:2px;width:100%;border:0;border-bottom:1px solid var(--soft);background:none;text-align:left;padding:11px 12px;font-size:14px;line-height:1.35}
+.ddi:last-child{border-bottom:0}
+.ddi .ddt{flex:1}
+.ddi:not(.on){color:var(--muted)}
+.ddi .ck{display:inline-flex;align-items:center;justify-content:center;flex:none;width:18px;height:18px;border-radius:4px;border:1.5px solid var(--c);margin-right:8px;font-size:12px;color:#fff}
+.ddi.on .ck{background:var(--c)}
+.ddi .c{color:var(--muted);font-size:12px;margin-left:6px}
 .chip .ck{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:4px;border:1.5px solid var(--c);margin-right:6px;vertical-align:-2px;font-size:11px;color:#fff}
 .chip.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 10%,var(--card))}
 .chip.on .ck{background:var(--c)}
@@ -438,7 +456,8 @@ const pubmedUrl=(q,W)=>"https://pubmed.ncbi.nlm.nih.gov/?term="+encodeURICompone
 
 // ---------- render ----------
 const expanded=new Set();
-let Q="", QT=[], F="all", OV=null, NAVOPEN=false; // OV: category selection opened from a shared link
+let Q="", QT=[], F="all", OV=null, NAVOPEN=false, DDOPEN=false;
+const isSmall=()=>innerWidth<=700; // OV: category selection opened from a shared link
 const FILTERS=[["all","全部"],["orig","Original"],["review","Review"],["meta","Meta-analysis"],["guide","Guideline"],["hot","⭐ 焦點"]];
 const hiIF=()=>+((CFG&&CFG.highlight&&CFG.highlight.if_min)||10);
 const isHighIF=a=>metricOf(a).v>=hiIF();
@@ -591,7 +610,14 @@ function render(){
   const all=tabAll(iss), shown=tabShown(iss);
   $("#nav").style.display=all.length?"":"none";
   $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="指引／共識，以及 JCR IF ≥ ${hiIF()} 的期刊"`:""}>${l}</button>`).join("");
-  if(filtering()&&!NAVOPEN){ // searching / filtering: fold the category list into one line
+  if(isSmall()){ // phones: categories as a dropdown with checkboxes
+    const names=shown.map(p=>{const m=p.name.match(/\(([^)]{2,12})\)\s*$/); return m?m[1]:p.name.replace(/^\d00s:\s*/,"").replace(/\s+—.*$/,"")});
+    const label=shown.length===all.length?"全部類別":shown.length===0?"未選任何類別":names.length<=2?names.join("、"):`${names.slice(0,2).join("、")} 等`;
+    $("#nav").innerHTML=`<details class="dd" id="dd" ${DDOPEN?"open":""}><summary><span class="ddl">類別</span><span class="ddv">${esc(label)}</span><span class="ddn">${shown.length}/${all.length}</span><span class="car">▾</span></summary>
+      <div class="ddbody"><div class="ddact"><button class="lk" data-all="1">全選</button><button class="lk" data-all="0">全不選</button><button class="lk" data-ddclose="1" style="margin-left:auto">完成</button></div>`+
+      all.map(p=>{const on=isOn(p.id), r=itemsFor(p,iss);
+        return `<button class="ddi ${on?"on":""}" data-pick="${p.id}" aria-pressed="${on}" style="--c:${COLORS[p.g]}"><b class="ck">${on?"✓":""}</b><span class="ddt">${esc(p.name)}</span>${r.status==="ok"?`<span class="c">${W.live?r.total:r.items.length}</span>`:""}</button>`}).join("")+`</div></details>`;
+  } else if(filtering()&&!NAVOPEN){ // searching / filtering: fold the category list into one line
     $("#nav").innerHTML=`<div class="navhd">類別：已勾選 ${shown.length}/${all.length} <button class="lk" data-navopen="1">展開類別清單</button></div>`;
   } else
   $("#nav").innerHTML=`<div class="navhd">點選要顯示的類別（${shown.length}/${all.length}）<button class="lk" data-all="1">全選</button><button class="lk" data-all="0">全不選</button></div>`+
@@ -721,9 +747,10 @@ function addToHome(){
 }
 
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-tab],[data-pick],[data-all],[data-more],[data-del],[data-range],[data-loadmore],[data-retry],[data-star],[data-f],[data-ris],[data-navopen],[data-focusall]"); if(!t) return;
+  const t=e.target.closest("[data-tab],[data-pick],[data-all],[data-more],[data-del],[data-range],[data-loadmore],[data-retry],[data-star],[data-f],[data-ris],[data-navopen],[data-focusall],[data-ddclose]"); if(!t) return;
   if(t.dataset.star){toggleStar(t.dataset.star,t.dataset.pid);return}
   if(t.dataset.navopen){NAVOPEN=true;render();return}
+  if(t.dataset.ddclose){DDOPEN=false;const d=$("#dd"); if(d) d.open=false; return}
   if(t.dataset.focusall){FOCUSALL=!FOCUSALL;render();return}
   if(t.dataset.f){F=t.dataset.f;NAVOPEN=false;[...expanded].forEach(k=>k[0]==="-"&&expanded.delete(k));render();return}
   if(t.dataset.ris){const [items,label]=risFor(t.dataset.ris);downloadRIS(items,label);return}
@@ -772,6 +799,8 @@ $("#dlg").onclick=e=>{if(e.target.id==="dlg")$("#dlg").classList.remove("on")};
     lastY=y; ticking=false; }); },{passive:true});
   pad();
 })();
+document.addEventListener("toggle",e=>{ if(e.target.id==="dd") DDOPEN=e.target.open; },true);
+(()=>{let was=isSmall(); addEventListener("resize",()=>{ if(isSmall()!==was){ was=isSmall(); if(issueObj) render(); } });})();
 $("#totop").onclick=()=>$("#nav").scrollIntoView({behavior:"smooth"});
 window.addEventListener("scroll",()=>{const n=$("#nav");$("#totop").classList.toggle("on",n.offsetHeight>0&&n.getBoundingClientRect().bottom<0)},{passive:true});
 $("#addForm").onsubmit=e=>{
