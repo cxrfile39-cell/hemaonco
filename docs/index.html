@@ -27,7 +27,18 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);-w
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 header::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--heme) 0 50%,var(--onc) 50% 100%)}
-@media (max-width:700px){header{transition:transform .22s ease}header.hid{transform:translateY(-100%)}}
+/* phones: fixed top bar (space reserved under it, so nothing jumps). Full at the very top,
+   slides away while scrolling down, and comes back as one line (title + tabs) when scrolling up. */
+@media (max-width:700px){
+  header{position:fixed!important;left:0;right:0;top:0;transition:transform .22s ease}
+  header.hid{transform:translateY(-100%)}
+  header.mini .week,header.mini .rng,header.mini .qbox,header.mini .spacer,header.mini #appbtn,header.mini #share,header.mini #manage,header.mini .status{display:none}
+  header.mini .top{padding-top:8px;padding-bottom:4px}
+  header.mini h1{font-size:17px}
+  header.mini .logo{width:28px;height:28px}
+  header.mini .tabs{padding-bottom:6px}
+  .panel,.nav{scroll-margin-top:120px}
+}
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top{max-width:1500px;margin:0 auto;padding:14px 18px 10px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .logo{width:34px;height:34px;flex:none;margin-right:-6px}
@@ -744,13 +755,22 @@ $("#next").onclick=()=>{if(cur>0)go(cur-1)};
 $("#manage").onclick=()=>$("#dlg").classList.add("on");
 $("#close").onclick=()=>$("#dlg").classList.remove("on");
 $("#dlg").onclick=e=>{if(e.target.id==="dlg")$("#dlg").classList.remove("on")};
-// phones: hide the top bar while scrolling down, show it again when scrolling up
-(()=>{let lastY=scrollY,ticking=false;
+// phones: full top bar at the top; hidden while scrolling down; one line (title + tabs) when scrolling up
+(()=>{
+  const h=document.querySelector("header"); let lastY=scrollY, ticking=false;
+  const small=()=>innerWidth<=700;
+  const pad=()=>{ document.body.style.paddingTop = small() && !h.classList.contains("mini") ? h.offsetHeight+"px" : (small()?document.body.style.paddingTop:""); };
+  if("ResizeObserver" in window) new ResizeObserver(pad).observe(h);
+  addEventListener("resize",()=>{ if(!small()){h.classList.remove("hid","mini");document.body.style.paddingTop=""} pad(); });
   addEventListener("scroll",()=>{ if(ticking) return; ticking=true; requestAnimationFrame(()=>{
-    const y=scrollY, h=document.querySelector("header"), small=innerWidth<=700;
-    if(!small||y<h.offsetHeight||y<lastY-4) h.classList.remove("hid");
-    else if(y>lastY+4&&!document.activeElement.matches("#q")) h.classList.add("hid");
+    const y=scrollY;
+    if(!small()){ h.classList.remove("hid","mini"); }
+    else if(y<8){ h.classList.remove("hid","mini"); }
+    else if(document.activeElement&&document.activeElement.matches("#q")){ h.classList.remove("hid","mini"); }
+    else if(y>lastY+4){ if(y>parseFloat(document.body.style.paddingTop||0)) h.classList.add("hid","mini"); }
+    else if(y<lastY-4){ h.classList.add("mini"); h.classList.remove("hid"); }
     lastY=y; ticking=false; }); },{passive:true});
+  pad();
 })();
 $("#totop").onclick=()=>$("#nav").scrollIntoView({behavior:"smooth"});
 window.addEventListener("scroll",()=>{const n=$("#nav");$("#totop").classList.toggle("on",n.offsetHeight>0&&n.getBoundingClientRect().bottom<0)},{passive:true});
