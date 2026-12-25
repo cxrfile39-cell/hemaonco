@@ -75,7 +75,10 @@ def search(query, start, end):
 TAGS = [(r"phase\s*(iii|3)\b", "Phase III"), (r"randomi[sz]ed controlled", "RCT"),
         (r"meta-analysis", "Meta-analysis"), (r"systematic review", "Systematic review"),
         (r"guideline", "Guideline"), (r"^review$", "Review"), (r"phase\s*(ii|2)\b", "Phase II"),
-        (r"^editorial$", "Editorial"), (r"^comment$", "Comment"), (r"^letter$", "Letter")]
+        (r"^editorial$", "Editorial"), (r"^comment$", "Comment"), (r"^letter$", "Letter"),
+        (r"consensus development conference", "Consensus")]
+GL_PT = {"guideline", "practice guideline", "consensus development conference",
+         "consensus development conference, nih"}
 
 
 def tags(pubtypes, title):
@@ -128,7 +131,10 @@ def summaries(pmids):
                         "journal": d.get("source", ""), "date": date,
                         "author": authors[0] if authors else "",
                         "tags": tags(d.get("pubtype", []), title),
-                        "type": article_type(d.get("pubtype", []), title)}
+                        "type": article_type(d.get("pubtype", []), title),
+                        # PubMed publication type is Guideline / Practice Guideline / Consensus conference
+                        "gl": any(t.lower() in GL_PT for t in d.get("pubtype", [])),
+                        "_issn": [x for x in (d.get("issn", ""), d.get("essn", "")) if x]}
     return out
 
 
@@ -221,6 +227,50 @@ def backfill_issues(skip=None):
         print(f"  {name}: abstracts stored separately (+{n} fetched)")
 
 
+METRICS = os.path.join(DOCS, "data", "journal_metrics.json")
+
+
+def journal_metrics(arts, jcr):
+    """For journals without an official JCR IF in panels.json, look up OpenAlex's
+    2-year mean citedness (an IF-like number) by ISSN. Cached in
+    docs/data/journal_metrics.json and refreshed every 30 days."""
+    jcr_keys = {re.sub(r"[.\s]+", " ", k.lower()).strip() for k in jcr}
+    store = json.load(open(METRICS, encoding="utf-8")) if os.path.exists(METRICS) else {}
+    today = datetime.now(TPE).date()
+    wanted = {}
+    for a in arts.values():
+        j, issns = a.get("journal", ""), a.get("_issn") or []
+        if j and issns and re.sub(r"[.\s]+", " ", j.lower()).strip() not in jcr_keys:
+            wanted.setdefault(j, issns)
+    checked = 0
+    for j, issns in wanted.items():
+        old = store.get(j)
+        if old and (today - datetime.strptime(old.get("checked", "2000-01-01"), "%Y-%m-%d").date()).days < 30:
+            continue
+        val = None
+        for issn in issns:
+            try:
+                time.sleep(0.15)
+                q = "?mailto=" + urllib.parse.quote(EMAIL) if EMAIL else ""
+                req = urllib.request.Request(f"https://api.openalex.org/sources/issn:{issn}{q}",
+                                             headers={"User-Agent": "hemonc-weekly/1.0"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    src = json.loads(r.read().decode("utf-8"))
+                val = (src.get("summary_stats") or {}).get("2yr_mean_citedness")
+                if val is not None:
+                    break
+            except Exception as e:
+                print(f"  ! OpenAlex {j} {issn}: {e}", file=sys.stderr)
+        checked += 1
+        if val is not None:
+            store[j] = {"issn": issns[0], "c2y": round(float(val), 1), "checked": today.isoformat()}
+        elif old:
+            old["checked"] = today.isoformat()
+    with open(METRICS, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(store.items())), f, ensure_ascii=False, indent=0)
+    return checked
+
+
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "--abstracts-only":
         backfill_issues()
@@ -255,6 +305,13 @@ def main():
     for pid, ids in lists.items():   # newest first within each panel
         lists[pid] = sorted([i for i in ids if i in arts and arts[i]["title"]],
                             key=lambda i: arts[i]["date"], reverse=True)
+
+    try:
+        print(f"  OpenAlex journal metrics checked: {journal_metrics(arts, cfg.get('impact_factor', {}).get('values', {}))}")
+    except Exception as e:
+        print(f"  ! journal metrics: {e}", file=sys.stderr)
+    for a in arts.values():
+        a.pop("_issn", None)
 
     issue = {"issue": monday.isoformat(), "start": start.isoformat(), "end": end.isoformat(),
              "generated": datetime.now(TPE).isoformat(timespec="minutes"),

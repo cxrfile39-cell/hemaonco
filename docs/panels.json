@@ -373,7 +373,8 @@
   "goatcounter": "cxrfile2"
  },
  "highlight": {
-  "note": "「焦點」：IF 大於等於 if_min 的期刊文章，以及指引／共識文章。",
-  "if_min": 20
+  "note": "「本週焦點」與「⭐ 焦點」篩選：PubMed 文章類型為 Guideline／Practice Guideline／Consensus Development Conference，或期刊 IF ≥ if_min（有 JCR IF 用 JCR，其餘用 OpenAlex 2 年平均被引次數）。focus_show 為焦點區塊預設顯示篇數。",
+  "if_min": 10,
+  "focus_show": 5
  }
 }

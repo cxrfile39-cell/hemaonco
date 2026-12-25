@@ -94,6 +94,10 @@ li.art:last-child{border-bottom:0}
 .t:hover{color:var(--c);text-decoration:underline}
 .meta{grid-column:1;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 .meta b.jn{font-weight:600;color:var(--c);font-style:italic}
+.if.oa{border-style:dashed}
+.focus{--c:#e8590c}
+.focus .ph{border-top-color:#f59f00;background:color-mix(in srgb,#ffd43b 9%,var(--card))}
+.focus .fnote{font-size:11.5px;color:var(--muted);padding:6px 14px 0}
 .if{display:inline-block;font-size:10.5px;font-weight:600;font-style:normal;letter-spacing:.02em;padding:0 5px;border-radius:4px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);color:var(--c);margin-left:2px;vertical-align:1px}
 .pml{color:var(--muted)}
 .tag{font-size:10.5px;font-weight:600;border-radius:4px;padding:0 5px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
@@ -237,8 +241,15 @@ textarea{min-height:64px;resize:vertical}
 <p>以逗號分隔的關鍵字任一符合即列入（比對標題或摘要），也可直接輸入 PubMed 語法；可選擇只搜上述精選期刊或全部 PubMed。</p>
 <h5>搜尋框</h5>
 <p>上方搜尋框會在<b>已勾選的類別</b>中，比對文章標題、期刊名、第一作者與標籤（多個字以空白分隔時須全部符合），並自動展開有符合文章的區塊。</p>
+<h5>本週焦點</h5>
+<p>只出現在「週報」模式（7 天～2 年的即時查詢與收藏頁沒有）。符合任一條件即列入：</p>
+<ul>
+<li><b>指引／共識：</b>PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference。PubMed 的文章類型常在收錄後數週才標註，因此剛出的指引不一定立刻列入。</li>
+<li><b>高 IF 期刊：</b>IF ≥ 10。有官方 JCR IF 的期刊用 JCR 數值，其餘用 OpenAlex 的 2 年平均被引次數（文章旁標示為「≈IF」，非官方數字，僅供參考）。</li>
+</ul>
+<p>指引排最前，其餘依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。只從已勾選的類別、上方篩選與搜尋結果中挑選。門檻可在 <code>docs/panels.json</code> 的 <code>highlight</code> 調整。</p>
 <h5>篩選與焦點標示</h5>
-<p>「篩選」可只看 Original、Review、Meta-analysis 或 Guideline。「⭐ 焦點」列出 IF ≥ 20 期刊的文章，以及指引／共識文章；文章旁的「高 IF」與「🆕 新指引」（本期新出的指引）標示依同樣規則。門檻可在 <code>docs/panels.json</code> 的 <code>highlight.if_min</code> 調整。</p>
+<p>「篩選」可只看 Original、Review、Meta-analysis 或 Guideline。「⭐ 焦點」篩選採用與「本週焦點」相同的條件；文章旁的「高 IF」與「🆕 新指引」（本期新出的指引）標示依同樣規則。門檻可在 <code>docs/panels.json</code> 的 <code>highlight.if_min</code> 調整。</p>
 <h5>收藏、匯出與分享</h5>
 <p>點 ☆ 收藏文章（存在這台裝置的瀏覽器）。「📥 RIS」可把一個類別、目前的篩選結果或所有收藏匯出成 RIS 檔，直接匯入 EndNote、Zotero 或 Mendeley；檔案只含第一作者，匯入後可用 DOI／PMID 讓軟體補齊完整書目。「🔗 分享」複製目前畫面的網址（分頁、勾選的類別、搜尋範圍、篩選、搜尋字與期數），對方打開就是同樣的畫面，且不會改動對方自己的類別設定。</p>
 <h5>6. Impact Factor</h5>
@@ -417,10 +428,12 @@ const pubmedUrl=(q,W)=>"https://pubmed.ncbi.nlm.nih.gov/?term="+encodeURICompone
 const expanded=new Set();
 let Q="", QT=[], F="all", OV=null, NAVOPEN=false; // OV: category selection opened from a shared link
 const FILTERS=[["all","全部"],["orig","Original"],["review","Review"],["meta","Meta-analysis"],["guide","Guideline"],["hot","⭐ 焦點"]];
-const hiIF=()=>+((CFG&&CFG.highlight&&CFG.highlight.if_min)||20);
-const isHighIF=a=>ifOf(a.journal)>=hiIF();
+const hiIF=()=>+((CFG&&CFG.highlight&&CFG.highlight.if_min)||10);
+const isHighIF=a=>metricOf(a).v>=hiIF();
+const isGuidePT=a=>a.gl===true||(a.gl===undefined&&(a.tags||[]).some(t=>t==="Guideline"||t==="Consensus"));
+const isFocus=a=>isGuidePT(a)||isHighIF(a);
 const isNewGuide=a=>typeOf(a)==="guide"&&a.iss&&ISSUES[0]&&a.iss===ISSUES[0].issue;
-function matchF(a){ if(F==="all") return true; if(F==="hot") return isHighIF(a)||typeOf(a)==="guide"; return typeOf(a)===F; }
+function matchF(a){ if(F==="all") return true; if(F==="hot") return isFocus(a); return typeOf(a)===F; }
 const filtering=()=>QT.length>0||F!=="all";
 const pass=a=>matchQ(a)&&matchF(a);
 function setQ(v){Q=v.trim();QT=Q.toLowerCase().split(/\s+/).filter(Boolean)}
@@ -433,6 +446,8 @@ function hl(text){ // escape, then highlight search terms
 }
 let IFMAP=null;
 const normJ=s=>String(s||"").toLowerCase().replace(/[.\s]+/g," ").trim();
+let JM={}; // OpenAlex 2-year mean citedness for journals without a JCR IF (data/journal_metrics.json)
+function metricOf(a){ const v=ifOf(a.journal); if(v) return {v,src:"jcr"}; const m=JM[a.journal]; return m&&m.c2y?{v:+m.c2y,src:"oa"}:{v:0,src:""}; }
 function ifOf(j){
   if(!IFMAP){IFMAP={};const v=(CFG&&CFG.impact_factor&&CFG.impact_factor.values)||{};for(const k in v)IFMAP[normJ(k)]=+v[k]}
   return IFMAP[normJ(j)]||0;
@@ -441,7 +456,7 @@ function artHTML(a,pid,pname){
   const key=a.pmid||a.doi||a.title, pm=a.pmid?`https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`:"";
   const href=a.doi?`https://doi.org/${a.doi}`:(pm||"#");
   const jif=ifOf(a.journal);
-  const meta=[a.journal&&`<b class="jn">${esc(a.journal)}</b>${jif?` <span class="if" title="Journal Impact Factor（${esc(CFG.impact_factor.edition)}）">IF ${jif.toFixed(1)}</span>`:""}`,a.date&&esc(a.date),a.author&&esc(a.author)+" et al.",(a.doi&&pm)?`<a class="pml" href="${pm}" target="_blank" rel="noopener">PubMed</a>`:""].filter(Boolean).join(" · ");
+  const meta=[a.journal&&`<b class="jn">${esc(a.journal)}</b>${jif?` <span class="if" title="Journal Impact Factor（${esc(CFG.impact_factor.edition)}）">IF ${jif.toFixed(1)}</span>`:(JM[a.journal]&&JM[a.journal].c2y?` <span class="if oa" title="OpenAlex 2 年平均被引次數（非官方 IF，供參考）">≈IF ${(+JM[a.journal].c2y).toFixed(1)}</span>`:"")}`,a.date&&esc(a.date),a.author&&esc(a.author)+" et al.",(a.doi&&pm)?`<a class="pml" href="${pm}" target="_blank" rel="noopener">PubMed</a>`:""].filter(Boolean).join(" · ");
   const tags=(isHighIF(a)?`<span class="hot" title="IF ≥ ${hiIF()}">高 IF</span> `:"")+(isNewGuide(a)?`<span class="newg">🆕 新指引</span> `:"")+(a.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
   return `<li class="art"><a class="t" title="開啟原文" href="${href}" target="_blank" rel="noopener">${hl(a.title)}</a>
     <button class="star ${P.saved[key]?"on":""}" data-star="${esc(key)}" data-pid="${esc(pid)}" aria-pressed="${!!P.saved[key]}" title="${P.saved[key]?"取消收藏":"收藏"}">${P.saved[key]?"★":"☆"}</button>
@@ -509,6 +524,24 @@ function panelEl(p,issue){
   el.innerHTML=`<div class="ph">${ICON[p.g]||""}<h2>${esc(p.name)}</h2>${n}${ris}<a class="pm" href="${pubmedUrl(p.query,W)}" target="_blank" rel="noopener">PubMed ↗</a></div>${p.sub?`<div class="sub">${esc(p.sub)}</div>`:""}${body}`;
   return el;
 }
+let FOCUSALL=false;
+function focusEl(shown,iss){ // 本週焦點: guidelines first, then by IF (JCR, else OpenAlex) high→low
+  const seen=new Map();
+  shown.forEach(p=>{const r=itemsFor(p,iss); if(r.status!=="ok") return;
+    r.items.forEach(a=>{const k=a.pmid||a.title; if(!seen.has(k)&&pass(a)&&isFocus(a)) seen.set(k,{a,pid:p.id,pname:p.name})})});
+  const list=[...seen.values()].sort((x,y)=>(isGuidePT(y.a)-isGuidePT(x.a))||(metricOf(y.a).v-metricOf(x.a).v)||String(y.a.date).localeCompare(String(x.a.date)));
+  if(!list.length) return null;
+  const n=+((CFG.highlight&&CFG.highlight.focus_show)||5), showN=FOCUSALL?list.length:Math.min(n,list.length);
+  const el=document.createElement("section"); el.className="panel focus"; el.id="p-focus"; el.style.setProperty("--c","#e8590c");
+  const g=list.filter(x=>isGuidePT(x.a)).length;
+  el.innerHTML=`<div class="ph"><h2>⭐ 本週焦點</h2><span class="n">${list.length}</span><button class="ris" data-ris="__focus" title="匯出焦點文章（RIS）">📥 RIS</button></div>
+    <div class="fnote">指引／共識 ${g} 篇（排最前），其餘為 IF ≥ ${hiIF()} 期刊的文章，依 IF 由高到低；只從已勾選的類別${QT.length?"與搜尋結果":""}${F!=="all"?"與篩選":""}中挑選。</div>
+    <ul>${list.slice(0,showN).map(x=>artHTML(x.a,x.pid,x.pname)).join("")}</ul>
+    ${list.length>n?`<button class="more" data-focusall="1">${FOCUSALL?"收合":`顯示全部 ${list.length} 篇`}</button>`:""}`;
+  FOCUSLIST=list.map(x=>x.a);
+  return el;
+}
+let FOCUSLIST=[];
 function savedEl(){
   const items=Object.values(P.saved).sort((a,b)=>(b.savedAt||0)-(a.savedAt||0));
   const el=document.createElement("section"); el.className="panel"; el.style.setProperty("--c",COLORS.saved);
@@ -532,7 +565,7 @@ function render(){
     .map(([k,l,c])=>`<button class="tab ${P.tab===k?"on":""}" data-tab="${k}">${l}<span>${c}</span></button>`).join("");
   const all=tabAll(iss), shown=tabShown(iss);
   $("#nav").style.display=all.length?"":"none";
-  $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="IF ≥ ${hiIF()} 的期刊，以及指引／共識"`:""}>${l}</button>`).join("");
+  $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="指引／共識（PubMed 文章類型），以及 IF ≥ ${hiIF()} 的期刊"`:""}>${l}</button>`).join("");
   if(filtering()&&!NAVOPEN){ // searching / filtering: fold the category list into one line
     $("#nav").innerHTML=`<div class="navhd">類別：已勾選 ${shown.length}/${all.length} <button class="lk" data-navopen="1">展開類別清單</button></div>`;
   } else
@@ -546,6 +579,7 @@ function render(){
   else if(!shown.length){const d=document.createElement("section");d.className="panel";d.innerHTML=`<div class="empty">還沒有勾選任何類別。點上方的類別，勾選的才會顯示在這裡。</div>`;els=[d]}
   else{
     els=shown.map(p=>panelEl(p,iss)).filter(Boolean);
+    const fe=!W.live&&focusEl(shown,iss); if(fe) els.unshift(fe);
     if(filtering()){
       const hits=new Map(); let cats=0;
       shown.forEach(p=>{const r=itemsFor(p,iss); if(r.status!=="ok") return; const m=r.items.filter(pass); if(m.length){cats++; m.forEach(a=>hits.set(a.pmid||a.title,a))}});
@@ -609,6 +643,7 @@ function downloadRIS(items,label){
 function risFor(id){
   if(id==="__saved") return [Object.values(P.saved).filter(pass),"收藏"];
   if(id==="__hits") return [LASTHITS,"篩選結果"];
+  if(id==="__focus") return [FOCUSLIST,"本週焦點"];
   const p=allPanels(issueObj).find(x=>x.id===id); const r=p&&itemsFor(p,issueObj);
   return [r&&r.items?r.items.filter(pass):[], p?p.name:"類別"];
 }
@@ -661,9 +696,10 @@ function addToHome(){
 }
 
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-tab],[data-pick],[data-all],[data-more],[data-del],[data-range],[data-loadmore],[data-retry],[data-star],[data-f],[data-ris],[data-navopen]"); if(!t) return;
+  const t=e.target.closest("[data-tab],[data-pick],[data-all],[data-more],[data-del],[data-range],[data-loadmore],[data-retry],[data-star],[data-f],[data-ris],[data-navopen],[data-focusall]"); if(!t) return;
   if(t.dataset.star){toggleStar(t.dataset.star,t.dataset.pid);return}
   if(t.dataset.navopen){NAVOPEN=true;render();return}
+  if(t.dataset.focusall){FOCUSALL=!FOCUSALL;render();return}
   if(t.dataset.f){F=t.dataset.f;NAVOPEN=false;[...expanded].forEach(k=>k[0]==="-"&&expanded.delete(k));render();return}
   if(t.dataset.ris){const [items,label]=risFor(t.dataset.ris);downloadRIS(items,label);return}
   if(t.dataset.range){P.range=t.dataset.range;save();render();return}
@@ -706,7 +742,7 @@ $("#addForm").onsubmit=e=>{
 
 (async()=>{
   try{
-    [CFG,{issues:ISSUES}]=await Promise.all([getJSON("panels.json"),getJSON("data/index.json")]);
+    [CFG,{issues:ISSUES},JM]=await Promise.all([getJSON("panels.json"),getJSON("data/index.json"),getJSON("data/journal_metrics.json").catch(()=>({}))]);
   }catch(e){
     $("#wk").textContent="尚無資料";
     $("#banner").innerHTML=`<div>還沒有任何一期。請到 GitHub 專案的 <b>Actions → Weekly issue → Run workflow</b> 手動產生第一期，約 2–3 分鐘後重新整理。</div>`;
