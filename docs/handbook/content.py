@@ -16,8 +16,10 @@ chap("upd", "近兩年指引更新 Guideline & consensus update", "2025–2026 �
     ["ALL MRD", "Cross-age consensus (Blood 2026)", "Bone marrow is the reference MRD specimen; MRD outranks morphology when discordant"],
     ["Iron deficiency", "ASH diagnosis guideline (Blood Adv 2026)", "Population-specific ferritin thresholds; diagnose iron deficiency irrespective of anemia; guidance in inflammation"],
     ["PNH", "IPIG Delphi consensus (Am J Hematol 2026)", "Diagnosis needs a GPI-AP-deficient population plus disease activity; clone ≥1% by conventional flow cytometry"],
+    ["Gastroesophageal", "ASCO update (JCO 2026)", "Immunotherapy with chemotherapy for PD-L1 ≥1; zolbetuximab for CLDN18.2-positive, PD-L1 <1 adenocarcinoma"],
+    ["mCRPC", "ASCO update (JCO 2025)", "ARPI plus PARP inhibitor for BRCA1/2 without prior ARPI; 177Lu-PSMA-617 or cabazitaxel after ARPI and docetaxel"],
     ["Early breast cancer", "St Gallen 2025 (Ann Oncol 2025)", "Platinum chemotherapy in TNBC; avoid sentinel node surgery in many low-risk ER-positive cancers"],
-  ], "43170817 43170798 40489728 41494138 40646132 43008231 42747316 43158024 41072918", "Details in each chapter"),
+  ], "43170817 43170798 40489728 41494138 40646132 43008231 42747316 43158024 41747202 40315400 41072918", "Details in each chapter"),
  ]),
  ("Hematologic malignancies", [
   ("The 2027 ELN edition updates classification, molecular diagnostics, genetic risk, response assessment and treatment, and adds guidance on managing adverse events of newer targeted agents.", "43170817"),
@@ -307,6 +309,92 @@ chap("crc", "大腸直腸癌 Colorectal cancer", "", [
   ("Adjuvant chemotherapy is not routine for stage II without high-risk features; T4 tumors should be offered it.", "34936379"),
   ("Other high-risk features (fewer than 12 nodes examined, perineural or lymphovascular invasion, poor differentiation, obstruction, perforation, BD3 tumor budding) may justify adjuvant chemotherapy.", "34936379"),
   ("dMMR/MSI tumors should not routinely receive adjuvant chemotherapy; if given because of high-risk features, use an oxaliplatin-containing regimen.", "34936379"),
+ ]),
+])
+
+chap("ge", "胃食道癌 Gastroesophageal cancer", "Advanced disease", [
+ ("First line by biomarker (ASCO 2026)", [
+  ("Biomarker results (HER2, MMR/MSI, PD-L1, CLDN18.2) should be available as early as possible in unresectable or metastatic gastroesophageal cancer.", "41747202"),
+  ("pMMR/MSS HER2-negative adenocarcinoma or squamous cell carcinoma with PD-L1 ≥1: immunotherapy with doublet chemotherapy; higher PD-L1 predicts more benefit.", "41747202"),
+  ("Adenocarcinoma with PD-L1 <1 and CLDN18.2 positivity: zolbetuximab; dual PD-L1/CLDN18.2 positivity calls for shared decision-making.", "41747202"),
+  ("pMMR/MSS HER2-positive gastric/GEJ adenocarcinoma: trastuzumab with doublet chemotherapy, adding pembrolizumab when PD-L1 ≥1.", "41747202"),
+  ("dMMR/MSI-high: immunotherapy alone or with doublet chemotherapy; doublet chemotherapy alone without actionable biomarkers.", "41747202"),
+ ]),
+ ("Second line", [
+  ("Options are ramucirumab plus paclitaxel, trastuzumab deruxtecan for HER2-positive gastric/GEJ adenocarcinoma, and immunotherapy for PD-L1 ≥1 esophageal squamous cell carcinoma after first-line chemotherapy without immunotherapy.", "41747202"),
+ ]),
+])
+
+chap("hcc", "肝細胞癌 Hepatocellular carcinoma", "", [
+ ("BCLC 2022 staging", [
+  T(["BCLC stage", "Definition", "Treatment"], [
+    ["0 Very early", "Solitary ≤2 cm, preserved liver function, PS 0", "Resection if transplant-eligible profile; otherwise ablation"],
+    ["A Early", "Solitary any size, or ≤3 nodules each ≤3 cm; PS 0", "Resection, ablation or transplantation"],
+    ["B Intermediate", "Multifocal beyond A; preserved liver function; PS 0", "Extended transplant criteria, TACE, or systemic therapy if diffuse/infiltrative"],
+    ["C Advanced", "Vascular invasion or extrahepatic spread; PS ≤2", "Systemic therapy"],
+    ["D End-stage", "PS >2 and/or impaired liver function without transplant option", "Best supportive care"],
+  ], "34801630", "BCLC 2022 update"),
+  ("Expected median survival is more than 5 years for BCLC 0/A, 2.5 years for B, 2 years for C and 3 months for D.", "34801630"),
+  ("Liver decompensation (jaundice, ascites, encephalopathy) reflects non-preserved liver function regardless of Child-Pugh or MELD score.", "34801630"),
+  ("Radiofrequency or microwave ablation is the preferred ablation technique; ablation of HCC ≤3 cm may be competitive with resection.", "34801630"),
+ ]),
+ ("Systemic therapy (ASCO 2024)", [
+  ("First line for Child-Pugh A and ECOG 0–1: atezolizumab plus bevacizumab or durvalumab plus tremelimumab; sorafenib, lenvatinib or durvalumab if these are contraindicated.", "38502889"),
+  ("After atezolizumab-bevacizumab: a TKI, ramucirumab (AFP ≥400 ng/mL), durvalumab-tremelimumab or nivolumab-ipilimumab; after durvalumab-tremelimumab: a TKI.", "38502889"),
+  ("After sorafenib or lenvatinib: cabozantinib, regorafenib (if sorafenib tolerated), ramucirumab (AFP ≥400 ng/mL), nivolumab-ipilimumab or durvalumab, among others.", "38502889"),
+  ("Use systemic therapy cautiously in Child-Pugh B disease.", "38502889"),
+ ]),
+])
+
+chap("panc", "胰臟癌 Pancreatic cancer", "", [
+ ("Stage-based approach", [
+  ("80%–90% of patients present with locally advanced unresectable or metastatic disease.", "38769794"),
+  ("Resectable disease: surgery then adjuvant chemotherapy, modified FOLFIRINOX if fit or gemcitabine-capecitabine or gemcitabine alone if not.", "38769794"),
+  ("Fit patients with unresectable or metastatic disease: combination chemotherapy such as FOLFIRINOX or gemcitabine plus nab-paclitaxel.", "38769794"),
+  ("ESMO 2025 updated first- and second-line recommendations after approval of first-line NALIRIFOX (nanoliposomal irinotecan).", "40287191"),
+ ]),
+ ("Biomarker testing and targeted therapy", [
+  ("Test all treatment-eligible patients, germline and somatic, for MSI-high/dMMR, BRCA mutations and TRK alterations to select pembrolizumab, olaparib, larotrectinib or entrectinib.", "32755482"),
+  ("RASolute-302: the pan-RAS(ON) inhibitor daraxonrasib roughly doubled median OS versus chemotherapy in second-line metastatic disease (13.2 versus 6.6 months).", "42571010"),
+ ]),
+])
+
+chap("pros", "攝護腺癌 Prostate cancer", "Advanced disease", [
+ ("Genomic testing", [
+  ("All patients with metastatic prostate cancer should have both germline and somatic panel DNA sequencing, which guides PARP inhibitor use and family cascade testing.", "39787437"),
+  ("Consider retesting if earlier results were negative or uninformative, using a metastatic biopsy or ctDNA when clinical status changes significantly.", "39787437"),
+ ]),
+ ("Hormone-sensitive disease", [
+  ("A 2025 Korean Delphi consensus recommends ADT intensification regardless of volume, preferably with an androgen receptor pathway inhibitor, and not docetaxel alone with ADT when an ARPI is available.", "40897660"),
+ ]),
+ ("Castration-resistant disease (ASCO 2025)", [
+  ("Continue ADT indefinitely; start somatic genetic testing and palliative care early, and give a bone-protective agent for bone metastases.", "40315400"),
+  ("BRCA1/2 alterations without prior ARPI: ARPI plus PARP inhibitor; after prior ARPI: PARP inhibitor monotherapy.", "40315400"),
+  ("After prior ARPI: docetaxel; after ARPI and docetaxel: 177Lu-PSMA-617 or cabazitaxel; radium-223 for symptomatic bone-only disease.", "40315400"),
+  ("177Lu-PSMA-617 is endorsed by all major societies except ESMO for PSMA-positive mCRPC after ARPI and taxane, at 7.4 GBq every 6 weeks for up to six cycles with ADT.", "41979224"),
+ ]),
+])
+
+chap("blad", "膀胱癌 Bladder cancer", "Urothelial carcinoma", [
+ ("Muscle-invasive disease", [
+  ("MIBC is about 25% of bladder cancer diagnoses and carries a mortality risk that has not changed much in decades.", "38661067"),
+  ("IBCG 2026: radical cystectomy and trimodal therapy appear to have similar oncologic efficacy in contemporary retrospective comparisons.", "41724648"),
+  ("Pure squamous cell carcinoma or adenocarcinoma: upfront cystectomy; other histologic subtypes: cisplatin-based neoadjuvant therapy before cystectomy, then risk-stratified adjuvant therapy.", "41724648"),
+ ]),
+ ("Non-muscle-invasive disease", [
+  ("Recurrence and progression to MIBC drive long-term outcome in NMIBC, so AUA/SUO management is risk-stratified.", "42689553"),
+  ("The 2026 AUA/SUO update revised NMIBC risk stratification and statements on intravesical therapy and BCG maintenance.", "42689553"),
+ ]),
+ ("Advanced disease", [
+  ("EV-302 at 2.5 years: enfortumab vedotin plus pembrolizumab versus chemotherapy gave median OS 33.8 versus 15.9 months and PFS 12.5 versus 6.3 months, confirming it as first-line standard.", "40460988"),
+ ]),
+])
+
+chap("rcc", "腎細胞癌 Renal cell carcinoma", "Metastatic clear cell", [
+ ("Management (ASCO 2022)", [
+  ("Confirm metastatic clear cell RCC by biopsy of the primary or a metastasis, and use IMDC risk criteria to guide treatment.", "35728020"),
+  ("Cytoreductive nephrectomy may be offered to selected favorable- or intermediate-risk patients; asymptomatic low-burden disease after nephrectomy may be observed initially.", "35728020"),
+  ("Favorable risk: an immune checkpoint inhibitor plus VEGFR TKI may be offered; intermediate or poor risk: a doublet (ICI-ICI or ICI plus VEGFR TKI).", "35728020"),
  ]),
 ])
 
