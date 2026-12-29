@@ -12,10 +12,12 @@ chap("upd", "近兩年指引更新 Guideline & consensus update", "2025–2026 �
     ["Classification", "Classification Advancement Meeting (Blood 2026)", "Harmonizes WHO-HAEM5 and ICC; framework for the upcoming 6th edition WHO classification"],
     ["High-risk myeloma", "IMS/IMWG consensus (JCO 2025)", "Consensus Genomic Staging: del(17p) >20% and/or TP53 mutation, IgH translocation plus 1q+/del(1p32), del(1p32) combinations, or β2M ≥5.5 mg/L with normal creatinine"],
     ["Myeloma therapy", "ASCO–Ontario Health living guideline (JCO 2026)", "Anti-CD38 quadruplet with VRd for transplant-eligible and suitable transplant-ineligible patients"],
+    ["CML", "ELN 2025 (Leukemia 2025)", "CML reclassified as biphasic; less automatic TKI switching after missed milestones; dose reduction for toxicity"],
+    ["ALL MRD", "Cross-age consensus (Blood 2026)", "Bone marrow is the reference MRD specimen; MRD outranks morphology when discordant"],
     ["Iron deficiency", "ASH diagnosis guideline (Blood Adv 2026)", "Population-specific ferritin thresholds; diagnose iron deficiency irrespective of anemia; guidance in inflammation"],
     ["PNH", "IPIG Delphi consensus (Am J Hematol 2026)", "Diagnosis needs a GPI-AP-deficient population plus disease activity; clone ≥1% by conventional flow cytometry"],
     ["Early breast cancer", "St Gallen 2025 (Ann Oncol 2025)", "Platinum chemotherapy in TNBC; avoid sentinel node surgery in many low-risk ER-positive cancers"],
-  ], "43170817 43170798 40489728 41494138 42747316 43158024 41072918", "Details in each chapter"),
+  ], "43170817 43170798 40489728 41494138 40646132 43008231 42747316 43158024 41072918", "Details in each chapter"),
  ]),
  ("Hematologic malignancies", [
   ("The 2027 ELN edition updates classification, molecular diagnostics, genetic risk, response assessment and treatment, and adds guidance on managing adverse events of newer targeted agents.", "43170817"),
@@ -85,6 +87,69 @@ chap("mds", "骨髓化生不良症候群 Myelodysplastic syndromes", "", [
  ]),
 ])
 
+chap("cml", "慢性骨髓性白血病 Chronic myeloid leukemia", "", [
+ ("Diagnosis and goals", [
+  ("CML has an annual incidence of about 2 per 100,000 and accounts for about 15% of new adult leukemias.", "39093014"),
+  ("It is defined by t(9;22)(q34;q11.2), the Philadelphia chromosome, which creates the BCR::ABL1 fusion oncogene.", "39093014"),
+  ("Most patients in chronic phase now have a normal life expectancy; a further goal is stable deep molecular response and treatment-free remission.", "32127639"),
+  ("ELN 2025 (5th version) follows the WHO reclassification of CML as a biphasic disease.", "40646132"),
+ ]),
+ ("First-line TKI and monitoring", [
+  ("Imatinib, dasatinib, nilotinib and bosutinib are FDA-approved first line for chronic-phase CML.", "39093014"),
+  ("Second- and third-generation TKIs give faster, deeper responses but no survival gain; all four are equivalent when the goal is survival, and second-generation TKIs may be favored in younger high-risk patients aiming for treatment-free remission.", "39093014"),
+  ("Generic imatinib is the cost-effective initial treatment in chronic phase; assess risk at diagnosis with the ELTS score.", "32127639"),
+  ("Monitor response by quantitative PCR; BCR-ABL1 >10% at 3 months, when confirmed, indicates treatment failure (ELN 2020).", "32127639"),
+  ("ELN 2025 softens automatic TKI switching after missed molecular milestones to account for individual circumstances, and favors dose reduction over switching to manage toxicity.", "40646132"),
+ ]),
+ ("Resistance, discontinuation and pregnancy", [
+  ("The T315I gatekeeper mutation confers resistance to all TKIs except ponatinib, asciminib and olverembatinib.", "39093014"),
+  ("AlloSCT is an option for chronic-phase CML failing at least two TKIs because of resistance, and for all advanced-phase disease.", "39093014"),
+  ("Treatment discontinuation may be considered with durable deep molecular response; withhold TKIs during pregnancy.", "32127639"),
+  ("ELN 2025 adds matured data on treatment discontinuation and on parenting for both men and women.", "40646132"),
+ ]),
+])
+
+chap("mpn", "骨髓增生性腫瘤 Myeloproliferative neoplasms", "PV · ET · myelofibrosis", [
+ ("Polycythemia vera", [
+  ("Working diagnosis: a JAK2 mutation with hemoglobin/hematocrit >16.5 g/dL/49% in men or >16 g/dL/48% in women; bone marrow confirmation is advised but not mandated.", "37357958"),
+  ("Median survival is about 15 years (over 35 years if diagnosed at ≤40); 20-year risks of thrombosis, post-PV myelofibrosis and AML are about 26%, 16% and 4%.", "37357958"),
+  ("Thrombosis risk is high with age >60 years or prior thrombosis, otherwise low.", "37357958"),
+  ("All patients: phlebotomy to hematocrit <45% plus low-dose aspirin; cytoreduction for high risk with hydroxyurea or pegylated interferon-α first line, busulfan or ruxolitinib second line.", "37357958"),
+ ]),
+ ("Essential thrombocythemia", [
+  ("Diagnosis needs platelets ≥450 × 10^9/L and exclusion of prefibrotic myelofibrosis, PV, CML and MDS with ring sideroblasts and thrombocytosis.", "38269572"),
+  ("About 80% carry a driver mutation in JAK2, CALR or MPL, mutually exclusive.", "38269572"),
+  ("Thrombosis risk: very low (age ≤60, no thrombosis, JAK2 wild-type), low (same with JAK2 mutation), intermediate (age >60, no thrombosis, JAK2 wild-type) and high (thrombosis history, or age >60 with JAK2 mutation).", "38269572"),
+  ("Aspirin for all patients (twice daily in low risk); cytoreduction for high risk and optional for intermediate risk, with hydroxyurea or pegylated interferon-α first line.", "38269572"),
+ ]),
+ ("Myelofibrosis", [
+  ("WHO and ICC 2022 separate prefibrotic primary myelofibrosis, which often presents with isolated thrombocytosis, from overt fibrotic PMF, where anemia and splenomegaly are more common at diagnosis.", "42324204"),
+  ("SRSF2, ASXL1 and U2AF1-Q157 mutations predict inferior survival; type 1/like CALR mutation predicts better survival.", "36680511"),
+  ("Risk scores include GIPSS (mutations and karyotype) and MIPSS70+ v2.0 (adds clinical factors).", "36680511"),
+  ("AlloSCT is the only potentially curative treatment and is indicated for transplant-eligible high- or very-high-risk patients by MIPSS70+ v2.0.", "42324204"),
+  ("Ruxolitinib is the standard JAK inhibitor; momelotinib is particularly effective in symptomatic moderate-to-severe anemia.", "42324204"),
+  ("Pacritinib is FDA-approved for platelets <50 × 10^9/L.", "36680511"),
+ ]),
+])
+
+chap("all", "急性淋巴性白血病 Acute lymphoblastic leukemia (adult)", "", [
+ ("Overview", [
+  ("Multiagent chemotherapy over 2–3 years gives long-term survival of 80%–90% in children but 40%–50% in adults.", "40377367"),
+ ]),
+ ("By subtype", [
+  ("Ph-positive B-ALL: a BCR::ABL1 TKI with chemotherapy or, more recently, blinatumomab gives 5-year survival above 80%; complete molecular remission, especially by NGS, may identify patients who can avoid alloSCT.", "40377367"),
+  ("Ph-negative B-ALL: adding inotuzumab ozogamicin and blinatumomab to chemotherapy backbones (pediatric-inspired or hyper-CVAD) improves MRD negativity, with 4-year survival of 80%–85% in patients able to receive them.", "40377367"),
+  ("Patients ≥60 years: inotuzumab and blinatumomab in place of intensive chemotherapy improve safety and efficacy.", "40377367"),
+  ("T-ALL: regimens with pegylated asparaginase and nelarabine are standard; early T-cell precursor ALL is high risk and alloSCT should be considered.", "40377367"),
+  ("Relapse: the best outcomes come from chemo-immunotherapy combinations followed by CAR T-cell consolidation and alloSCT.", "40377367"),
+ ]),
+ ("MRD and CAR T-cell therapy", [
+  ("The 2026 cross-age consensus endorses bone marrow as the reference MRD specimen and prioritizes MRD over morphology when they disagree.", "43008231"),
+  ("It also adopts standardized MRD assay nomenclature and defines MRD-based remission and relapse; no consensus was reached on isolated BCR::ABL1 reconversion.", "43008231"),
+  ("Three CD19 CAR T-cell products are commercially available for adult B-ALL; a 2026 Delphi study produced 33 consensus statements on selection, bridging, lymphodepletion, toxicity, monitoring and post-CAR T consolidation.", "42154904"),
+ ]),
+])
+
 chap("cll", "慢性淋巴球性白血病 Chronic lymphocytic leukemia", "", [
  ("Diagnosis and work-up", [
   ("CLL is the most common adult leukemia in Western countries (median age at diagnosis 72 years).", "39799061"),
@@ -117,6 +182,36 @@ chap("lym", "淋巴瘤 Lymphoma", "Staging and response (Lugano) · DLBCL", [
   ("Time to progression is the strongest predictor of outcome in relapsed DLBCL.", "40384597"),
   ("Progression within 12 months of first-line chemoimmunotherapy: second-line CAR T-cell therapy; late relapse: platinum-based salvage then high-dose chemotherapy with autologous stem cell rescue.", "40384597"),
   ("Second relapse: CAR T-cell therapy or a CD3×CD20 bispecific antibody in eligible patients.", "40384597"),
+ ]),
+])
+
+chap("hl", "何杰金氏淋巴瘤 Hodgkin lymphoma", "", [
+ ("Classification", [
+  ("Hodgkin lymphoma is about 10% of lymphomas in the US and comprises classical HL and nodular lymphocyte-predominant HL (also called nodular lymphocyte-predominant B-cell lymphoma).", "39239794"),
+  ("Classical HL subtypes: nodular sclerosis, mixed cellularity, lymphocyte depletion and lymphocyte-rich.", "39239794"),
+  ("NLPHL is about 5% of HL; its LP cells lack CD30 but express CD20, it usually presents early-stage with an indolent course, and suspected transformation needs an excisional biopsy.", "40517549"),
+ ]),
+ ("Treatment", [
+  ("Therapy depends on histology, stage and poor prognostic features, with PET response used to adapt treatment.", "39239794"),
+  ("Early stage: abbreviated chemotherapy followed by involved-field radiotherapy; advanced stage: longer chemotherapy, often without radiotherapy.", "39239794"),
+  ("Brentuximab vedotin and anti-PD-1 antibodies are now standardly incorporated into frontline therapy.", "39239794"),
+  ("Relapse: high-dose chemotherapy with ASCT is standard; after ASCT failure, brentuximab vedotin, PD-1 blockade, non-myeloablative alloSCT or a trial.", "39239794"),
+ ]),
+])
+
+chap("ind", "濾泡性與被套細胞淋巴瘤 Follicular & mantle cell lymphoma", "", [
+ ("Follicular lymphoma", [
+  ("Follicular lymphoma is the most common indolent lymphoma; durable responders have near-normal survival, whereas early or repeated relapse or transformation carries serious risk.", "42983026"),
+  ("Progression of disease within 24 months (POD24) is a key factor in treatment sequencing.", "41337699"),
+  ("At relapse, rebiopsy to exclude transformation; lenalidomide-rituximab-based triplets are preferred in most second-line settings, with bispecific antibodies and CAR T-cell therapy from third line.", "42645356"),
+  ("Recent data suggest a portion of patients may be cured with chemoimmunotherapy; MRD is highly predictive of progression but not yet standard.", "42983026"),
+ ]),
+ ("Mantle cell lymphoma", [
+  ("MCL accounts for about 5% of non-Hodgkin lymphoma; blastoid morphology, TP53 aberrancy and Ki-67 >30% predict less durable responses to conventional therapy.", "39578957"),
+  ("Indolent disease may be observed and stage I/II treated with involved-site radiotherapy.", "42722392"),
+  ("Young, fit patients typically receive cytarabine-based induction then ASCT; elderly or unfit patients receive less intensive chemoimmunotherapy; rituximab maintenance (with or without a covalent BTK inhibitor) follows first-line therapy.", "42722392"),
+  ("Relapse: covalent BTK inhibitors, then non-covalent BTK inhibitors or CAR T-cell therapy where available; alloSCT for high-risk or relapsed transplant-eligible patients.", "42722392"),
+  ("EBMT 2025 issued recommendations on indication and sequencing of autoHCT, alloHCT and CAR T-cell therapy in MCL.", "42420469"),
  ]),
 ])
 
