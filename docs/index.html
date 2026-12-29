@@ -864,7 +864,14 @@ function initViews(){
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
 @media print{.pwa-reload{display:none!important}}
+.pwa-share{position:fixed;left:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border:0;border-radius:50%;
+  display:none;place-items:center;background:#0b7285;color:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.45);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pwa-share.show{display:grid}
+.pwa-share svg{width:23px;height:23px}
+.pwa-share:focus-visible{outline:3px solid #0b7285;outline-offset:3px}
+@media print{.pwa-share{display:none!important}}
 </style>
+<button class="pwa-share" id="pwaShare" type="button" title="分享目前畫面" aria-label="分享目前畫面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
 <script>
 {
@@ -872,6 +879,9 @@ function initViews(){
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
   if(b&&standalone&&!framed){b.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  // 分享鍵：App 模式沒有網址列，用系統分享選單（LINE、訊息…）或複製目前畫面的網址
+  const sh=document.getElementById("pwaShare");
+  if(sh&&standalone&&!framed){sh.classList.add("show");sh.addEventListener("click",()=>{ if(typeof share==="function") share(); })}
 }
 </script>
 </body>
