@@ -398,6 +398,80 @@ chap("rcc", "腎細胞癌 Renal cell carcinoma", "Metastatic clear cell", [
  ]),
 ])
 
+chap("ov", "卵巢癌 Ovarian cancer", "Epithelial ovarian, tubal and peritoneal cancer", [
+ ("Newly diagnosed advanced disease", [
+  ("Suspected stage III–IV disease: evaluation by a gynecologic oncologist with CA-125, CT of abdomen and pelvis, and chest imaging; offer germline and somatic testing at diagnosis.", "39841949"),
+  ("Primary cytoreductive surgery if fit and complete cytoreduction is likely; neoadjuvant platinum-taxane chemotherapy if complete cytoreduction is unlikely or perioperative risk is high, after histologic confirmation.", "39841949"),
+  ("Interval cytoreduction after ≤4 cycles of neoadjuvant chemotherapy, then complete six cycles (optional bevacizumab); HIPEC may be offered at interval surgery for stage III with good PS and renal function.", "39841949"),
+ ]),
+ ("PARP inhibitors (ASCO living 2026)", [
+  ("All newly diagnosed advanced patients need genetic testing, plus HRD tumor testing if BRCA-negative.", "42945508"),
+  ("Frontline PARP inhibitor maintenance after platinum response for BRCA1/2-mutated or HRD-positive disease; olaparib plus bevacizumab if bevacizumab was given with first-line chemotherapy.", "42945508"),
+  ("No PARP inhibitor maintenance for non-BRCA HRD-negative or early-stage disease; in recurrence, restrict it mainly to PARP-naïve BRCA-mutated patients responding to platinum, and avoid PARP inhibitor treatment monotherapy outside trials.", "42945508"),
+  ("Monitor for MDS, AML and pulmonary complications.", "42945508"),
+ ]),
+ ("Recurrence (ASCO living 2026)", [
+  ("Platinum-sensitive: platinum doublet (with PLD, paclitaxel or gemcitabine), optionally with bevacizumab followed by bevacizumab maintenance.", "42441925"),
+  ("Platinum-resistant high-grade disease with validated FRα expression: mirvetuximab soravtansine (strong recommendation); other options include PLD, weekly or 3-weekly paclitaxel, bevacizumab with chemotherapy, or relacorilant with nab-paclitaxel.", "42441925"),
+  ("Evidence is insufficient to recommend secondary cytoreduction or HIPEC routinely; secondary cytoreduction may be discussed in platinum-sensitive recurrence when complete gross resection is highly achievable.", "42441925"),
+ ]),
+])
+
+chap("endo", "子宮內膜癌 Endometrial cancer", "", [
+ ("Staging and molecular classification", [
+  ("FIGO 2023 staging adds tumor biology (histologic subtype, lymphovascular space invasion and molecular classification) to refined anatomical factors.", "40744042"),
+  ("TCGA showed molecular classification outperforms histology for prognosis; all patients should now have a tumor molecular profile and a lymph node assessment.", "41234151"),
+  ("ESGO-ESTRO-ESP 2025 divides endometrial cancer into 4 risk categories with specific adjuvant treatment; standard therapy for stage I–III is surgery followed by radiotherapy as indicated.", "41234151"),
+ ]),
+])
+
+chap("npc", "鼻咽癌 Nasopharyngeal carcinoma", "CSCO–ASCO 2026", [
+ ("Stage IB–III", [
+  ("Definitive treatment uses image-guided IMRT with MRI-based target delineation and cisplatin-based concurrent chemoradiotherapy, with chemotherapy sequencing adapted to stage and biologic risk.", "43008242"),
+  ("Preferred induction regimens are gemcitabine-cisplatin or docetaxel-cisplatin-fluorouracil; metronomic capecitabine is an adjuvant option for higher residual risk after chemoradiotherapy.", "43008242"),
+  ("No recommendation for or against routinely adding a PD-1 inhibitor to induction-concurrent chemoradiotherapy, because overall survival data are immature.", "43008242"),
+ ]),
+ ("Recurrent or metastatic", [
+  ("First line: platinum chemotherapy plus a PD-1 inhibitor, then PD-1 maintenance for up to 2 years.", "43008245"),
+  ("Selected responders may receive oral maintenance chemotherapy or locoregional consolidation IMRT; isolated locoregional recurrence may be treated with salvage surgery or re-irradiation.", "43008245"),
+ ]),
+])
+
+chap("mel", "黑色素瘤 Melanoma", "Cutaneous melanoma", [
+ ("Surgery", [
+  ("Excise with 1–2 cm margins; offer sentinel lymph node biopsy for thickness ≥1.0 mm, or ≥0.8 mm with additional histologic risk factors, for staging.", "39709737"),
+ ]),
+ ("Perioperative therapy", [
+  ("ASCO 2023 recommends neoadjuvant pembrolizumab for resectable stage IIIB–IV disease. The 2024 European guideline also offers neoadjuvant ipilimumab plus nivolumab for macroscopic resectable disease.", "37579248 | 39709737"),
+  ("Adjuvant nivolumab or pembrolizumab for resected stage IIB–C; for stage III anti-PD-1 or, if BRAF V600-mutated, dabrafenib plus trametinib.", "37579248 39709737"),
+ ]),
+ ("Advanced disease", [
+  ("First line is anti-PD-1 alone or combined with anti-CTLA-4 or anti-LAG-3. ASCO prefers nivolumab plus ipilimumab followed by nivolumab over BRAF/MEK inhibitors.", "39709737 | 37579248"),
+  ("BRAF V600-mutated disease with primary resistance to immunotherapy: BRAF/MEK inhibitors second line; tumor-infiltrating lymphocyte therapy is another second-line option.", "39709737"),
+ ]),
+])
+
+chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile neutropenia · G-CSF · TLS · hypercalcemia", [
+ ("Febrile neutropenia", [
+  ("Give the first dose of empirical antibiotics within 1 hour of triage.", "29461916"),
+  ("Select outpatient candidates by clinical judgment or a validated tool such as the MASCC index, and observe for ≥4 hours before discharge.", "29461916"),
+  ("Outpatient regimen: oral fluoroquinolone plus amoxicillin-clavulanate (clindamycin if penicillin-allergic), unless fluoroquinolone prophylaxis was used; re-evaluate for admission if no defervescence after 2–3 days.", "29461916"),
+ ]),
+ ("Myeloid growth factors (ASCO 2026)", [
+  ("Primary CSF prophylaxis is warranted when febrile neutropenia risk is about 20% or higher and no equally effective regimen without CSF exists.", "41740078"),
+  ("Below 20% risk, CSF prophylaxis may be warranted for patients at high risk from age, medical history or disease characteristics.", "41740078"),
+ ]),
+ ("Tumor lysis syndrome", [
+  ("TLS releases potassium, phosphorus and nucleic acids into the blood and can be fatal; hydration is central to prophylaxis and management.", "37579533"),
+  ("Uric acid is well controlled with current agents, so monitoring and treating hyperkalemia and hyperphosphatemia remain critical.", "37579533"),
+ ]),
+ ("Hypercalcemia of malignancy", [
+  ("Treat with denosumab or an IV bisphosphonate (strong recommendation); denosumab is suggested over a bisphosphonate.", "36545746"),
+  ("Severe hypercalcemia: calcitonin plus an IV bisphosphonate or denosumab initially; refractory or recurrent on bisphosphonate: denosumab.", "36545746"),
+  ("Treating the underlying malignancy is key to control and preventing recurrence.", "36545746"),
+ ]),
+])
+
 chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune checkpoint inhibitors", [
  ("Grade-based management", [
   ("Grade 1: continue the checkpoint inhibitor with close monitoring, except for some neurologic, hematologic and cardiac toxicities.", "34724392"),
