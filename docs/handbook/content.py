@@ -1,0 +1,233 @@
+# 血液腫瘤重點筆記 內容檔
+# 每一條 = ("英文內容", "PMID PMID")；多句條目可用 | 依句分組來源（組數須等於句數），整條只有一組來源時每句共用。
+# 純數字為 PubMed PMID（書目在 refs.json）。執行 python3 docs/handbook/build.py 重新產生 index.html 與 HANDBOOK.md。
+CH = []
+def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs=secs))
+def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
+
+chap("upd", "近兩年指引更新 Guideline & consensus update", "2025–2026 · guidelines, consensus statements and classification proposals", [
+ ("Read first: what changed", [
+  T(["Topic", "Update", "Key change"], [
+    ["AML", "ELN 2027 (Blood 2026)", "Revised genetic risk for intensive and less-intensive therapy; refined response criteria; MRD integrated into practice"],
+    ["Classification", "Classification Advancement Meeting (Blood 2026)", "Harmonizes WHO-HAEM5 and ICC; framework for the upcoming 6th edition WHO classification"],
+    ["High-risk myeloma", "IMS/IMWG consensus (JCO 2025)", "Consensus Genomic Staging: del(17p) >20% and/or TP53 mutation, IgH translocation plus 1q+/del(1p32), del(1p32) combinations, or β2M ≥5.5 mg/L with normal creatinine"],
+    ["Myeloma therapy", "ASCO–Ontario Health living guideline (JCO 2026)", "Anti-CD38 quadruplet with VRd for transplant-eligible and suitable transplant-ineligible patients"],
+    ["Iron deficiency", "ASH diagnosis guideline (Blood Adv 2026)", "Population-specific ferritin thresholds; diagnose iron deficiency irrespective of anemia; guidance in inflammation"],
+    ["PNH", "IPIG Delphi consensus (Am J Hematol 2026)", "Diagnosis needs a GPI-AP-deficient population plus disease activity; clone ≥1% by conventional flow cytometry"],
+    ["Early breast cancer", "St Gallen 2025 (Ann Oncol 2025)", "Platinum chemotherapy in TNBC; avoid sentinel node surgery in many low-risk ER-positive cancers"],
+  ], "43170817 43170798 40489728 41494138 42747316 43158024 41072918", "Details in each chapter"),
+ ]),
+ ("Hematologic malignancies", [
+  ("The 2027 ELN edition updates classification, molecular diagnostics, genetic risk, response assessment and treatment, and adds guidance on managing adverse events of newer targeted agents.", "43170817"),
+  ("ELN-DAVID (2026) is a companion technical note: FLT3-ITD MRD testing by NGS for patients in remission is now recommended by the updated standard-of-care guidelines.", "42237660"),
+  ("CAM myeloid proposal: a broader category of myeloid neoplasms with biallelic TP53 inactivation, new entities with UBTF tandem duplications and DDX41 mutations, and expanded genetically defined AML, B-ALL and T-ALL subtypes.", "43170798"),
+  ("CAM lymphoid proposal: reorganized follicular lymphoma, molecularly defined subsets of DLBCL NOS, the concept of dark zone B-cell lymphoma, and biologically defined subtypes of mature T-cell lymphoma.", "43170797"),
+  ("CAM germline proposal: a unified framework for genetic tumor syndromes predisposing to hematologic neoplasms, organized by presenting phenotype, with recommendations on which patients warrant germline assessment.", "43170793"),
+ ]),
+ ("Non-malignant hematology", [
+  ("ASH 2026 iron deficiency guideline: 5 recommendations, developed with GRADE, covering ferritin thresholds for specific populations and diagnosis in persons with inflammation.", "42747316"),
+  ("IPIG 2026 classifies PNH as classical hemolytic/thrombotic cPNH, cPNH with clinically significant cytopenias, or a GPI-AP-deficient population without cPNH.", "43158024"),
+ ]),
+])
+
+chap("aml", "急性骨髓性白血病 Acute myeloid leukemia", "", [
+ ("Epidemiology and classification", [
+  ("AML is diagnosed mainly at older age (median 68 years); estimated 5-year overall survival is 32%, up to 50% in young patients and less than 10% in patients older than 60.", "39936576"),
+  ("APL, usually with PML::RARA, accounts for 5%–10% of AML and has an excellent prognosis. It is generally treated with ATRA plus arsenic trioxide, with additional chemotherapy when WBC is >10 × 10^9/L.", "39936576"),
+  ("WHO-HAEM5 sets no minimum blast count for AML with defining genetic abnormalities, except AML with BCR::ABL1 and AML with CEBPA bZIP mutation (≥20%); the ICC requires ≥10% blasts for AML with recurrent genetic abnormalities.", "39936576"),
+  ("The ICC added MDS/AML for 10%–19% blasts, recognizing biology and prognosis similar to cases with ≥20% blasts.", "39936576"),
+  ("BCR::ABL1 AML requires ≥20% blasts (rather than ≥10%) to separate it from CML in accelerated phase.", "39936576"),
+  ("Germline DDX41 AML: male predominance, presentation in the seventh decade, low WBC and blast counts, and a more favorable prognosis than DDX41 wild-type disease.", "39936576"),
+ ]),
+ ("Genetic risk (ELN 2022) and newer models", [
+  ("ELN 2022 revised the genetic risk classification and response criteria and added treatment recommendations after the arrival of FLT3, IDH1, IDH2 and BCL2 inhibitors.", "35797463"),
+  ("In ELN 2022 the FLT3-ITD allelic ratio is no longer used: FLT3-ITD AML is intermediate risk regardless of allelic ratio or NPM1 status, reflecting FLT3 inhibitors and MRD-guided decisions.", "39936576"),
+  ("AML with myelodysplasia-related gene mutations (ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1 or ZRSR2) is adverse risk, except when a favorable-risk defining aberration is present.", "39936576"),
+  ("ELN 2022 risk was derived from intensively treated patients and has limited prognostic value with less-intensive, mainly venetoclax-based, therapy.", "39936576"),
+  ("For HMA plus venetoclax, a 4-gene signature separates TP53-mutated (lower benefit), FLT3-ITD/NRAS/KRAS-mutated (intermediate) and none of these (favorable).", "39936576"),
+  ("In a UK real-world venetoclax cohort, the ELN 2024 less-intensive classification discriminated slightly better than ELN 2022 (C-index 0.568 versus 0.542).", "39936576"),
+ ]),
+ ("MRD", [
+  ("Multiparameter flow cytometry and RT-qPCR, the two most used MRD methods, each detect one malignant cell in 10^4; the first post-treatment MRD is measured in marrow after two cycles.", "39936576"),
+  ("The prognostic value of MRD is established after both intensive and less-intensive therapy.", "39936576"),
+  ("NPM1-mutated AML with NPM1 MRD positivity by PCR after induction: alloSCT in first remission improved 3-year OS (61% versus 24%), with no benefit in MRD-negative patients.", "39936576"),
+  ("ELN 2027 integrates MRD assessment into clinical practice.", "43170817"),
+ ]),
+ ("Treatment", [
+  ("Fitness should describe eligibility for a specific treatment, not a binary yes/no for intensive chemotherapy, and should include quality of life, patient preferences, social support and early palliative care.", "39913928"),
+  ("RATIFY: adding midostaurin to 7 + 3 improved survival in newly diagnosed FLT3-mutated AML (ages 18–59); the FDA approval covers all FLT3-mutated patients eligible for intensive chemotherapy.", "39936576"),
+  ("Quizartinib was approved in July 2023 for newly diagnosed FLT3-mutated AML together with 7 + 3 and high-dose cytarabine consolidation.", "39936576"),
+  ("MORPHO: post-transplant gilteritinib maintenance improved relapse-free survival in FLT3-ITD AML only when FLT3-ITD MRD was detectable before or after alloSCT.", "39936576"),
+  ("Ivosidenib and enasidenib are approved for relapsed/refractory IDH1- and IDH2-mutated AML; ivosidenib is also approved for newly diagnosed AML, with azacitidine or as monotherapy.", "39936576"),
+  ("Revumenib, a menin inhibitor, is approved for relapsed/refractory KMT2A-rearranged AML based on AUGMENT-101.", "39936576"),
+  ("Adverse-risk patients have the best chance of long-term survival with alloSCT in first remission; a UK MRC analysis suggests transplanting intermediate-risk patients only in second remission.", "39936576"),
+ ]),
+])
+
+chap("mds", "骨髓化生不良症候群 Myelodysplastic syndromes", "", [
+ ("Diagnosis and classification", [
+  ("MDS are myeloid disorders with peripheral cytopenias and a risk of transformation to AML, more frequent in older men and after cytotoxic therapy.", "42400116"),
+  ("Diagnosis rests on dysplasia in the bone marrow aspirate and biopsy; karyotype, flow cytometry and molecular genetics are complementary.", "42400116"),
+  ("The 2022 WHO classification renamed MDS myelodysplastic neoplasms.", "42400116"),
+ ]),
+ ("Risk stratification: IPSS-M", [
+  ("IPSS-M was built from 2957 patients profiled for mutations in 152 genes and validated in 754 Japanese patients.", "38319256"),
+  ("At least one oncogenic alteration was found in 94% of patients; TP53 multihit, FLT3 mutations and MLL-PTD were the top adverse genetic predictors, whereas SF3B1 mutations were favorable depending on co-mutations.", "38319256"),
+  ("IPSS-M combines blood counts, cytogenetics and mutations in 31 genes into six risk categories, and restratified 46% of patients compared with IPSS-R.", "38319256"),
+  ("IPSS-M applies to primary and secondary/therapy-related MDS, and a web calculator handles missing values.", "38319256"),
+  ("IPSS-R and IPSS-M are the most commonly used scoring systems.", "42400116"),
+ ]),
+ ("Treatment goals", [
+  ("Lower-risk MDS: reduce transfusion needs and progression to higher-risk disease or AML, and improve survival; higher-risk MDS: prolong survival.", "42400116"),
+  ("Luspatercept and oral decitabine/cedazuridine were approved in 2020, and imetelstat in 2024 for transfusion-dependent lower-risk MDS.", "42400116"),
+  ("Other options include growth factors, lenalidomide, hypomethylating agents, intensive chemotherapy and allogeneic transplantation.", "42400116"),
+  ("No combination has beaten single-agent azacitidine, there is no approved therapy after HMA failure, and alloSCT remains the only curative approach.", "42400116"),
+ ]),
+])
+
+chap("cll", "慢性淋巴球性白血病 Chronic lymphocytic leukemia", "", [
+ ("Diagnosis and work-up", [
+  ("CLL is the most common adult leukemia in Western countries (median age at diagnosis 72 years).", "39799061"),
+  ("CLL requires ≥5 × 10^9/L clonal B lymphocytes with the typical phenotype (CD19, CD5, CD20, CD23, light-chain restriction) by flow cytometry, persisting for at least 3 months.", "39799061"),
+  ("Cytopenia caused by a typical marrow infiltrate establishes the diagnosis regardless of the lymphocyte count; CLL and SLL are one disease and are treated the same way.", "39799061"),
+  ("Before first treatment: 4-probe FISH, IGHV mutational status and TP53 mutation testing; repeat TP53 testing before each relapse treatment.", "39799061"),
+  ("iwCLL 2018 updated response criteria, the use of MRD, and assessment and prophylaxis of viral infections.", "29540348"),
+ ]),
+ ("Treatment", [
+  ("Treat only symptomatic patients who meet iwCLL criteria for active disease; targeted therapy is preferred over chemoimmunotherapy.", "39799061"),
+  ("del(17p) and/or TP53 mutation: a continuous second-generation covalent BTK inhibitor is the best first-line option.", "39799061"),
+  ("Without TP53 aberration and with mutated IGHV, time-limited BCL2 inhibitor-based therapy is the first choice; with unmutated IGHV, continuous BTK inhibitor or finite BCL2 inhibitor therapy are both valid.", "39799061"),
+ ]),
+])
+
+chap("lym", "淋巴瘤 Lymphoma", "Staging and response (Lugano) · DLBCL", [
+ ("Staging and response: Lugano classification", [
+  ("FDG PET-CT is part of standard staging for FDG-avid lymphomas.", "25113753"),
+  ("Modified Ann Arbor terminology describes disease extent; A/B symptom suffixes are kept only for Hodgkin lymphoma.", "25113753"),
+  ("Bone marrow biopsy is no longer needed for routine staging of Hodgkin lymphoma and most DLBCL.", "25113753"),
+  ("Treatment groups: limited (stage I–II nonbulky) versus advanced (stage III–IV); stage II bulky is assigned by histology and prognostic factors.", "25113753"),
+  ("Response in FDG-avid histologies is assessed by PET-CT with the 5-point scale; routine surveillance scans are discouraged.", "25113753"),
+ ]),
+ ("DLBCL: first line", [
+  ("Fit patients: pola-R-CHP or R-CHOP; elderly or frail patients: R-mini-CHOP or palliation.", "41654318"),
+  ("Diagnosis should rest on an excisional or incisional lymph node biopsy reviewed by an experienced hematopathologist.", "41129029"),
+  ("Interim PET- or ctDNA-guided escalation or de-escalation and cell-of-origin-targeted approaches remain investigational.", "41654318"),
+ ]),
+ ("DLBCL: relapse", [
+  ("Time to progression is the strongest predictor of outcome in relapsed DLBCL.", "40384597"),
+  ("Progression within 12 months of first-line chemoimmunotherapy: second-line CAR T-cell therapy; late relapse: platinum-based salvage then high-dose chemotherapy with autologous stem cell rescue.", "40384597"),
+  ("Second relapse: CAR T-cell therapy or a CD3×CD20 bispecific antibody in eligible patients.", "40384597"),
+ ]),
+])
+
+chap("mm", "多發性骨髓瘤 Multiple myeloma", "", [
+ ("Diagnosis", [
+  ("Myeloma requires ≥10% clonal marrow plasma cells or a biopsy-proven plasmacytoma plus at least one myeloma-defining event.", "42613778"),
+  ("Myeloma-defining events: CRAB (hypercalcemia, renal failure, anemia, lytic lesions), clonal plasmacytosis ≥60%, involved/uninvolved FLC ratio ≥100 (with involved FLC ≥100 mg/L and urine M-protein ≥200 mg/24 h), or more than one focal lesion on MRI.", "42613778"),
+ ]),
+ ("High-risk disease", [
+  ("IMS/IMWG Consensus Genomic Staging defines high risk by at least one of: del(17p) >20% clonal fraction and/or TP53 mutation; t(4;14), t(14;16) or t(14;20) with 1q+ and/or del(1p32); monoallelic del(1p32) with 1q+ or biallelic del(1p32); or β2-microglobulin ≥5.5 mg/L with creatinine <1.2 mg/dL.", "40489728"),
+  ("Traditional prognostic factors derived from older therapies no longer capture risk well in the era of triplet and quadruplet regimens.", "40489728"),
+  ("EMN functional high risk: progression within 18 months of starting first-line therapy without high-risk cytogenetics, seen in about 20% of newly diagnosed patients.", "40926508"),
+ ]),
+ ("Treatment", [
+  ("Transplant-eligible: quadruplet daratumumab or isatuximab with bortezomib, lenalidomide and dexamethasone, then ASCT and at least lenalidomide maintenance; selected standard-risk patients can delay transplant until first relapse.", "41494138 42613778"),
+  ("Suitable transplant-ineligible patients should also be offered an anti-CD38 quadruplet. Frail transplant-ineligible patients receive a triplet: anti-CD38 antibody with lenalidomide-dexamethasone, or VRd.", "41494138 | 42613778"),
+  ("Standard maintenance is lenalidomide with daratumumab or isatuximab; lenalidomide stops after 2 years in standard-risk patients, and bortezomib-lenalidomide is an option for high risk.", "42613778"),
+  ("Relapsed or refractory disease should be offered triplet therapy or T-cell redirecting therapy. Major options are CAR T-cell therapy, bispecific antibodies, triplet regimens and belantamab mafadotin.", "41494138 | 42613778"),
+  ("High-risk smoldering myeloma: daratumumab (3 years) may be offered.", "41494138 42613778"),
+ ]),
+])
+
+chap("vte", "癌症相關血栓 Cancer-associated thrombosis", "", [
+ ("Treatment", [
+  ("Initial and maintenance treatment of cancer-associated VTE: LMWH, or a DOAC when gastrointestinal or genitourinary bleeding risk is not high and there are no strong drug interactions or absorption problems.", "35772465"),
+  ("Treat for at least 6 months with LMWH or a DOAC.", "35772465"),
+  ("ASCO 2023 added apixaban as a treatment option with a strong recommendation based on high-quality evidence.", "37075273"),
+  ("ASH 2021 strongly recommends LMWH for initial treatment and conditionally recommends a DOAC for short-term treatment and LMWH or a DOAC for long-term treatment.", "33570602"),
+ ]),
+ ("Prophylaxis", [
+  ("Do not give thromboprophylaxis to ambulatory patients on chemotherapy at low VTE risk (strong recommendation); LMWH or a DOAC can be used when VTE risk is high.", "33570602"),
+  ("Hospitalized medical patients with cancer: thromboprophylaxis is conditionally recommended.", "33570602"),
+  ("After major abdominopelvic cancer surgery: extended prophylaxis for 4 weeks with LMWH if bleeding risk is not high.", "35772465"),
+  ("ASCO 2023 added apixaban or rivaroxaban as options for extended thromboprophylaxis after cancer surgery (weak recommendation).", "37075273"),
+  ("Locally advanced or metastatic pancreatic cancer on anticancer therapy with low bleeding risk: primary prophylaxis with LMWH, rivaroxaban or apixaban.", "35772465"),
+ ]),
+])
+
+chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH", [
+ ("Iron deficiency", [
+  ("Iron deficiency is the most common micronutrient deficiency and progresses to anemia when untreated.", "42747316"),
+  ("ASH 2026 prioritizes diagnosing iron deficiency irrespective of anemia, using population-specific serum ferritin thresholds, with separate guidance for persons with inflammation.", "42747316"),
+ ]),
+ ("Paroxysmal nocturnal hemoglobinuria", [
+  ("PNH presents with intravascular hemolysis, bone marrow failure and thrombosis.", "43158024"),
+  ("Classical PNH requires a GPI-AP-deficient population plus disease activity (complement-mediated intravascular hemolysis or thrombosis); a clone ≥1% by conventional flow cytometry is appropriate when interpreted in context.", "43158024"),
+  ("Test by flow cytometry when two or more suggestive features are present or in associated conditions: DAT-negative hemolysis, unexplained venous thrombosis (especially atypical sites), aplastic anemia or MDS.", "42675626"),
+  ("Prefer high-sensitivity flow cytometry on neutrophils and erythrocytes (lower limit of quantification 0.01%), and retest the clone annually.", "42675626"),
+ ]),
+])
+
+chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers and staging", [
+ ("Biomarker testing", [
+  ("Molecular testing may use cytology samples; immunohistochemistry should not be used for EGFR testing.", "29355391"),
+  ("Test ROS1 in all adenocarcinomas; NGS panels should also cover ERBB2, MET, BRAF, KRAS and RET.", "29355391"),
+  ("ALK and ROS1 immunohistochemistry is an alternative to FISH; cell-free DNA can rule in targetable mutations when tissue is limited.", "29355391"),
+  ("ASCO living guidelines (2026.3.0) give separate stage IV recommendations for NSCLC with and without driver alterations, updated by continuous systematic review.", "41632926 41632927"),
+ ]),
+ ("Staging (TNM 9th edition data)", [
+  ("Spread through air spaces (STAS) was found in 22.9% of 4061 resected stage I NSCLC and predicted worse recurrence-free and overall survival independently of visceral pleural invasion.", "38508515"),
+  ("IASLC recommends recording STAS as a histologic descriptor in the 9th edition TNM.", "38508515"),
+  ("In the 9th edition database, EGFR-mutated tumors had better overall survival at every stage, ALK-positive tumors only at stage IV, and stage I KRAS-mutated tumors worse survival.", "40920144"),
+ ]),
+])
+
+chap("br", "乳癌 Breast cancer", "Early breast cancer", [
+ ("Axillary surgery", [
+  ("Omit routine sentinel lymph node biopsy in women ≥50 years, postmenopausal, with a negative axillary ultrasound and a grade 1–2, ≤2 cm, HR-positive/HER2-negative cancer treated with breast-conserving therapy.", "40209128"),
+  ("No axillary dissection for node-negative disease, or for one or two positive sentinel nodes with breast-conserving surgery and whole-breast radiotherapy.", "40209128"),
+  ("After mastectomy for cN0 tumors ≤5 cm with one or two positive sentinel nodes, postmastectomy radiotherapy with regional nodal irradiation may replace axillary dissection.", "40209128"),
+ ]),
+ ("St Gallen 2025", [
+  ("Key changes: wider use of hypofractionated and ultra-hypofractionated radiotherapy, platinum chemotherapy in triple-negative disease, biological risk markers to decide on anthracyclines, and immunotherapy in triple-negative and some ER-low tumors.", "41072918"),
+  ("St Gallen 2025 also addresses genetic testing, oligometastatic disease, local-regional recurrence, neuropathy and sexual health in survivorship.", "41072918"),
+ ]),
+ ("Follow-up", [
+  ("Follow-up consists of regular history, physical examination and mammography, in person or virtually; patients at high risk, such as locally advanced disease or residual disease after neoadjuvant chemotherapy, need closer surveillance.", "42462191"),
+ ]),
+])
+
+chap("crc", "大腸直腸癌 Colorectal cancer", "", [
+ ("Metastatic disease: first line by biomarker", [
+  ("Untreated, initially unresectable disease: doublet chemotherapy should be offered, or triplet chemotherapy may be offered.", "36252154"),
+  ("MSI-high/dMMR: pembrolizumab first line.", "36252154"),
+  ("MSS/pMMR, RAS wild-type: chemotherapy plus anti-EGFR for left-sided tumors, chemotherapy plus anti-VEGF for right-sided tumors.", "36252154"),
+  ("BRAF V600E after at least one prior line: encorafenib plus cetuximab.", "36252154"),
+ ]),
+ ("Metastatic disease: local therapy", [
+  ("Selected peritoneal metastases: cytoreductive surgery with systemic chemotherapy; HIPEC is not recommended.", "36252154"),
+  ("Resectable liver metastases: perioperative chemotherapy or surgery alone; SBRT may follow systemic therapy for liver oligometastases not suitable for resection, and SIRT is not routine.", "36252154"),
+ ]),
+ ("Stage II colon cancer: adjuvant therapy", [
+  ("Adjuvant chemotherapy is not routine for stage II without high-risk features; T4 tumors should be offered it.", "34936379"),
+  ("Other high-risk features (fewer than 12 nodes examined, perineural or lymphovascular invasion, poor differentiation, obstruction, perforation, BD3 tumor budding) may justify adjuvant chemotherapy.", "34936379"),
+  ("dMMR/MSI tumors should not routinely receive adjuvant chemotherapy; if given because of high-risk features, use an oxaliplatin-containing regimen.", "34936379"),
+ ]),
+])
+
+chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune checkpoint inhibitors", [
+ ("Grade-based management", [
+  ("Grade 1: continue the checkpoint inhibitor with close monitoring, except for some neurologic, hematologic and cardiac toxicities.", "34724392"),
+  ("Grade 2: hold for most toxicities and consider resuming when symptoms return to grade ≤1; corticosteroids may be given.", "34724392"),
+  ("Grade 3: generally hold and start high-dose corticosteroids, tapered over at least 4–6 weeks; refractory cases may need other immunosuppressants.", "34724392"),
+  ("Grade 4: usually discontinue permanently, except endocrinopathies controlled with hormone replacement.", "34724392"),
+ ]),
+])
+
+chap("sup", "支持性照護 Supportive care", "Antiemetics", [
+ ("Antiemetics (ASCO 2020)", [
+  ("Keep dexamethasone in guideline-based antiemetic prophylaxis when checkpoint inhibitors are given with chemotherapy.", "32658626"),
+  ("Checkpoint inhibitors alone or in combination with another checkpoint inhibitor do not need routine antiemetic prophylaxis.", "32658626"),
+  ("Olanzapine may be added in hematopoietic stem cell transplantation, and a 5-mg olanzapine dose is an option in adults.", "32658626"),
+ ]),
+])
