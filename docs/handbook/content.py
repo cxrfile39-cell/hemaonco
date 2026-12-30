@@ -252,7 +252,7 @@ chap("vte", "癌症相關血栓 Cancer-associated thrombosis", "", [
  ]),
 ])
 
-chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH", [
+chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia", [
  ("Iron deficiency", [
   ("Iron deficiency is the most common micronutrient deficiency and progresses to anemia when untreated.", "42747316"),
   ("ASH 2026 prioritizes diagnosing iron deficiency irrespective of anemia, using population-specific serum ferritin thresholds, with separate guidance for persons with inflammation.", "42747316"),
@@ -263,7 +263,21 @@ chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH", [
   ("Test by flow cytometry when two or more suggestive features are present or in associated conditions: DAT-negative hemolysis, unexplained venous thrombosis (especially atypical sites), aplastic anemia or MDS.", "42675626"),
   ("Prefer high-sensitivity flow cytometry on neutrophils and erythrocytes (lower limit of quantification 0.01%), and retest the clone annually.", "42675626"),
  ]),
-])
+ ("Immune thrombocytopenia", [
+  ("ITP is still a diagnosis of exclusion based on clinical assessment, blood count and smear; platelet antibody and thrombopoiesis tests are supportive, not definitive.", "42660536"),
+  ("Critical ITP bleeding (e.g. intracranial or hemodynamically unstable): combine high-dose corticosteroids, high-dose IVIG, platelet transfusion, tranexamic acid and a TPO receptor agonist (strong recommendations).", "41637560"),
+  ("Urgent splenectomy is conditionally recommended when other treatments fail; recombinant factor VIIa is conditionally not recommended because of thrombosis risk.", "41637560"),
+ ]),
+ ("Thrombotic thrombocytopenic purpura", [
+  ("TTP is a life-threatening thrombotic microangiopathy; ADAMTS13 activity is the diagnostic gold standard.", "42808878"),
+  ("Suspected acute immune TTP: start plasma exchange, corticosteroids and caplacizumab immediately; with rituximab, this standard care was associated with 2.2% mortality versus 12.2% historically.", "42808878"),
+  ("ISTH 2025: no change to immune TTP recommendations; congenital TTP in remission should receive ADAMTS13 replacement, preferably recombinant ADAMTS13 over fresh frozen plasma.", "40533296"),
+ ]),
+ ("Hemophilia", [
+  ("ISTH 2024 strongly recommends prophylactic over episodic treatment for severe and moderately severe hemophilia A and B.", "39043543"),
+  ("Acquired hemophilia A: isolated prolonged aPTT, low FVIII activity and a FVIII inhibitor (Bethesda or Nijmegen assay).", "42657325"),
+  ("Treat bleeding with bypassing agents or recombinant porcine FVIII, consider emicizumab prophylaxis, eradicate the inhibitor with corticosteroids alone or with cyclophosphamide or rituximab, and follow for at least 2 years after remission.", "42657325"),
+ ]),])
 
 chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers and staging", [
  ("Biomarker testing", [
@@ -277,7 +291,11 @@ chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers and staging", [
   ("IASLC recommends recording STAS as a histologic descriptor in the 9th edition TNM.", "38508515"),
   ("In the 9th edition database, EGFR-mutated tumors had better overall survival at every stage, ALK-positive tumors only at stage IV, and stage I KRAS-mutated tumors worse survival.", "40920144"),
  ]),
-])
+ ("Small cell lung cancer", [
+  ("Limited stage: concurrent platinum-etoposide chemoradiotherapy, then consolidation durvalumab for patients without progression.", "42618851"),
+  ("Extensive stage: platinum-etoposide plus a PD-L1 inhibitor first line; maintenance lurbinectedin plus atezolizumab and second-line tarlatamab are options for selected patients.", "42618851"),
+  ("Brain management emphasizes baseline MRI and surveillance, selective prophylactic cranial irradiation, stereotactic radiosurgery when appropriate, and neuroprotection during whole-brain radiotherapy.", "42618851"),
+ ]),])
 
 chap("br", "乳癌 Breast cancer", "Early breast cancer", [
  ("Axillary surgery", [
@@ -425,13 +443,27 @@ chap("endo", "子宮內膜癌 Endometrial cancer", "", [
  ]),
 ])
 
-chap("npc", "鼻咽癌 Nasopharyngeal carcinoma", "CSCO–ASCO 2026", [
- ("Stage IB–III", [
+chap("cx", "子宮頸癌 Cervical cancer", "", [
+ ("Locally advanced disease", [
+  ("Definitive concurrent chemoradiotherapy is standard; KEYNOTE-A18 supports pembrolizumab with chemoradiotherapy then maintenance for high-risk disease, while CALLA was negative.", "43230006"),
+  ("OUTBACK showed no overall survival benefit from routine carboplatin-paclitaxel consolidation after chemoradiotherapy; INTERLACE supports induction chemotherapy before chemoradiotherapy in selected patients.", "43230006"),
+ ]),
+ ("Metastatic disease", [
+  ("Survival has improved with checkpoint inhibitors (KEYNOTE-826, BEATcc, EMPOWER-Cervical 1), anti-angiogenic therapy and antibody-drug conjugates such as tisotumab vedotin.", "41590369"),
+ ]),
+])
+
+chap("npc", "頭頸癌 Head and neck cancer", "HNSCC · nasopharyngeal carcinoma", [
+ ("Head and neck squamous cell carcinoma", [
+  ("KEYNOTE-689: perioperative pembrolizumab added to surgery and risk-adapted adjuvant therapy improved event-free survival in resectable locally advanced HNSCC without compromising surgery; the June 2025 FDA approval is limited to PD-L1 CPS ≥1.", "42992346"),
+  ("Phase III trials adding PD-1/PD-L1 blockade to definitive chemoradiotherapy showed no meaningful survival benefit.", "42992346"),
+ ]),
+ ("Nasopharyngeal carcinoma, stage IB–III (CSCO–ASCO 2026)", [
   ("Definitive treatment uses image-guided IMRT with MRI-based target delineation and cisplatin-based concurrent chemoradiotherapy, with chemotherapy sequencing adapted to stage and biologic risk.", "43008242"),
   ("Preferred induction regimens are gemcitabine-cisplatin or docetaxel-cisplatin-fluorouracil; metronomic capecitabine is an adjuvant option for higher residual risk after chemoradiotherapy.", "43008242"),
   ("No recommendation for or against routinely adding a PD-1 inhibitor to induction-concurrent chemoradiotherapy, because overall survival data are immature.", "43008242"),
  ]),
- ("Recurrent or metastatic", [
+ ("Nasopharyngeal carcinoma, recurrent or metastatic", [
   ("First line: platinum chemotherapy plus a PD-1 inhibitor, then PD-1 maintenance for up to 2 years.", "43008245"),
   ("Selected responders may receive oral maintenance chemotherapy or locoregional consolidation IMRT; isolated locoregional recurrence may be treated with salvage surgery or re-irradiation.", "43008245"),
  ]),
@@ -470,7 +502,9 @@ chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile 
   ("Severe hypercalcemia: calcitonin plus an IV bisphosphonate or denosumab initially; refractory or recurrent on bisphosphonate: denosumab.", "36545746"),
   ("Treating the underlying malignancy is key to control and preventing recurrence.", "36545746"),
  ]),
-])
+ ("CAR T-cell neurotoxicity beyond ICANS", [
+  ("EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome.", "40179916"),
+ ]),])
 
 chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune checkpoint inhibitors", [
  ("Grade-based management", [
