@@ -1,0 +1,423 @@
+{
+ "updated": "2026-12-28",
+ "weeks": [
+  {
+   "issue": "2026-12-28",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "items": [
+    {
+     "pmid": "43242134",
+     "title": "British Society for Haematology guidelines for the diagnosis and management of primary central nervous system and primary vitreoretinal diffuse large B-cell lymphoma.",
+     "journal": "Br J Haematol",
+     "date": "2026-12-25",
+     "author": "Cwynarski K",
+     "doi": "10.1111/bjh.71031",
+     "cats": [
+      "ASH · 600s: Aggressive Non-Hodgkin Lymphomas"
+     ]
+    },
+    {
+     "pmid": "43237623",
+     "title": "Kindergarten-12th grade prevention: recommendations for meaningfully engaging school districts in cancer prevention activities.",
+     "journal": "J Natl Cancer Inst",
+     "date": "2026-12-24",
+     "author": "Oestman KB",
+     "doi": "10.1093/jnci/djag502",
+     "cats": [
+      "ASCO · Prevention, Risk Reduction, and Hereditary Cancer"
+     ]
+    },
+    {
+     "pmid": "43234159",
+     "title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH.",
+     "journal": "J Thromb Haemost",
+     "date": "2026-12-23",
+     "author": "Verstraete A",
+     "doi": "10.1016/j.jtha.2026.12.005",
+     "cats": [
+      "ASH · 300s: Thrombosis and Anticoagulation"
+     ]
+    },
+    {
+     "pmid": "43230758",
+     "title": "Developing and Implementing Cost-Conscious Laboratory Utilization Guidelines in a Resource-Limited Pediatric Oncology Program: A Quality Improvement Initiative.",
+     "journal": "Pediatr Blood Cancer",
+     "date": "2026-12-23",
+     "author": "Halalsheh H",
+     "doi": "10.1002/1545-5017.70959",
+     "cats": [
+      "ASCO · Pediatric Oncology"
+     ]
+    },
+    {
+     "pmid": "43228320",
+     "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+     "journal": "Ann Oncol",
+     "date": "2026-12-22",
+     "author": "Gillessen S",
+     "doi": "10.1016/j.annonc.2026.12.006",
+     "cats": [
+      "ASCO · Genitourinary Cancer — Prostate, Testicular, and Penile"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-12-21",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "items": [
+    {
+     "pmid": "43205834",
+     "title": "Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer.",
+     "journal": "J Thorac Oncol",
+     "date": "2026-12-17",
+     "author": "Mok TSK",
+     "doi": "10.1016/j.jtho.2026.106327",
+     "cats": [
+      "ASCO · Lung Cancer — Non-Small Cell Local-Regional/Small Cell/Other Thoracic Cancers",
+      "ASCO · Lung Cancer — Non-Small Cell Metastatic"
+     ]
+    },
+    {
+     "pmid": "43185806",
+     "title": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines.",
+     "journal": "JAMA",
+     "date": "2026-12-14",
+     "author": "Abohashem S",
+     "doi": "10.1001/jama.2026.26764",
+     "cats": [
+      "ASH · 100s: Red Cells, Erythropoiesis, and Iron"
+     ]
+    },
+    {
+     "pmid": "43181799",
+     "title": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+     "journal": "J Hematol Oncol",
+     "date": "2026-12-13",
+     "author": "An G",
+     "doi": "10.1186/s13045-026-01879-3",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Plasma Cell Dyscrasia",
+      "ASH · 600s: Multiple Myeloma and Plasma Cell Dyscrasias"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-12-14",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "items": [
+    {
+     "pmid": "43170817",
+     "title": "2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults.",
+     "journal": "Blood",
+     "date": "2026-12-11",
+     "author": "Döhner H",
+     "doi": "10.1182/blood.2026036780",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Leukemia, Myelodysplastic Syndromes, and Allotransplant",
+      "ASH · 600s: Acute Myeloid Leukemias (AML)"
+     ]
+    },
+    {
+     "pmid": "43170798",
+     "title": "Classification Advancement Meeting recommendations towards a unified classification of myeloid neoplasms and acute leukemias.",
+     "journal": "Blood",
+     "date": "2026-12-11",
+     "author": "Arber DA",
+     "doi": "10.1182/blood.2026036595",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Leukemia, Myelodysplastic Syndromes, and Allotransplant",
+      "ASH · 600s: Acute Lymphoblastic Leukemias (ALL)",
+      "ASH · 600s: Acute Myeloid Leukemias (AML)",
+      "ASH · 600s: Chronic Myeloid Leukemia (CML)",
+      "ASH · 600s: Myelodysplastic Syndromes (MDS)"
+     ]
+    },
+    {
+     "pmid": "43170797",
+     "title": "Classification Advancement Meeting recommendations towards a unified classification of lymphomas, lymphoproliferative disorders, and plasma cell neoplasms.",
+     "journal": "Blood",
+     "date": "2026-12-11",
+     "author": "Cook JR",
+     "doi": "10.1182/blood.2026036597",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Lymphoma and Chronic Lymphocytic Leukemia",
+      "ASCO · Hematologic Malignancies — Plasma Cell Dyscrasia",
+      "ASH · 600s: Aggressive Non-Hodgkin Lymphomas",
+      "ASH · 600s: Indolent Non-Hodgkin Lymphomas",
+      "ASH · 600s: Multiple Myeloma and Plasma Cell Dyscrasias"
+     ]
+    },
+    {
+     "pmid": "43170793",
+     "title": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms.",
+     "journal": "Blood",
+     "date": "2026-12-11",
+     "author": "Churpek JE",
+     "doi": "10.1182/blood.2026036599",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Leukemia, Myelodysplastic Syndromes, and Allotransplant",
+      "ASH · 600s: Myelodysplastic Syndromes (MDS)"
+     ]
+    },
+    {
+     "pmid": "43170791",
+     "title": "Classification Advancement Meeting recommendations towards a unified classification of histiocytic neoplasms and mesenchymal neoplasms of lymphoid tissue.",
+     "journal": "Blood",
+     "date": "2026-12-11",
+     "author": "Emile JF",
+     "doi": "10.1182/blood.2026036598",
+     "cats": [
+      "ASH · 200s: Phagocytes, Granulocytes, and Myelopoiesis"
+     ]
+    },
+    {
+     "pmid": "43158024",
+     "title": "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.",
+     "journal": "Am J Hematol",
+     "date": "2026-12-09",
+     "author": "Calado RT",
+     "doi": "10.1002/ajh.70561",
+     "cats": [
+      "ASH · 100s: Red Cells, Erythropoiesis, and Iron",
+      "ASH · 300s: Thrombosis and Anticoagulation",
+      "ASH · 500s: Bone Marrow Failure"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-12-07",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "items": [
+    {
+     "pmid": "43139351",
+     "title": "2026 Asia Pacific Heart Rhythm Society (APHRS) Guidelines on Stroke Prevention in Atrial Fibrillation: Executive Summary.",
+     "journal": "Thromb Haemost",
+     "date": "2026-12-04",
+     "author": "Chao TF",
+     "doi": "10.1055/a-3020-4593",
+     "cats": [
+      "ASH · 300s: Thrombosis and Anticoagulation",
+      "ASH · 900s: Outcomes Research"
+     ]
+    },
+    {
+     "pmid": "43137542",
+     "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+     "journal": "Neuro Oncol",
+     "date": "2026-12-04",
+     "author": "Witt O",
+     "doi": "10.1093/neuonc/noag293",
+     "cats": [
+      "ASCO · Central Nervous System Tumors"
+     ]
+    },
+    {
+     "pmid": "43132069",
+     "title": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT.",
+     "journal": "Lancet Haematol",
+     "date": "2026-12-01",
+     "author": "de Lavallade H",
+     "doi": "10.1016/S2352-3026(26)00132-8",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Leukemia, Myelodysplastic Syndromes, and Allotransplant",
+      "ASH · 600s: Chronic Myeloid Leukemia (CML)",
+      "ASH · 700s: Allogeneic Transplantation"
+     ]
+    },
+    {
+     "pmid": "43112873",
+     "title": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus.",
+     "journal": "Lancet Oncol",
+     "date": "2026-12-01",
+     "author": "Zamboglou C",
+     "doi": "10.1016/S1470-2045(26)00439-0",
+     "cats": [
+      "ASCO · Genitourinary Cancer — Prostate, Testicular, and Penile"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-11-30",
+   "start": "2026-11-23",
+   "end": "2026-11-29",
+   "items": [
+    {
+     "pmid": "43099777",
+     "title": "Evaluation and Management of Iron Disorders: Consensus Guidance From the National Classical Hematology Consortium.",
+     "journal": "Am J Hematol",
+     "date": "2026-11-26",
+     "author": "Martens KL",
+     "doi": "10.1002/ajh.70547",
+     "cats": [
+      "ASH · 100s: Red Cells, Erythropoiesis, and Iron"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-11-23",
+   "start": "2026-11-16",
+   "end": "2026-11-22",
+   "items": [
+    {
+     "pmid": "43064237",
+     "title": "IASLC Multidisciplinary Recommendations for Assessment and Reporting of Lymph Node Treatment Response in Lung Cancer Resection Specimens After Neoadjuvant Therapy.",
+     "journal": "J Thorac Oncol",
+     "date": "2026-11-20",
+     "author": "Berezowska S",
+     "doi": "10.1016/j.jtho.2026.106265",
+     "cats": [
+      "ASCO · Lung Cancer — Non-Small Cell Local-Regional/Small Cell/Other Thoracic Cancers"
+     ]
+    },
+    {
+     "pmid": "43062201",
+     "title": "Local Treatment for Perineal and Perianal Rhabdomyosarcoma: Clinical Practice Guidelines and Consensus Statement From the Children's Oncology Group, European Pediatric Soft Tissue Sarcoma Study Group, the Cooperative Weichteilsarkom Studiengruppe, and the International Soft Tissue Sarcoma Consortium.",
+     "journal": "Pediatr Blood Cancer",
+     "date": "2026-11-20",
+     "author": "Seitz G",
+     "doi": "10.1002/1545-5017.70807",
+     "cats": [
+      "ASCO · Pediatric Oncology"
+     ]
+    },
+    {
+     "pmid": "43057283",
+     "title": "ACS updates prostate cancer screening guidelines.",
+     "journal": "Lancet Oncol",
+     "date": "2026-11-19",
+     "author": "Kirby T",
+     "doi": "10.1016/S1470-2045(26)00633-9",
+     "cats": [
+      "ASCO · Genitourinary Cancer — Prostate, Testicular, and Penile",
+      "ASCO · Prevention, Risk Reduction, and Hereditary Cancer"
+     ]
+    },
+    {
+     "pmid": "43053698",
+     "title": "The preanalytical phase in hematopathology: sampling as a critical step for an appropriate diagnosis. A position paper from the Italian Group of Haematopathology (GIE).",
+     "journal": "Haematologica",
+     "date": "2026-11-19",
+     "author": "Lucioni M",
+     "doi": "10.3324/haematol.2026.301310",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Lymphoma and Chronic Lymphocytic Leukemia"
+     ]
+    },
+    {
+     "pmid": "43048190",
+     "title": "EHA Guidelines for the use and reporting of patient-reported outcomes in clinical trials of classical Philadelphia chromosome-negative myeloproliferative neoplasms.",
+     "journal": "Hemasphere",
+     "date": "2026-11-16",
+     "author": "Oliva EN",
+     "doi": "10.1002/hem3.70540",
+     "cats": [
+      "ASH · 600s: Myeloproliferative Syndromes (MPN)"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "2026-11-16",
+   "start": "2026-11-09",
+   "end": "2026-11-15",
+   "items": [
+    {
+     "pmid": "43025810",
+     "title": "When cord blood grafts may be the preferred donor choice: a position statement from the ASTCT Cord Blood Special Interest Group.",
+     "journal": "Transplant Cell Ther",
+     "date": "2026-11-13",
+     "author": "Fingrut WB",
+     "doi": "10.1016/j.jtct.2026.11.025",
+     "cats": [
+      "ASH · 600s: Myelodysplastic Syndromes (MDS)",
+      "ASH · 700s: Allogeneic Transplantation"
+     ]
+    },
+    {
+     "pmid": "43024835",
+     "title": "Clinician Competencies for Self-Management Support in Cancer: Expert Consensus Recommendations From the Multinational Association of Supportive Care in Cancer.",
+     "journal": "JCO Oncol Pract",
+     "date": "2026-11-13",
+     "author": "Knowles R",
+     "doi": "10.1200/OP-26-00744",
+     "cats": [
+      "ASCO · Care Delivery and Quality Care",
+      "ASCO · Symptoms and Survivorship"
+     ]
+    },
+    {
+     "pmid": "43013345",
+     "title": "SPROUT Guidelines for Molecular Profiling for Children with Solid Tumors: A Consensus Recommendation from the American Association for Cancer Research.",
+     "journal": "Clin Cancer Res",
+     "date": "2026-11-11",
+     "author": "Gestrich C",
+     "doi": "10.1158/1078-0432.CCR-26-1643",
+     "cats": [
+      "ASCO · Pediatric Oncology"
+     ]
+    },
+    {
+     "pmid": "43008245",
+     "title": "Treatment of Recurrent and/or Metastatic Nasopharyngeal Carcinoma: CSCO and ASCO Joint Guideline.",
+     "journal": "J Clin Oncol",
+     "date": "2026-11-10",
+     "author": "Jiang W",
+     "doi": "10.1200/JCO-26-02650",
+     "cats": [
+      "ASCO · Developmental Therapeutics — Immunotherapy",
+      "ASCO · Head and Neck Cancer",
+      "ASCO · Symptoms and Survivorship"
+     ]
+    },
+    {
+     "pmid": "43008242",
+     "title": "Treatment of Stage IB to III Nasopharyngeal Carcinoma: CSCO-ASCO Guideline Update.",
+     "journal": "J Clin Oncol",
+     "date": "2026-11-10",
+     "author": "Chen YP",
+     "doi": "10.1200/JCO-26-02648",
+     "cats": [
+      "ASCO · Developmental Therapeutics — Immunotherapy",
+      "ASCO · Head and Neck Cancer",
+      "ASCO · Symptoms and Survivorship"
+     ]
+    },
+    {
+     "pmid": "43008231",
+     "title": "International Cross-Age Consensus Guideline on Measurable Residual Disease Assessment in Acute Lymphoblastic Leukemia.",
+     "journal": "Blood",
+     "date": "2026-11-10",
+     "author": "Kotrova M",
+     "doi": "10.1182/blood.2026035088",
+     "cats": [
+      "ASCO · Hematologic Malignancies — Leukemia, Myelodysplastic Syndromes, and Allotransplant",
+      "ASH · 300s: Thrombosis and Anticoagulation",
+      "ASH · 600s: Acute Lymphoblastic Leukemias (ALL)",
+      "ASH · 600s: Chronic Myeloid Leukemia (CML)",
+      "ASH · 900s: Health Services and Quality Improvement"
+     ]
+    },
+    {
+     "pmid": "43003889",
+     "title": "Cryopreservation of academic CAR T-cell products: methodological recommendations from the EBMT practice harmonisation and guidelines committee.",
+     "journal": "Bone Marrow Transplant",
+     "date": "2026-11-09",
+     "author": "Bonig H",
+     "doi": "10.1038/s41409-026-03020-x",
+     "cats": [
+      "ASH · 700s: Cellular Immunotherapies"
+     ]
+    }
+   ]
+  }
+ ]
+}

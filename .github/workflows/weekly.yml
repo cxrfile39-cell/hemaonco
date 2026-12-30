@@ -35,10 +35,14 @@ jobs:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
         run: python scripts/build.py ${{ github.event.inputs.date }}
+      - name: Update handbook with new guidelines
+        run: |
+          python scripts/auto_guides.py
+          python docs/handbook/build.py
       - name: Commit
         run: |
           git config user.name "weekly-bot"
           git config user.email "weekly-bot@users.noreply.github.com"
-          git add docs/data
+          git add docs/data docs/handbook
           git diff --cached --quiet || git commit -m "Issue $(TZ=Asia/Taipei date +%F)"
           git push

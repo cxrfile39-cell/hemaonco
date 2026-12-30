@@ -23,6 +23,27 @@ def pairs(i):
     return list(zip(s, r))
 R = json.loads((D / "refs.json").read_text("utf-8"))
 UPDATED = "2026-12-30"
+# ---------- 每週自動收錄的新指引（scripts/auto_guides.py 產生；未經人工整理） ----------
+AUTO = D / "auto_guidelines.json"
+if AUTO.exists():
+    A = json.loads(AUTO.read_text("utf-8"))
+    secs = []
+    for w in A.get("weeks", []):
+        its = []
+        for g in w["items"]:
+            text = g["title"].rstrip(" .") + "."
+            if len(sents(text)) > 1: text = text.replace(". ", ": ")   # 標題內的句點不拆句
+            its.append((f"{text} [{'; '.join(g['cats'])}]" if g["cats"] else text, g["pmid"]))
+            if g["pmid"] not in R:
+                yr = (g.get("date") or "")[:4]
+                R[g["pmid"]] = {"t": g["title"].rstrip("."), "s": " ".join(x for x in (g.get("author", ""), g.get("journal", ""), yr) if x),
+                                "doi": g.get("doi", ""), "pmc": "", "lv": "自動收錄（未經人工整理）"}
+        if its:
+            secs.append((f"{w['issue']} 期（收錄 {w['start']}～{w['end']}）", its))
+    if secs:
+        CH.insert(1, dict(id="new", name="每週新指引（自動收錄） New guidelines this week",
+                          note="每週一隨期刊自動更新：從 ASCO／ASH 分類中挑出新發表的指引與共識，只列標題與分類，尚未整理成重點；保留最近 8 期。", secs=secs))
+    if A.get("updated", "") > UPDATED: UPDATED = A["updated"]
 order, errs, n_items = [], [], 0
 for c in CH:
     for title, items in c["secs"]:
