@@ -167,7 +167,7 @@ chap("cll", "慢性淋巴球性白血病 Chronic lymphocytic leukemia", "", [
  ]),
 ])
 
-chap("lym", "淋巴瘤 Lymphoma", "Staging and response (Lugano) · DLBCL", [
+chap("lym", "淋巴瘤 Lymphoma", "Lugano staging · DLBCL · PTCL · PCNSL", [
  ("Staging and response: Lugano classification", [
   ("FDG PET-CT is part of standard staging for FDG-avid lymphomas.", "25113753"),
   ("Modified Ann Arbor terminology describes disease extent; A/B symptom suffixes are kept only for Hodgkin lymphoma.", "25113753"),
@@ -184,6 +184,15 @@ chap("lym", "淋巴瘤 Lymphoma", "Staging and response (Lugano) · DLBCL", [
   ("Time to progression is the strongest predictor of outcome in relapsed DLBCL.", "40384597"),
   ("Progression within 12 months of first-line chemoimmunotherapy: second-line CAR T-cell therapy; late relapse: platinum-based salvage then high-dose chemotherapy with autologous stem cell rescue.", "40384597"),
   ("Second relapse: CAR T-cell therapy or a CD3×CD20 bispecific antibody in eligible patients.", "40384597"),
+ ]),
+ ("Peripheral T-cell lymphoma", [
+  ("PTCL-NOS (Latin American consensus 2026): PET-CT staging plus bone marrow biopsy and the PIT score for risk.", "42727046"),
+  ("First line: CHOEP for fit patients ≤60 with planned ASCT, otherwise CHOP-21; brentuximab vedotin-CHP for CD30-positive (≥10%) disease, then ASCT in first complete remission.", "42727046"),
+  ("Allogeneic transplant is potentially curative through graft-versus-lymphoma effect and is recommended for eligible relapsed or refractory PTCL (EBMT 2025).", "40610175"),
+ ]),
+ ("Primary CNS lymphoma", [
+  ("PCNSL is a rare, aggressive extranodal lymphoma of the brain, spinal cord, CSF and eyes; surgery is limited to biopsy or decompression, and chemotherapy is the mainstay.", "39262078"),
+  ("Relapse remains common with short remissions; BTK inhibitors, immunomodulatory drugs, checkpoint inhibitors, CAR T cells and bispecifics give responses that are mostly not durable, so combinations are under study.", "41758412"),
  ]),
 ])
 
@@ -283,7 +292,7 @@ chap("vte", "血栓與抗凝 Thrombosis & anticoagulation", "Cancer-associated V
  ]),
 ])
 
-chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia · transfusion · HLH", [
+chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia · transfusion · HLH · aplastic anemia · thalassemia", [
  ("Iron deficiency", [
   ("Iron deficiency is the most common micronutrient deficiency and progresses to anemia when untreated.", "42747316"),
   ("ASH 2026 prioritizes diagnosing iron deficiency irrespective of anemia, using population-specific serum ferritin thresholds, with separate guidance for persons with inflammation.", "42747316"),
@@ -318,6 +327,16 @@ chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · I
   ("Test for HLH in ICU patients with unexplained or disproportionate inflammation, especially with rapid deterioration; ≥5 of 8 HLH-2004 criteria supports the diagnosis.", "34605776"),
   ("Search thoroughly for triggers (infection, malignancy, autoimmune disease) and do not delay corticosteroids, particularly with organ dysfunction.", "34605776"),
   ("Etoposide-based protocols were the historical standard; refractory options include transplant, emapalumab, alemtuzumab, anakinra, ruxolitinib and tocilizumab.", "36349896"),
+ ]),
+ ("Severe aplastic anemia", [
+  ("Rule out inherited marrow failure syndromes before choosing first-line therapy (2024 Delphi consensus).", "38669341"),
+  ("ASTCT 2024: bone marrow graft and rabbit ATG preferred; the historical age-40 cut-off for upfront transplant is no longer endorsed.", "39307421"),
+  ("Without a matched related donor, matched unrelated or haploidentical transplant is prioritized over immunosuppressive therapy in children and adults.", "39307421"),
+ ]),
+ ("Thalassemia and sickle cell disease", [
+  ("Transfusion-dependent thalassemia (Indian pediatric guideline 2026): keep pre-transfusion hemoglobin 9.5–10.5 g/dL with leukodepleted red cells.", "42490030"),
+  ("Start iron chelation after 10–20 transfusions or ferritin >1000 ng/mL, with deferasirox preferred first line; combine chelators if ferritin stays >2500 ng/mL or T2* MRI shows significant organ iron.", "42490030"),
+  ("Sickle cell emergencies guideline (2025) gives 45 GRADE recommendations covering vaso-occlusive crisis, acute chest syndrome, transfusion and priapism.", "40439782"),
  ]),
 ])
 
@@ -534,6 +553,30 @@ chap("mel", "黑色素瘤 Melanoma", "Cutaneous melanoma", [
  ("Advanced disease", [
   ("First line is anti-PD-1 alone or combined with anti-CTLA-4 or anti-LAG-3. ASCO prefers nivolumab plus ipilimumab followed by nivolumab over BRAF/MEK inhibitors.", "39709737 | 37579248"),
   ("BRAF V600-mutated disease with primary resistance to immunotherapy: BRAF/MEK inhibitors second line; tumor-infiltrating lymphocyte therapy is another second-line option.", "39709737"),
+ ]),
+])
+
+chap("cns", "腦瘤 CNS tumors", "Glioblastoma", [
+ ("Glioblastoma", [
+  ("WHO 2021 restricts glioblastoma to IDH-wildtype tumors; it is the most common malignant primary brain tumor.", "40827022"),
+  ("After maximal safe resection: radiotherapy with concurrent and adjuvant temozolomide; tumor-treating (alternating electric) fields are conditionally recommended (ASTRO 2025).", "40578479"),
+  ("Elderly: hypofractionated radiotherapy with temozolomide; frail: supportive and palliative care after shared discussion; re-irradiation may be considered at confirmed recurrence.", "40578479"),
+ ]),
+])
+
+chap("surv", "存活者與特殊族群 Survivorship & special populations", "Fertility · older adults · fatigue", [
+ ("Fertility preservation (ASCO 2025)", [
+  ("Discuss reproductive risk and fertility preservation at diagnosis, before cancer-directed therapy, and refer interested or uncertain patients to reproductive specialists.", "40106739"),
+  ("Males: sperm cryopreservation before treatment (testicular sperm extraction if needed); females: embryo, oocyte or ovarian tissue cryopreservation, ovarian transposition or conservative surgery.", "40106739"),
+  ("GnRH agonists should not replace established methods but may be an adjunct in breast cancer or used for menstrual suppression in oncologic emergencies.", "40106739"),
+ ]),
+ ("Older adults (ASCO 2023)", [
+  ("Use geriatric assessment for all patients ≥65 with cancer, covering physical and cognitive function, emotional health, comorbidity, polypharmacy, nutrition and social support.", "37459573"),
+  ("Those receiving systemic therapy with GA-identified deficits should have GA-guided management in their care plan.", "37459573"),
+ ]),
+ ("Cancer-related fatigue (ASCO-SIO 2024)", [
+  ("Recommend exercise, cognitive behavioral therapy, mindfulness programs and tai chi or qigong during treatment; exercise, CBT and mindfulness after treatment.", "38754041"),
+  ("Do not recommend L-carnitine, antidepressants, wakefulness agents or routine psychostimulants for fatigue; at end of life CBT and corticosteroids may be offered.", "38754041"),
  ]),
 ])
 
