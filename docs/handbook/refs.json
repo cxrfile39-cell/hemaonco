@@ -670,5 +670,117 @@
   "doi": "10.1016/S1470-2045(24)00715-0",
   "pmc": "",
   "lv": "摘要"
+ },
+ "34535328": {
+  "t": "[Heparin-induced thrombocytopenia: Update]",
+  "s": "Camoin-Jau et al. Rev Med Interne 2022;43:18-25",
+  "doi": "10.1016/j.revmed.2021.08.011",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42248416": {
+  "t": "Management of anticoagulation in patients with heparin-induced thrombocytopenia requiring cardiac surgery with cardiopulmonary bypass: guidance from the ISTH SSC on Perioperative and Critical Care Haemostasis and Thrombosis",
+  "s": "Pishko et al. J Thromb Haemost 2026;24:3369-3391",
+  "doi": "10.1016/j.jtha.2026.05.029",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39029742": {
+  "t": "Reversal of direct oral anticoagulants: guidance from the SSC of the ISTH",
+  "s": "Levy et al. J Thromb Haemost 2024;22:2889-2899",
+  "doi": "10.1016/j.jtha.2024.07.009",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39586827": {
+  "t": "Updated recommendations for warfarin reversal in the setting of four-factor prothrombin complex concentrate",
+  "s": "Robinson et al. Med J Aust 2025;222:49-51",
+  "doi": "10.5694/mja2.52538",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41723627": {
+  "t": "Immunoglobulin Light Chain Amyloidosis: 2026 Update on Diagnosis, Prognosis, and Treatment",
+  "s": "Gertz Am J Hematol 2026;101:1056-1069",
+  "doi": "10.1002/ajh.70246",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40095219": {
+  "t": "Waldenström Macroglobulinemia: 2025 Update on Diagnosis, Risk Stratification, and Management",
+  "s": "Gertz Am J Hematol 2025;100:1061-1073",
+  "doi": "10.1002/ajh.27666",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40441983": {
+  "t": "Report of Consensus Panel 3 from the 12th International Workshop on Waldenstrom's Macroglobulinemia on the management of patients with high-risk disease",
+  "s": "Kapoor et al. Semin Hematol 2025;62:90-105",
+  "doi": "10.1053/j.seminhematol.2025.04.001",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41174254": {
+  "t": "Who Truly Benefits From First-Line Intensification in EGFR-Mutant NSCLC?",
+  "s": "Maffezzoli et al. Curr Oncol Rep 2025;27:1409-1415",
+  "doi": "10.1007/s11912-025-01723-w",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40446181": {
+  "t": "Navigating First-Line Treatment Options for Patients With Epidermal Growth Factor Receptor-Positive Non-Small Cell Lung Cancer",
+  "s": "La Cava et al. Am Soc Clin Oncol Educ Book 2025;45:e472784",
+  "doi": "10.1200/EDBK-25-472784",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40515576": {
+  "t": "Optimizing management of stage IV EGFR mutant non-small cell lung cancer in Asia: An expert opinion",
+  "s": "Chang et al. Int J Cancer 2025;157:1648-1661",
+  "doi": "10.1002/ijc.35512",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42217582": {
+  "t": "Lorlatinib versus crizotinib as first-line treatment for advanced ALK-positive non-small-cell lung cancer: 7-year update from the phase III CROWN study",
+  "s": "Shaw et al. Ann Oncol 2026;37:1242-1252",
+  "doi": "10.1016/j.annonc.2026.05.692",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38184001": {
+  "t": "Prophylaxis and management of graft-versus-host disease after stem-cell transplantation for haematological malignancies: updated consensus recommendations of the European Society for Blood and Marrow Transplantation",
+  "s": "Penack et al. Lancet Haematol 2024;11:e147-e159",
+  "doi": "10.1016/S2352-3026(23)00342-3",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30592986": {
+  "t": "ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells",
+  "s": "Lee et al. Biol Blood Marrow Transplant 2019;25:625-638",
+  "doi": "10.1016/j.bbmt.2018.12.758",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42711241": {
+  "t": "ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy",
+  "s": "Perales et al. Transplant Cell Ther 2026;32:1189-1211",
+  "doi": "10.1016/j.jtct.2026.05.020",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37269857": {
+  "t": "Prevention and management of adverse events during treatment with bispecific antibodies and CAR T cells in multiple myeloma: a consensus report of the European Myeloma Network",
+  "s": "Ludwig et al. Lancet Oncol 2023;24:e255-e269",
+  "doi": "10.1016/S1470-2045(23)00159-6",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38252906": {
+  "t": "Consensus recommendations on the management of toxicity associated with CD3×CD20 bispecific antibody therapy",
+  "s": "Crombie et al. Blood 2024;143:1565-1575",
+  "doi": "10.1182/blood.2023022432",
+  "pmc": "",
+  "lv": "摘要"
  }
 }

@@ -236,7 +236,21 @@ chap("mm", "多發性骨髓瘤 Multiple myeloma", "", [
  ]),
 ])
 
-chap("vte", "癌症相關血栓 Cancer-associated thrombosis", "", [
+chap("plc", "類澱粉沉積症與華氏巨球蛋白血症 AL amyloidosis & Waldenström", "", [
+ ("AL amyloidosis", [
+  ("AL amyloidosis is a clonal plasma cell disorder depositing immunoglobulin light-chain fragments; presentations include HFpEF, nephrotic syndrome, hepatic dysfunction and peripheral or autonomic neuropathy.", "41723627"),
+  ("Diagnosis needs Congo red-positive tissue with apple-green birefringence plus proof that the amyloid is light chain; organ biopsy is unnecessary in 85% of patients.", "41723627"),
+  ("Staging uses NT-proBNP, troponin and the difference between involved and uninvolved free light chains; 5-year survival across four stages is 82%, 62%, 34% and 20%.", "41723627"),
+  ("First line: daratumumab, bortezomib, cyclophosphamide and dexamethasone, aiming for at least VGPR; consolidation options include pomalidomide, stem cell transplant and venetoclax.", "41723627"),
+ ]),
+ ("Waldenström macroglobulinemia", [
+  ("Diagnosis: IgM monoclonal protein with ≥10% clonal lymphoplasmacytic cells in marrow; MYD88 L265P is present in >90% but not required.", "40095219"),
+  ("Asymptomatic patients can be observed; rituximab monotherapy is inferior to combinations, and first line is chemoimmunotherapy (e.g. bendamustine-rituximab) or a covalent BTK inhibitor (e.g. zanubrutinib).", "40095219"),
+  ("High-risk active WM features: older age, low albumin, high LDH, high β2-microglobulin and TP53 alterations; screen genetics at diagnosis and before therapy.", "40441983"),
+ ]),
+])
+
+chap("vte", "血栓與抗凝 Thrombosis & anticoagulation", "Cancer-associated VTE · HIT · reversal", [
  ("Treatment", [
   ("Initial and maintenance treatment of cancer-associated VTE: LMWH, or a DOAC when gastrointestinal or genitourinary bleeding risk is not high and there are no strong drug interactions or absorption problems.", "35772465"),
   ("Treat for at least 6 months with LMWH or a DOAC.", "35772465"),
@@ -249,6 +263,16 @@ chap("vte", "癌症相關血栓 Cancer-associated thrombosis", "", [
   ("After major abdominopelvic cancer surgery: extended prophylaxis for 4 weeks with LMWH if bleeding risk is not high.", "35772465"),
   ("ASCO 2023 added apixaban or rivaroxaban as options for extended thromboprophylaxis after cancer surgery (weak recommendation).", "37075273"),
   ("Locally advanced or metastatic pancreatic cancer on anticancer therapy with low bleeding risk: primary prophylaxis with LMWH, rivaroxaban or apixaban.", "35772465"),
+ ]),
+ ("Heparin-induced thrombocytopenia", [
+  ("HIT is caused by antibodies against heparin-modified PF4 and causes thrombocytopenia with high venous or arterial thrombosis risk.", "34535328"),
+  ("Diagnose by clinical probability (4Ts score) plus anti-PF4/heparin antibodies, confirmed by a functional test if positive.", "34535328"),
+  ("If suspected: stop heparin urgently, perform lower-limb Doppler, and start a non-heparin anticoagulant at therapeutic dose.", "34535328"),
+  ("HIT history needing cardiac surgery: bivalirudin has the strongest data; limited intraoperative heparin re-exposure is low risk when functional assays are negative.", "42248416"),
+ ]),
+ ("Anticoagulant reversal", [
+  ("Specific DOAC reversal agents are andexanet alfa for oral factor Xa inhibitors and idarucizumab for dabigatran.", "39029742"),
+  ("Urgent warfarin reversal: four-factor PCC plus vitamin K, which removes the need for fresh frozen plasma.", "39586827"),
  ]),
 ])
 
@@ -279,7 +303,7 @@ chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · I
   ("Treat bleeding with bypassing agents or recombinant porcine FVIII, consider emicizumab prophylaxis, eradicate the inhibitor with corticosteroids alone or with cyclophosphamide or rituximab, and follow for at least 2 years after remission.", "42657325"),
  ]),])
 
-chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers and staging", [
+chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers, staging, driver-positive stage IV · SCLC", [
  ("Biomarker testing", [
   ("Molecular testing may use cytology samples; immunohistochemistry should not be used for EGFR testing.", "29355391"),
   ("Test ROS1 in all adenocarcinomas; NGS panels should also cover ERBB2, MET, BRAF, KRAS and RET.", "29355391"),
@@ -290,6 +314,12 @@ chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers and staging", [
   ("Spread through air spaces (STAS) was found in 22.9% of 4061 resected stage I NSCLC and predicted worse recurrence-free and overall survival independently of visceral pleural invasion.", "38508515"),
   ("IASLC recommends recording STAS as a histologic descriptor in the 9th edition TNM.", "38508515"),
   ("In the 9th edition database, EGFR-mutated tumors had better overall survival at every stage, ALK-positive tumors only at stage IV, and stage I KRAS-mutated tumors worse survival.", "40920144"),
+ ]),
+ ("Stage IV with driver alterations", [
+  ("Common EGFR mutations: osimertinib monotherapy was the first-line standard; FLAURA2 (osimertinib plus chemotherapy) and MARIPOSA (amivantamab plus lazertinib) prolonged overall survival versus osimertinib alone.", "41174254"),
+  ("Intensification benefits most in brain or liver metastases, L858R, TP53 co-mutation, high tumor burden or detectable ctDNA, at the cost of more grade ≥3 adverse events and discontinuations.", "41174254 40446181"),
+  ("Asian experts advise steroid premedication, prophylactic anticoagulation and dose modification with amivantamab-lazertinib, and repeat NGS at progression on a combination regimen.", "40515576"),
+  ("ALK-positive: CROWN at 7 years showed 7-year PFS of 55% with first-line lorlatinib versus 3% with crizotinib, and no new intracranial progression after the first 30 months on lorlatinib.", "42217582"),
  ]),
  ("Small cell lung cancer", [
   ("Limited stage: concurrent platinum-etoposide chemoradiotherapy, then consolidation durvalumab for patients without progression.", "42618851"),
@@ -505,6 +535,21 @@ chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile 
  ("CAR T-cell neurotoxicity beyond ICANS", [
   ("EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome.", "40179916"),
  ]),])
+
+chap("tx", "移植與細胞治療 Transplant & cellular therapy", "GVHD · CRS/ICANS", [
+ ("Graft-versus-host disease (EBMT 2024)", [
+  ("Ruxolitinib is the new standard for steroid-refractory acute and chronic GVHD.", "38184001"),
+  ("Rabbit ATG or post-transplant cyclophosphamide is standard GVHD prophylaxis for peripheral blood stem cell transplants from unrelated donors.", "38184001"),
+  ("Belumosudil was added as an option for steroid-refractory chronic GVHD.", "38184001"),
+ ]),
+ ("CRS and ICANS", [
+  ("The 2019 ASTCT consensus created uniform definitions and grading for CRS and immune effector cell-associated neurotoxicity syndrome (ICANS).", "30592986"),
+  ("ASTCT 2026 updated CRS, ICANS and IEC-associated HLH-like syndrome grading and added criteria for hematotoxicity, non-ICANS neurotoxicity, enterocolitis and on-target off-tumor toxicity.", "42711241"),
+  ("CRS management: premedication, frequent severity assessment, step-up dosing for several bispecifics, corticosteroids and tocilizumab; consider other anti-IL-6 agents, high-dose steroids or anakinra if refractory.", "37269857"),
+  ("ICANS often accompanies CRS; escalate corticosteroids, add anakinra if response is inadequate, and give anticonvulsants for seizures.", "37269857"),
+  ("CD3×CD20 bispecific toxicities differ in timing, quality and severity from CAR T-cell toxicities, so a 2024 consensus gives bispecific-specific guidance.", "38252906"),
+ ]),
+])
 
 chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune checkpoint inhibitors", [
  ("Grade-based management", [
