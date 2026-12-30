@@ -234,6 +234,13 @@ chap("mm", "多發性骨髓瘤 Multiple myeloma", "", [
   ("Relapsed or refractory disease should be offered triplet therapy or T-cell redirecting therapy. Major options are CAR T-cell therapy, bispecific antibodies, triplet regimens and belantamab mafadotin.", "41494138 | 42613778"),
   ("High-risk smoldering myeloma: daratumumab (3 years) may be offered.", "41494138 42613778"),
  ]),
+ ("Precursor states: MGUS and smoldering myeloma", [
+  ("Nearly 5% of adults have MGUS, with progression risk of 0.5%–1% per year (most patients have indolent disease).", "39960681"),
+  ("MGUS must be distinguished from myeloma, AL amyloidosis and monoclonal gammopathy of clinical significance; test for M protein only when malignancy or MGCS is suspected.", "39960681"),
+  ("Risk depends on immunoglobulin subtype, M-protein level and free light chain ratio; low-risk MGUS can defer marrow biopsy and imaging, whereas intermediate- and high-risk MGUS warrant marrow biopsy and bone imaging.", "39960681"),
+  ("High-risk smoldering myeloma carries ≥50% risk of progression within 2 years; AQUILA made daratumumab the first approved therapy (PFS HR 0.49).", "42535861"),
+  ("Management of smoldering myeloma should be risk-adapted: observation remains appropriate for some, early treatment for carefully selected high- and ultrahigh-risk patients.", "42535861"),
+ ]),
 ])
 
 chap("plc", "類澱粉沉積症與華氏巨球蛋白血症 AL amyloidosis & Waldenström", "", [
@@ -276,7 +283,7 @@ chap("vte", "血栓與抗凝 Thrombosis & anticoagulation", "Cancer-associated V
  ]),
 ])
 
-chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia", [
+chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia · transfusion · HLH", [
  ("Iron deficiency", [
   ("Iron deficiency is the most common micronutrient deficiency and progresses to anemia when untreated.", "42747316"),
   ("ASH 2026 prioritizes diagnosing iron deficiency irrespective of anemia, using population-specific serum ferritin thresholds, with separate guidance for persons with inflammation.", "42747316"),
@@ -301,7 +308,18 @@ chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · I
   ("ISTH 2024 strongly recommends prophylactic over episodic treatment for severe and moderately severe hemophilia A and B.", "39043543"),
   ("Acquired hemophilia A: isolated prolonged aPTT, low FVIII activity and a FVIII inhibitor (Bethesda or Nijmegen assay).", "42657325"),
   ("Treat bleeding with bypassing agents or recombinant porcine FVIII, consider emicizumab prophylaxis, eradicate the inhibitor with corticosteroids alone or with cyclophosphamide or rituximab, and follow for at least 2 years after remission.", "42657325"),
- ]),])
+ ]),
+ ("Transfusion thresholds", [
+  ("RBC (AABB 2023): restrictive threshold of hemoglobin <7 g/dL for hemodynamically stable hospitalized adults, including those with hematologic or oncologic disorders; 8 g/dL may be used with cardiovascular disease or orthopedic surgery.", "37824153"),
+  ("Platelets (AABB/ICTMG 2025): transfuse prophylactically below 10 × 10^9/L in non-bleeding patients receiving chemotherapy or allogeneic transplant, and below 20 × 10^9/L for lumbar puncture.", "40440268"),
+  ("Prophylactic platelet transfusion is not recommended for non-bleeding adults undergoing autologous transplant or with aplastic anemia; interventional radiology thresholds are <20 × 10^9/L (low risk) and <50 × 10^9/L (high risk).", "40440268"),
+ ]),
+ ("Hemophagocytic lymphohistiocytosis", [
+  ("Test for HLH in ICU patients with unexplained or disproportionate inflammation, especially with rapid deterioration; ≥5 of 8 HLH-2004 criteria supports the diagnosis.", "34605776"),
+  ("Search thoroughly for triggers (infection, malignancy, autoimmune disease) and do not delay corticosteroids, particularly with organ dysfunction.", "34605776"),
+  ("Etoposide-based protocols were the historical standard; refractory options include transplant, emapalumab, alemtuzumab, anakinra, ruxolitinib and tocilizumab.", "36349896"),
+ ]),
+])
 
 chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers, staging, driver-positive stage IV · SCLC", [
  ("Biomarker testing", [
@@ -320,6 +338,12 @@ chap("lung", "肺癌 Lung cancer", "NSCLC biomarkers, staging, driver-positive s
   ("Intensification benefits most in brain or liver metastases, L858R, TP53 co-mutation, high tumor burden or detectable ctDNA, at the cost of more grade ≥3 adverse events and discontinuations.", "41174254 40446181"),
   ("Asian experts advise steroid premedication, prophylactic anticoagulation and dose modification with amivantamab-lazertinib, and repeat NGS at progression on a combination regimen.", "40515576"),
   ("ALK-positive: CROWN at 7 years showed 7-year PFS of 55% with first-line lorlatinib versus 3% with crizotinib, and no new intracranial progression after the first 30 months on lorlatinib.", "42217582"),
+ ]),
+ ("Other driver alterations", [
+  ("Clinically relevant NSCLC drivers with targeted therapies include EGFR, ALK, ROS1, BRAF V600E, MET exon 14 skipping, RET and NTRK fusions, HER2 alterations and KRAS G12C; NGS and liquid biopsy guide selection.", "41396253"),
+  ("ROS1 fusions occur in about 2% of NSCLC, often in young never-smokers with frequent brain metastases; entrectinib, lorlatinib, repotrectinib, taletrectinib and zidesamtinib improve on crizotinib's intracranial activity and cover ROS1 G2032R.", "41294688"),
+  ("KRAS G12C is the most common KRAS subvariant; sotorasib and adagrasib are approved, so far only as second-line therapy for metastatic disease.", "40799453"),
+  ("MET alterations include exon 14 skipping, amplification, kinase-domain point mutations and protein overexpression, each requiring appropriate testing and patient selection.", "40200811"),
  ]),
  ("Small cell lung cancer", [
   ("Limited stage: concurrent platinum-etoposide chemoradiotherapy, then consolidation durvalumab for patients without progression.", "42618851"),
@@ -536,7 +560,7 @@ chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile 
   ("EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome.", "40179916"),
  ]),])
 
-chap("tx", "移植與細胞治療 Transplant & cellular therapy", "GVHD · CRS/ICANS", [
+chap("tx", "移植與細胞治療 Transplant & cellular therapy", "GVHD · CRS/ICANS · indications · infection prophylaxis", [
  ("Graft-versus-host disease (EBMT 2024)", [
   ("Ruxolitinib is the new standard for steroid-refractory acute and chronic GVHD.", "38184001"),
   ("Rabbit ATG or post-transplant cyclophosphamide is standard GVHD prophylaxis for peripheral blood stem cell transplants from unrelated donors.", "38184001"),
@@ -549,6 +573,12 @@ chap("tx", "移植與細胞治療 Transplant & cellular therapy", "GVHD · CRS/I
   ("ICANS often accompanies CRS; escalate corticosteroids, add anakinra if response is inadequate, and give anticonvulsants for seizures.", "37269857"),
   ("CD3×CD20 bispecific toxicities differ in timing, quality and severity from CAR T-cell toxicities, so a 2024 consensus gives bispecific-specific guidance.", "38252906"),
  ]),
+ ("Transplant indications and infection prophylaxis", [
+  ("ASTCT 2020 classifies indications for transplant and immune effector cell therapy as standard of care, standard with clinical evidence, standard for rare indication, developmental, or not generally recommended.", "32165328"),
+  ("Give antibacterial and antifungal prophylaxis to patients expected to have profound, protracted neutropenia (<100/µL for >7 days).", "30179565"),
+  ("HSV-seropositive patients undergoing allogeneic transplant or leukemia induction should receive acyclovir-type prophylaxis.", "30179565"),
+  ("Give Pneumocystis prophylaxis when risk exceeds 3.5% (e.g. prednisone ≥20 mg daily for ≥1 month, purine analogs) and entecavir or tenofovir when hepatitis B reactivation risk is high.", "30179565"),
+ ]),
 ])
 
 chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune checkpoint inhibitors", [
@@ -560,10 +590,22 @@ chap("irae", "免疫治療副作用 Immune-related adverse events", "Immune chec
  ]),
 ])
 
-chap("sup", "支持性照護 Supportive care", "Antiemetics", [
+chap("sup", "支持性照護與安寧 Supportive & palliative care", "Antiemetics · palliative care · pain · dyspnea · bone health", [
  ("Antiemetics (ASCO 2020)", [
   ("Keep dexamethasone in guideline-based antiemetic prophylaxis when checkpoint inhibitors are given with chemotherapy.", "32658626"),
   ("Checkpoint inhibitors alone or in combination with another checkpoint inhibitor do not need routine antiemetic prophylaxis.", "32658626"),
   ("Olanzapine may be added in hematopoietic stem cell transplantation, and a 5-mg olanzapine dose is an option in adults.", "32658626"),
+ ]),
+ ("Palliative care", [
+  ("Refer patients with advanced solid tumors and hematologic malignancies to interdisciplinary specialist palliative care early, alongside active treatment.", "38748941"),
+  ("Caregivers may also be referred to palliative care teams for support.", "38748941"),
+ ]),
+ ("Pain and dyspnea", [
+  ("Offer opioids for moderate-to-severe cancer pain unless contraindicated, starting as needed at the lowest effective dose with early assessment and frequent titration.", "36469839"),
+  ("Dyspnea: assess, treat reversible causes and refer to palliative care; offer a fan to the face, oxygen if hypoxemic, and systemic opioids if non-drug measures are inadequate.", "33617290"),
+ ]),
+ ("Bone health", [
+  ("Discuss adjuvant bisphosphonates (oral clodronate, oral ibandronate or IV zoledronic acid) with all postmenopausal patients with early breast cancer who are candidates for adjuvant therapy; adjuvant denosumab is not recommended to prevent recurrence.", "35041467"),
+  ("MRONJ: exposed jaw bone for >8 weeks after bone-modifying or anti-angiogenic therapy without jaw irradiation or metastasis; prevent with dental assessment and avoiding elective dentoalveolar surgery during therapy.", "31329513"),
  ]),
 ])
