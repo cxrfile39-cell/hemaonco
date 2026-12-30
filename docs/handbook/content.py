@@ -556,6 +556,35 @@ chap("mel", "黑色素瘤 Melanoma", "Cutaneous melanoma", [
  ]),
 ])
 
+chap("gct", "睪丸生殖細胞瘤 Testicular germ cell tumors", "", [
+ ("Overview and treatment", [
+  ("Germ cell tumors are the most common solid tumor in adolescent and young adult men; cure rates for advanced disease have risen from 25% in the 1970s to nearly 80%.", "37947355"),
+  ("Inguinal orchiectomy is the main diagnostic procedure and cures most localized tumors; adjuvant treatment is for unfavorable risk factors or patients unable to follow surveillance.", "38958901"),
+  ("Stage advanced disease or persistent markers after orchiectomy by IGCCCG prognostic group; BEP is the most recommended chemotherapy, with EP or VIP to avoid bleomycin in some patients.", "38958901"),
+  ("Avoid delays and dose reductions; insufficient marker decline after each cycle predicts poor prognosis, and salvage uses TIP and/or high-dose chemotherapy in experienced centers.", "38958901"),
+ ]),
+])
+
+chap("thy", "甲狀腺癌 Thyroid cancer", "Differentiated thyroid cancer (ATA 2025)", [
+ ("ATA 2025 key changes", [
+  ("Care follows the DATA framework: Diagnosis, risk/benefit Assessment, Treatment decisions and response Assessment.", "41173539"),
+  ("New emphases: wider molecular diagnostics, refined risk stratification, more active surveillance and lobectomy, ablative procedures, and selective external beam radiation or chemoradiotherapy.", "41173539"),
+  ("Surveillance is de-escalated for low-risk patients, and the concept of complete remission is introduced.", "41173539"),
+ ]),
+])
+
+chap("net", "神經內分泌腫瘤與肉瘤 Neuroendocrine neoplasms & sarcoma", "NEN · soft tissue sarcoma · GIST", [
+ ("Neuroendocrine neoplasms", [
+  ("NENs account for about 2% of US malignancies and are divided into well-differentiated neuroendocrine tumors and poorly differentiated neuroendocrine carcinomas.", "37568540"),
+  ("Diagnosis combines clinical suspicion or incidental imaging with hormonal or non-hormonal markers (serotonin, urine 5-HIAA, gastrin, VIP) and histology.", "37568540"),
+  ("Treatment beyond resection includes mTOR and VEGF-targeted agents and peptide receptor radionuclide therapy.", "37568540"),
+ ]),
+ ("Soft tissue sarcoma and GIST", [
+  ("Localized extremity or trunk sarcoma: preoperative conventionally fractionated conformal radiotherapy followed by surgery is preferred, with evaluation at expert sarcoma centers (ESTRO 2026).", "41999923"),
+  ("Chemotherapy is ineffective in GIST; tyrosine kinase inhibitors, starting with imatinib in 2001, are used in neoadjuvant, adjuvant and long-term settings.", "35283299"),
+ ]),
+])
+
 chap("cns", "腦瘤 CNS tumors", "Glioblastoma", [
  ("Glioblastoma", [
   ("WHO 2021 restricts glioblastoma to IDH-wildtype tumors; it is the most common malignant primary brain tumor.", "40827022"),
@@ -564,7 +593,7 @@ chap("cns", "腦瘤 CNS tumors", "Glioblastoma", [
  ]),
 ])
 
-chap("surv", "存活者與特殊族群 Survivorship & special populations", "Fertility · older adults · fatigue", [
+chap("surv", "存活者與特殊族群 Survivorship & special populations", "Fertility · older adults · fatigue · cardio-oncology", [
  ("Fertility preservation (ASCO 2025)", [
   ("Discuss reproductive risk and fertility preservation at diagnosis, before cancer-directed therapy, and refer interested or uncertain patients to reproductive specialists.", "40106739"),
   ("Males: sperm cryopreservation before treatment (testicular sperm extraction if needed); females: embryo, oocyte or ovarian tissue cryopreservation, ovarian transposition or conservative surgery.", "40106739"),
@@ -578,9 +607,13 @@ chap("surv", "存活者與特殊族群 Survivorship & special populations", "Fer
   ("Recommend exercise, cognitive behavioral therapy, mindfulness programs and tai chi or qigong during treatment; exercise, CBT and mindfulness after treatment.", "38754041"),
   ("Do not recommend L-carnitine, antidepressants, wakefulness agents or routine psychostimulants for fatigue; at end of life CBT and corticosteroids may be offered.", "38754041"),
  ]),
+ ("Cardio-oncology", [
+  ("Cancer and coronary atherosclerosis share risk factors (smoking, age, obesity, hypertension, diabetes) and clonal hematopoiesis; anthracyclines, 5-FU, TKIs, androgen deprivation, checkpoint inhibitors and radiotherapy accelerate atherosclerosis (AHA 2026).", "41657216"),
+  ("Because bleeding and thrombotic risks are both high, post-PCI antithrombotic therapy should be individualized, with abbreviated dual antiplatelet therapy emphasized.", "41657216"),
+ ]),
 ])
 
-chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile neutropenia · G-CSF · TLS · hypercalcemia", [
+chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile neutropenia · G-CSF · TLS · hypercalcemia · spinal cord compression", [
  ("Febrile neutropenia", [
   ("Give the first dose of empirical antibiotics within 1 hour of triage.", "29461916"),
   ("Select outpatient candidates by clinical judgment or a validated tool such as the MASCC index, and observe for ≥4 hours before discharge.", "29461916"),
@@ -598,6 +631,10 @@ chap("emg", "腫瘤急症與感染 Oncologic emergencies & infection", "Febrile 
   ("Treat with denosumab or an IV bisphosphonate (strong recommendation); denosumab is suggested over a bisphosphonate.", "36545746"),
   ("Severe hypercalcemia: calcitonin plus an IV bisphosphonate or denosumab initially; refractory or recurrent on bisphosphonate: denosumab.", "36545746"),
   ("Treating the underlying malignancy is key to control and preventing recurrence.", "36545746"),
+ ]),
+ ("Metastatic spinal cord compression", [
+  ("Diagnose early with history, neurologic examination and urgent imaging; urgency depends on how fast motor deficits develop.", "41033840"),
+  ("Start dexamethasone immediately in most patients, then taper; stratify to surgery (decompression with or without stabilization), radiotherapy or outpatient care with spine surgeons and radiation oncologists.", "41033840"),
  ]),
  ("CAR T-cell neurotoxicity beyond ICANS", [
   ("EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome.", "40179916"),
