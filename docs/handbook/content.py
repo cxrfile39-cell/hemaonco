@@ -87,6 +87,18 @@ chap("mds", "骨髓化生不良症候群 Myelodysplastic syndromes", "", [
   ("Other options include growth factors, lenalidomide, hypomethylating agents, intensive chemotherapy and allogeneic transplantation.", "42400116"),
   ("No combination has beaten single-agent azacitidine, there is no approved therapy after HMA failure, and alloSCT remains the only curative approach.", "42400116"),
  ]),
+ ("CMML and MDS/MPN overlap", [
+  ("CMML is a clonal stem cell disorder with overlapping MDS and MPN features, prominent monocytosis and a leukemic transformation risk of about 15%–20% over 3–5 years.", "38450850"),
+  ("Diagnosis: sustained (>3 months) blood monocytosis ≥0.5 × 10^9/L with monocytes ≥10% of leukocytes, consistent marrow morphology, <20% blasts (including promonocytes) and cytogenetic or molecular evidence of clonality.", "38450850"),
+  ("More than 95% carry somatic mutations, mainly TET2 (~60%), SRSF2 (~50%), ASXL1 (~40%) and RAS pathway (~30%); ASXL1 and DNMT3A mutations and absence of TET2 mutation worsen survival.", "38450850"),
+  ("A leukocyte count ≥13 × 10^9/L defines myeloproliferative CMML, otherwise myelodysplastic CMML.", "38450850"),
+  ("Mayo Molecular Model: truncating ASXL1 mutation, absolute monocyte count >10 × 10^9/L, hemoglobin <10 g/dL, platelets <100 × 10^9/L and circulating immature myeloid cells; low (0), intermediate-1 (1), intermediate-2 (2) and high risk (≥3) had median survival of 97, 59, 31 and 16 months.", "38450850"),
+  ("AlloSCT is the only curative option and is appropriate for Mayo high or intermediate-2 risk; hydroxyurea and hypomethylating agents are not disease-modifying.", "38450850"),
+  ("DACOTA phase 3 in high-risk myeloproliferative CMML: decitabine gave more responses than hydroxyurea (56% vs 31%) but similar overall survival (18.4 vs 23.1 months).", "38450850"),
+  ("CMML is associated with systemic inflammatory autoimmune diseases, leukemia cutis and lysozyme-induced nephropathy; the last calls for close renal monitoring during leukocytosis and may justify cytoreduction.", "38450850"),
+  ("Atypical CML (MDS/MPN with neutrophilia in WHO-HAEM5) shows dysplastic neutrophilia with immature myeloid cells ≥10% of leukocytes and prominent dysgranulopoiesis, without monocytosis or eosinophilia and with <20% blasts.", "36601682"),
+  ("Atypical CML commonly carries ASXL1, SETBP1, ETNK1 and EZH2 mutations; the Mayo model (age >67, hemoglobin <10 g/dL, TET2 mutation) separates low and high risk with median survival of 18 and 7 months, and alloSCT is the only cure.", "36601682"),
+ ]),
 ])
 
 chap("cml", "慢性骨髓性白血病 Chronic myeloid leukemia", "", [
@@ -131,6 +143,16 @@ chap("mpn", "骨髓增生性腫瘤 Myeloproliferative neoplasms", "PV · ET · m
   ("AlloSCT is the only potentially curative treatment and is indicated for transplant-eligible high- or very-high-risk patients by MIPSS70+ v2.0.", "42324204"),
   ("Ruxolitinib is the standard JAK inhibitor; momelotinib is particularly effective in symptomatic moderate-to-severe anemia.", "42324204"),
   ("Pacritinib is FDA-approved for platelets <50 × 10^9/L.", "36680511"),
+ ]),
+ ("Systemic mastocytosis", [
+  ("Major criterion: multifocal mast-cell clusters in bone marrow and/or extracutaneous organs; minor criteria: elevated serum tryptase, mast-cell CD25/CD2/CD30 expression and an activating KIT mutation.", "42310859"),
+  ("Subtype first: indolent or smoldering SM versus advanced SM (aggressive SM, SM with an associated myeloid neoplasm, mast cell leukemia); ASXL1, RUNX1, SRSF2 and NRAS mutations add poor risk.", "42310859"),
+  ("Mast cell leukemia needs at least 20% mostly immature mast cells on the marrow aspirate and has an acute form with organ damage (C-findings) and a chronic form without them.", "36980550"),
+  ("Indolent SM: management targets anaphylaxis prevention, symptom control and osteoporosis.", "42310859"),
+  ("In moderate-to-severe indolent SM, avapritinib 25 mg daily reduced the total symptom score more than placebo at week 24 (−15.6 vs −9.2 points), and 54% versus 0% had ≥50% tryptase reduction.", "38320129"),
+  ("Advanced SM often needs cytoreduction for organ dysfunction: KIT inhibitors midostaurin and avapritinib, cladribine for debulking, a diminishing role for interferon-α, therapy directed at the associated myeloid neoplasm in SM-AMN with a role for alloSCT, and imatinib only for imatinib-sensitive KIT mutations.", "42310859"),
+  ("PATHFINDER 4-year update (107 patients, 66% SM-AHN): avapritinib 200 mg daily gave ORR 73%, median duration of response 58 months, PFS 51 months and OS 62 months; progression was mostly in SM-AHN and driven by the AHN.", "41604606"),
+  ("Avapritinib adverse events include thrombocytopenia, periorbital edema, anemia and cognitive effects (34%); intracranial bleeding occurred in 13% in the phase 1 trial but in only 1% of patients without platelets <50 × 10^9/L.", "41604606 34873347"),
  ]),
 ])
 
@@ -223,6 +245,45 @@ chap("ind", "濾泡性與被套細胞淋巴瘤 Follicular & mantle cell lymphoma
   ("Young, fit patients typically receive cytarabine-based induction then ASCT; elderly or unfit patients receive less intensive chemoimmunotherapy; rituximab maintenance (with or without a covalent BTK inhibitor) follows first-line therapy.", "42722392"),
   ("Relapse: covalent BTK inhibitors, then non-covalent BTK inhibitors or CAR T-cell therapy where available; alloSCT for high-risk or relapsed transplant-eligible patients.", "42722392"),
   ("EBMT 2025 issued recommendations on indication and sequencing of autoHCT, alloHCT and CAR T-cell therapy in MCL.", "42420469"),
+ ]),
+])
+
+chap("rlym", "少見淋巴腫瘤 Rare lymphoid neoplasms", "Hairy cell leukemia · marginal zone lymphoma · Burkitt lymphoma", [
+ ("Hairy cell leukemia", [
+  ("WHO-HAEM5 groups splenic B-cell lymphomas/leukemias as HCL, SMZL, splenic diffuse red pulp lymphoma and splenic lymphoma with prominent nucleolus, the last replacing HCL variant and CD5-negative B-PLL.", "38095234"),
+  ("Diagnosis: hairy cells on morphology, flow cytometry expression of CD11c, CD103, CD123 and CD25, trephine biopsy to grade marrow infiltration with annexin A1 immunohistochemistry, and the BRAF V600E mutation.", "42740575"),
+  ("BRAF V600E causes HCL in >95% of patients; HCL usually responds very well to purine analogues and is also amenable to BRAF inhibitor-based therapy; HCL variant lacks BRAF V600E, needs a purine analogue plus rituximab and has less durable responses.", "41980020"),
+  ("Markers of progression and poor prognosis: large splenomegaly, leukocytosis, many circulating hairy cells, unmutated IGHV, VH4-34 usage, TP53 mutation and HCL variant.", "42740575"),
+  ("Treat only symptomatic HCL; first line is a purine analogue, increasingly cladribine combined with rituximab.", "42740575"),
+  ("Phase 2 sequential cladribine then rituximab (139 patients): CR in 97% and MRD negativity in 77%, with 10-year EFS 86.7% and OS 91.1%; relapse occurred in 3.6% of newly diagnosed HCL versus 40% of HCL variant, and MRD status did not significantly change EFS or OS.", "38749022"),
+  ("Relapsed or refractory HCL: BRAF inhibitor plus rituximab, MEK inhibitors, BTK inhibitors or BCL-2 inhibitors; the best sequence is not defined.", "42740575"),
+ ]),
+ ("Marginal zone lymphoma", [
+  ("MZL is 7-8% of non-Hodgkin lymphomas and the third most common B-cell lymphoma, classically extranodal (MALT), splenic and nodal; the FIL-NF10 investigators added a fourth subtype, disseminated MZL.", "41784035 41867085"),
+  ("Histologic transformation occurs in about 5-10% of MZL (about 1% per year); in a meta-analysis the 10-year cumulative incidence was 5% in EMZL versus 13% in both SMZL and NMZL.", "41784035"),
+  ("POD24 is a robust marker of inferior OS across subtypes; in a FIL study 3-year OS was 53% with POD24 versus 88% without.", "41784035"),
+  ("MZL-IPI (all subtypes) scores 1 point each for elevated LDH, hemoglobin <12 g/dL, platelets <100 × 10^9/L, absolute lymphocyte count <1 × 10^9/L and MZL subtype; low (0), intermediate (1–2) and high risk (≥3) had 5-year PFS of 85%, 66% and 37%.", "41784035"),
+  ("Simplified HPLL score for SMZL uses cut-offs of 9.5 g/dL for hemoglobin and 80 × 10^9/L for platelets plus LDH and extrahilar lymphadenopathy; groups A (no adverse factor), B (1–2) and C (≥3) had 5-year lymphoma-specific survival of 95%, 87% and 68%.", "41784035"),
+  ("Gastric MALT lymphoma: H. pylori eradication is the treatment of choice and achieves complete remission in most patients; radiotherapy is used for localized stage I/II E disease when eradication fails, immunochemotherapy for stage III/IV E, and surgery no longer has a role.", "38833003"),
+  ("In gastric MALT lymphoma, t(11;18)(q21;q21) BIRC3-MALT1 is associated with resistance to H. pylori eradication and a higher risk of relapse.", "41784035"),
+  ("Frontline: localized MZL favors local therapy such as radiotherapy, antimicrobials in certain subtypes, and selective rituximab monotherapy; advanced disease needs systemic immunotherapy with or without chemotherapy, with emerging chemotherapy-free and covalent BTK inhibitor-based regimens.", "41867085"),
+  ("SMZL needing therapy is treated with splenectomy or, more often, rituximab monotherapy or immunochemotherapy depending on age, comorbidities and tumor burden; nodal MZL is often managed like follicular lymphoma.", "40157832"),
+  ("Relapsed or refractory MZL: covalent BTK inhibitors and immunomodulators are established, while data for antibody-drug conjugates, T-cell engagers and CAR T cells are maturing.", "41867085"),
+ ]),
+ ("Burkitt lymphoma", [
+  ("Burkitt lymphoma is <5% of adult lymphomas; CNS involvement is frequent and tumor lysis syndrome is common with high tumor burden.", "39909657"),
+  ("Genomic studies separate EBV-positive and EBV-negative molecular subtypes that cut across the endemic, sporadic and immunodeficiency-associated categories; about 95% of African pediatric BL is EBV-positive versus 10%–20% in Europe and the US.", "42448305"),
+  ("IG::MYC translocation is the defining event, t(8;14)(q24;q32) in about 80%; Ki-67 is >95%, and FISH for MYC rearrangement is the diagnostic standard with MYC immunohistochemistry a common surrogate.", "42448305"),
+  ("HIV raises BL risk about 60-fold in Europe and North America and accounts for 40% to 70% of young adult BL.", "42448305"),
+  ("With short, intensive multiagent chemotherapy, BL is cured in about 90% of children and 75% of adults in high-income countries.", "42448305"),
+  ("The adult BL-IPI uses age, ECOG performance status, LDH and CNS involvement; low-risk patients (age <40, ECOG <2, LDH <3× ULN, no CNS disease) have PFS >90% and OS >95%.", "42448305"),
+  T(["Setting", "Regimen", "Notes"], [
+    ["Adults, low or high risk", "DA-EPOCH-R", "Low risk: abbreviated treatment without CNS prophylaxis; high risk: full therapy with CNS prophylaxis, or CNS treatment if CNS disease; poorly tolerated over age 60"],
+    ["Adults, high risk", "R-CODOX-M/IVAC", "Needs a central line and inpatient care; CNS prophylaxis varies"],
+    ["Elderly or frail", "R-CHOP", "Used when intensive regimens are not feasible"],
+    ["HIV-associated", "DA-EPOCH-R or R-CODOX-M/IVAC", "Give concurrently with ART"],
+  ], "42448305", "Adult treatment in high-income settings"),
+  ("Relapsed or refractory BL does poorly: in 633 US adults about 14% were primary refractory, and CD19 CAR T cells in 31 adults gave a 1-month CR rate of 41.9% that fell to 19.4% at 6 months, with median PFS 2.3 months and OS 6.0 months.", "42448305 39938007"),
  ]),
 ])
 
