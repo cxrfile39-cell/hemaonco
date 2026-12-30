@@ -76,8 +76,13 @@ mark{background:color-mix(in srgb,#ffd43b 55%,transparent);color:inherit;border-
 .tab{flex:none;border:0;background:none;padding:6px 12px;border-radius:8px;font-size:14px;font-weight:600;color:var(--muted)}
 .tab span{font-weight:400;font-size:12px;margin-left:4px;opacity:.8}
 .tab.on{background:var(--ink);color:var(--bg)}
-.tab.nb{text-decoration:none;display:inline-flex;align-items:center}
-@media (max-width:420px){.tab{padding:6px 8px}.tab.nb{padding:6px 6px}}
+.tab.nb{text-decoration:none;display:inline-flex;align-items:center;gap:2px;margin-left:6px;color:#fff;background:linear-gradient(90deg,var(--heme),var(--onc));box-shadow:0 2px 8px rgba(11,114,133,.35);animation:nbpulse 2.4s ease-in-out 3}
+.tab.nb:hover{filter:brightness(1.08)}
+.tab.nb .nbl{color:inherit;font-size:inherit;font-weight:inherit;margin:0;opacity:1}
+.tab.nb .nbn{font-size:10px;font-weight:700;opacity:1;background:#fff;color:var(--heme);border-radius:6px;padding:1px 5px;margin-left:5px}
+@keyframes nbpulse{0%,100%{box-shadow:0 2px 8px rgba(11,114,133,.35)}50%{box-shadow:0 0 0 5px rgba(201,42,42,.25)}}
+@media (prefers-reduced-motion:reduce){.tab.nb{animation:none}}
+@media (max-width:420px){.tab{padding:6px 8px}.tab.nb{padding:6px 8px;margin-left:2px}.tab.nb .nbl,.tab.nb .nbn{display:none}}
 .nav{max-width:1500px;margin:0 auto;padding:14px 18px 0;display:flex;flex-wrap:wrap;gap:6px;scroll-margin-top:120px}
 .totop{position:fixed;right:16px;bottom:20px;z-index:6;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,.12);display:none}
 .totop.on{display:block}
@@ -608,7 +613,7 @@ function render(){
   else $("#status").textContent=`收錄 ${md(iss.start)}–${md(iss.end)} 新進入 PubMed 的文章 · ${md(iss.issue)}（一）出刊 · 共 ${Object.keys(iss.articles).length} 篇` + (iss.generated?` · 上次更新：${fmtGen(iss.generated)}`:"") + ` · 下次更新：${nextUpdate()}`;
   const cnt=s=>allPanels(iss).filter(p=>p.set===s&&!P.hidden.includes(p.id)).length;
   $("#tabs").innerHTML=[["asco","ASCO",cnt("asco")],["ash","ASH",cnt("ash")],["custom","自訂",cnt("custom")],["saved","★ 收藏",Object.keys(P.saved).length]]
-    .map(([k,l,c])=>`<button class="tab ${P.tab===k?"on":""}" data-tab="${k}">${l}<span>${c}</span></button>`).join("")+`<a class="tab nb" href="handbook/" title="次專科重點筆記：每句附 PubMed 出處">📖 筆記</a>`;
+    .map(([k,l,c])=>`<button class="tab ${P.tab===k?"on":""}" data-tab="${k}">${l}<span>${c}</span></button>`).join("")+`<a class="tab nb" href="handbook/" title="次專科重點筆記：每句附 PubMed 出處">📖 <span class="nbl">重點</span>筆記<span class="nbn">NEW</span></a>`;
   const all=tabAll(iss), shown=tabShown(iss);
   $("#nav").style.display=all.length?"":"none";
   $("#flt").innerHTML=`<span class="fl">篩選</span>`+FILTERS.map(([k,l])=>`<button class="fb ${F===k?"on":""}" data-f="${k}" ${k==="hot"?`title="指引／共識，以及 JCR IF ≥ ${hiIF()} 的期刊"`:""}>${l}</button>`).join("");
