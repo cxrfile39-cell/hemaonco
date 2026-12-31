@@ -353,7 +353,7 @@ chap("vte", "血栓與抗凝 Thrombosis & anticoagulation", "Cancer-associated V
  ]),
 ])
 
-chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia · transfusion · HLH · aplastic anemia · thalassemia", [
+chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · ITP · TTP · hemophilia · transfusion · HLH · aplastic anemia · thalassemia · AIHA · VWD · DIC", [
  ("Iron deficiency", [
   ("Iron deficiency is the most common micronutrient deficiency and progresses to anemia when untreated.", "42747316"),
   ("ASH 2026 prioritizes diagnosing iron deficiency irrespective of anemia, using population-specific serum ferritin thresholds, with separate guidance for persons with inflammation.", "42747316"),
@@ -398,6 +398,61 @@ chap("bh", "良性血液 Non-malignant hematology", "Iron deficiency · PNH · I
   ("Transfusion-dependent thalassemia (Indian pediatric guideline 2026): keep pre-transfusion hemoglobin 9.5–10.5 g/dL with leukodepleted red cells.", "42490030"),
   ("Start iron chelation after 10–20 transfusions or ferritin >1000 ng/mL, with deferasirox preferred first line; combine chelators if ferritin stays >2500 ng/mL or T2* MRI shows significant organ iron.", "42490030"),
   ("Sickle cell emergencies guideline (2025) gives 45 GRADE recommendations covering vaso-occlusive crisis, acute chest syndrome, transfusion and priapism.", "40439782"),
+ ]),
+ ("Autoimmune hemolytic anemia", [
+  ("Warm AIHA (IgG autoantibodies reacting at body temperature) is the most frequent form at 60%-70% of cases; cold agglutinin disease (IgM autoantibodies usually reacting below 20°C, with strong complement activation) accounts for 20%-25%, and mixed AIHA and paroxysmal cold hemoglobinuria for 5%-10%.", "41347987"),
+  ("In a patient with hemolytic anemia, the direct antiglobulin test is the cornerstone of AIHA diagnosis.", "39487134"),
+  ("About 50% of warm AIHA is secondary: infections, lymphoproliferative disorders, systemic or organ-specific autoimmune diseases, congenital immunodeficiencies, hematopoietic stem-cell transplantation and drugs including immune checkpoint inhibitors.", "41347987"),
+  ("Warm AIHA first line: corticosteroids with or without IVIG, transfusion for clinically significant anemia, prophylactic anticoagulation for severe hemolysis, and erythropoietin when marrow compensation (reticulocyte response) is inadequate; high-dose steroids and plasma exchange may be considered in severe cases.", "41347987"),
+  ("Rituximab is now the preferred second-line option for relapsed or refractory warm AIHA, comparing favorably with splenectomy, which is increasingly reserved for later lines together with classic immunosuppressants.", "41347987"),
+  ("Agents in development for refractory warm AIHA target B cells (e.g. parsaclisib, BTK inhibitors, ianalumab), plasma cells (bortezomib, daratumumab), spleen tyrosine kinase (fostamatinib) and the neonatal Fc receptor (nipocalimab).", "41347987"),
+  ("Cold agglutinin disease is a clonal B-cell disorder of the bone marrow and a monoclonal gammopathy of clinical significance, to be distinguished from cold agglutinin syndrome secondary to other diseases; the cold agglutinin is usually IgM kappa encoded by IGHV4-34.", "41348049"),
+  ("Hemolysis in CAD depends entirely on classical complement activation, whereas acrocyanosis and other cold-induced circulatory symptoms depend on the monoclonal agglutinin.", "41348049 42144314"),
+  ("Established CAD therapies target either the pathogenic B-cell clone or the classical complement pathway, tailored to the clinical phenotype; patients needing therapy should be considered for clinical trials.", "41348049"),
+  ("CADENZA (42 patients with hemoglobin ≤10 g/dL and no transfusion in the prior 6 months): the anti-C1s antibody sutimlimab met the composite endpoint (hemoglobin rise ≥1.5 g/dL without transfusion or prohibited CAD therapy) in 73% versus 15% with placebo, and normalized mean bilirubin by week 1.", "35687757"),
+  ("A 2026 meta-analysis (239 patients) found a pooled mean hemoglobin rise of 2.53 g/dL and 81.1% transfusion avoidance with sutimlimab, but hemolysis recurred after stopping in every cohort with data, even after 2 to 4 years of treatment.", "43036899"),
+ ]),
+ ("Von Willebrand disease", [
+  ("Type 1 (partial decrease) and type 3 (complete absence of VWF) are quantitative deficiencies; type 2 (2A, 2B, 2M, 2N) comprises qualitative defects.", "39054329"),
+  ("Diagnose VWD when VWF levels are <30 IU/dL, or 30–50 IU/dL with a positive bleeding history; VWF activity >100 IU/dL has a high negative predictive value.", "39644046"),
+  ("Test at baseline health where possible, because acute bleeding, anemia, pregnancy and medications change VWF levels; genetic testing helps define subtype and reproductive counseling but is not required for diagnosis.", "39644046"),
+  ("Desmopressin 0.3 μg/kg IV or subcutaneously (maximum 20 μg) is usually effective in type 1 VWD and in some responsive type 2A/2M; it is contraindicated in type 3, in type 2B (worsening thrombocytopenia) and in children younger than 2 years, and needs free-water restriction with serial sodium checks.", "41201390"),
+  ("Desmopressin responsiveness (2021 panel definition): VWF activity rises to more than 2 times baseline, with VWF and FVIII levels sustained above 0.50 IU/mL for at least 4 hours.", "41201390"),
+  ("Major bleeding: dose VWF concentrate to peak FVIII and VWF activity of at least 0.80–1.00 IU/mL and keep troughs ≥0.50 IU/mL until hemostasis; antifibrinolytics are useful for minor mucosal bleeding such as epistaxis or heavy menstrual bleeding.", "41201390"),
+  ("Recombinant VWF contains no FVIII, so co-administer recombinant FVIII for on-demand treatment when baseline FVIII is <0.4 IU/mL or unknown.", "41201390"),
+  ("Major surgery (2021 guideline): keep both FVIII and VWF activity ≥0.50 IU/mL for at least 3 days postoperatively; minor surgery: raise VWF to ≥0.50 IU/mL and add tranexamic acid.", "41201390"),
+  ("VWF concentrate prophylaxis is suggested for severe or frequent bleeding; in a phase 3 study, recombinant VWF prophylaxis cut the spontaneous annualized bleeding rate by 91% compared with on-demand therapy.", "41201390"),
+  ("Neuraxial anesthesia: target VWF levels of ≥0.50–1.50 IU/mL (conditional recommendation, very low certainty); continue antifibrinolytic therapy for ≥10 to 14 days post partum.", "41201390"),
+  ("A 2025 monitoring review of the ASH/ISTH/NHF/WFH 2021 guidelines (11 diagnostic and 12 management recommendations) found no new study that would change the direction or strength of any recommendation.", "40273329"),
+ ]),
+ ("Disseminated intravascular coagulation", [
+  ("ISTH 2025 defines DIC as an acquired, life-threatening intravascular disorder in which systemic coagulation activation, dysregulated fibrinolysis and endothelial injury cause microthrombosis, progressing from an often asymptomatic early phase to hemorrhage and/or organ dysfunction.", "40216223"),
+  ("The 2025 framework stages DIC as pre-DIC, early-phase DIC (laboratory abnormalities before symptoms) and overt DIC, with early-phase criteria tailored to the underlying disease, e.g. the sepsis-induced coagulopathy score in sepsis.", "40829630"),
+  ("The revised overt DIC score keeps platelet count, PT-INR and fibrinogen, and scores D-dimer >3× the upper limit of normal as 2 points and >7× as 3 points; DIC is also classed as thrombotic (microthrombosis, organ dysfunction) or hemorrhagic (factor consumption, bleeding).", "40829630"),
+  ("Classic ISTH overt DIC score, used only with a recognized underlying disease: platelets <50 × 10^9/L 2 points (50 to <100, 1 point), PT prolonged ≥6 s 2 points (3 to <6 s, 1 point), raised fibrin-related markers 2–3 points and low fibrinogen 1 point; ≥5 means overt DIC (rescore daily), <5 suggests non-overt DIC (repeat in 1–2 days).", "40474215"),
+  ("Management rests on aggressive treatment of the underlying disorder plus substitution therapy for consumptive bleeding; no single drug has shown benefit in a randomized trial.", "40474215"),
+  ("Tranexamic acid may be acceptable in early DIC with a fibrinolytic phenotype after trauma or childbirth; antithrombin and recombinant thrombomodulin, available only in some regions, are supported by Japanese guidelines for sepsis-induced DIC.", "40474215"),
+  ("An ISTH survey (153 clinicians, 27 countries) found that only 28% used a formal DIC score, and first-line management relied mainly on fresh-frozen plasma (65%), platelets (38%) and cryoprecipitate (32%).", "41655787"),
+ ]),
+])
+
+chap("cd", "Castleman 病與蘭格罕細胞組織球增生症 Castleman disease & Langerhans cell histiocytosis", "Unicentric and idiopathic multicentric Castleman disease · adult LCH", [
+ ("Castleman disease", [
+  ("Unicentric CD involves one enlarged lymph node region; multicentric CD involves several and may be POEMS-associated, HHV-8-associated or, in more than half of cases, idiopathic (iMCD), all driven by cytokines such as IL-6.", "40457814"),
+  ("iMCD subtypes: TAFRO (thrombocytopenia, anasarca, fever, renal dysfunction/reticulin fibrosis, organomegaly; rapid cytokine storm resembling HLH or sepsis), idiopathic plasmacytic lymphadenopathy (polyclonal hypergammaglobulinemia, often with raised IgG4) and NOS.", "40457814"),
+  ("Castleman-like nodal changes also occur in autoimmune disease, lymphoma and infection, so histology must be combined with clinical and laboratory findings to diagnose iMCD.", "40457814"),
+  ("Meta-analysis (559 UCD, 1023 iMCD, 416 HHV-8+ MCD): HHV-8+ MCD had more constitutional symptoms (98.6% vs 46.6%) and splenomegaly (89.2% vs 48.2%) than iMCD; UCD had fewer abnormalities, though they were present in 20% of patients.", "38985311"),
+  ("Unicentric CD: complete surgical resection is often curative and preferred; asymptomatic unresectable disease may be observed, siltuximab is considered when there is an inflammatory syndrome, and compressive disease may be made resectable with rituximab, steroids, radiotherapy or embolization.", "33284946"),
+  ("Siltuximab (anti-IL-6) is first line for all iMCD subtypes, with tocilizumab when siltuximab is unavailable; manage refractory disease with guidelines and an expert center.", "40457814 37656441"),
+  ("Phase 2 randomized trial (79 patients): siltuximab prolonged PFS versus placebo (median 14.5 months with placebo, not reached with siltuximab); in responders symptoms and CRP improved early, whereas lymph nodes, fibrinogen and IgG took months to normalize.", "35793409"),
+  ("ACCELERATE registry (102 iMCD): siltuximab with or without steroids gave a 52% response versus 3% with corticosteroid monotherapy; cytotoxic chemotherapy (52% response) was used mostly in TAFRO and severe refractory disease.", "37656441"),
+ ]),
+ ("Langerhans cell histiocytosis in adults", [
+  ("Adult LCH is a clonal hematopoietic neoplasm with MAPK-ERK pathway mutations, BRAF V600E in about 50%; incidence is estimated at 1 to 1.5 cases per million per year.", "35271698"),
+  ("Characteristic features: upper-lobe nodular and cystic lung lesions in a smoker, central diabetes insipidus, and punched-out lytic lesions of flat bones; lesional histiocytes are CD1a- and langerin (CD207)-positive.", "35271698"),
+  ("Stage with baseline vertex-to-toes FDG-PET/CT, brain MRI with sella views when pituitary involvement is suspected, and repeat FDG-PET 2–3 months into therapy; routine bone marrow biopsy is not needed unless cytopenias are unexplained, given frequent associated myeloid neoplasms.", "35271698"),
+  ("Unifocal LCH: observation or local therapy (excision, intralesional steroids, radiation); single-system pulmonary LCH: stopping smoking, vaping and marijuana is first line and often the only intervention needed.", "35271698"),
+  ("Multisystem or extensive multifocal LCH: cladribine, cytarabine, or vinblastine plus prednisone; brain parenchymal LCH: cladribine or cytarabine; refractory disease or end-organ dysfunction: BRAF or MEK inhibitors, with near-universal responses that persist while treatment continues.", "35271698"),
  ]),
 ])
 

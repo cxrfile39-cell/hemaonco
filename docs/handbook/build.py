@@ -22,7 +22,7 @@ def pairs(i):
     if len(r) != len(s) or not all(r): sys.exit(f"句數與來源組數不符：{i[0][:60]}（{len(s)} 句、{len(r)} 組）")
     return list(zip(s, r))
 R = json.loads((D / "refs.json").read_text("utf-8"))
-UPDATED = "2026-12-30"
+UPDATED = "2026-12-31"
 # ---------- 每週自動收錄的新指引（scripts/auto_guides.py 產生；未經人工整理） ----------
 AUTO = D / "auto_guidelines.json"
 if AUTO.exists():
