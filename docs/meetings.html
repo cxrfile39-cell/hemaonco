@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血液腫瘤國際會議 | 每週期刊</title>
+<meta name="description" content="血液與腫瘤相關國際會議的日期、地點、官網與摘要截止日，每月自動查核。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1f24;--muted:#6b6f78;--line:#e4e2dc;--soft:#f0eee9;--onc:#0b7285;--heme:#c92a2a;--both:#6741d9;--warn:#d9480f;
+--font:"IBM Plex Sans","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#15161a;--card:#1e2026;--ink:#e9e9ec;--muted:#9a9ea8;--line:#2e3038;--soft:#262830;--onc:#3bc9db;--heme:#ff8787;--both:#b197fc;--warn:#ffa94d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--heme) 0 50%,var(--onc) 50% 100%)}
+.wrap{max-width:860px;margin:0 auto;padding:12px 16px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h1{font-size:20px;margin:0;flex:1;min-width:200px}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--muted)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.f{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.f.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chk{font-size:14px;color:var(--muted);display:inline-flex;gap:4px;align-items:center;margin-left:auto}
+.month{font-weight:600;color:var(--muted);margin:22px 0 8px;font-size:14px;letter-spacing:.04em}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--both);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.card.heme{border-left-color:var(--heme)}.card.onc{border-left-color:var(--onc)}
+.card.past{opacity:.55}
+.nm{font-weight:600;font-size:16px}
+.meta{color:var(--muted);font-size:14px;margin-top:2px}
+.when{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.date{font-weight:600}
+.cd{font-size:12px;border-radius:999px;padding:1px 8px;background:var(--soft);color:var(--muted)}
+.cd.soon{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.cd.now{background:color-mix(in srgb,var(--onc) 18%,transparent);color:var(--onc)}
+.tag{font-size:12px;border-radius:6px;padding:1px 6px;color:#fff;background:var(--both)}
+.tag.heme{background:var(--heme)}.tag.onc{background:var(--onc)}
+.dl{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.dl span{font-size:12.5px;border:1px dashed var(--line);border-radius:8px;padding:1px 7px}
+.dl span.soon{border-color:var(--warn);color:var(--warn);font-weight:600}
+.dl span.gone{text-decoration:line-through;color:var(--muted)}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.acts .btn{font-size:13px;padding:4px 10px}
+.note{color:var(--muted);font-size:13px;margin:14px 0}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:24px 16px 40px}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <h1>📅 血液腫瘤國際會議</h1>
+    <a class="btn" href="./">‹ 每週期刊</a>
+    <a class="btn" href="handbook/">📖 筆記</a>
+    <button class="btn" id="icsAll" title="把目前清單中的會議全部匯入行事曆">⬇︎ 全部加入行事曆</button>
+  </div>
+  <div class="filters" id="filters">
+    <button class="f on" data-c="all">全部</button>
+    <button class="f" data-c="heme">血液</button>
+    <button class="f" data-c="onc">腫瘤</button>
+    <button class="f" data-c="asia">亞洲／台灣</button>
+    <label class="chk"><input type="checkbox" id="showPast"> 顯示已結束</label>
+  </div>
+</div></header>
+<main class="wrap">
+  <p class="note" id="note"></p>
+  <div id="list"><div class="empty">載入中…</div></div>
+</main>
+<footer>日期、地點與截止日以各主辦單位官網為準；「來源」連到這筆資料查核時依據的頁面。<br>製作者：JHC ・ 協作：Claude Opus 5.5</footer>
+<script>
+(function(){
+var DATA=null,CAT="all",ASIA=/台灣|Japan|Singapore|Korea|China|Hong Kong|Thailand|Malaysia|India/;
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+function today(){var d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+function pd(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
+var DAY=864e5,WK="日一二三四五六";
+function fmt(s){var d=pd(s);return (d.getMonth()+1)+"/"+d.getDate()+"（"+WK[d.getDay()]+"）"}
+function range(a,b){var x=pd(a),y=pd(b);return x.getFullYear()+" 年 "+fmt(a)+(a===b?"":" – "+fmt(b))}
+function days(s){return Math.round((pd(s)-today())/DAY)}
+function catLabel(c){return c==="heme"?"血液":c==="onc"?"腫瘤":"血液／腫瘤"}
+try{var u=new URLSearchParams(location.search);if(u.get("c"))CAT=u.get("c");if(u.get("past")==="1")document.getElementById("showPast").checked=true}catch(e){}
+function pick(){var past=document.getElementById("showPast").checked,t=today();
+  return DATA.items.filter(function(m){
+    if(!past&&pd(m.end)<t)return false;
+    if(CAT==="heme")return m.cat==="heme"||m.cat==="both";
+    if(CAT==="onc")return m.cat==="onc"||m.cat==="both";
+    if(CAT==="asia")return ASIA.test(m.country);
+    return true}).sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:0})}
+function render(){
+  document.querySelectorAll(".f").forEach(function(b){b.classList.toggle("on",b.dataset.c===CAT)});
+  var L=pick(),h=[],mon="",t=today();
+  if(!L.length){document.getElementById("list").innerHTML='<div class="empty">沒有符合的會議</div>';return}
+  L.forEach(function(m){
+    var d=pd(m.start),k=d.getFullYear()+" 年 "+(d.getMonth()+1)+" 月";
+    if(k!==mon){mon=k;h.push('<div class="month">'+k+'</div>')}
+    var ds=days(m.start),de=days(m.end),cd;
+    if(de<0)cd='<span class="cd">已結束</span>';else if(ds<=0)cd='<span class="cd now">進行中</span>';
+    else cd='<span class="cd'+(ds<=30?' soon':'')+'">還有 '+ds+' 天</span>';
+    var dl=(m.dl||[]).map(function(x){var n=days(x.d),c=n<0?"gone":n<=21?"soon":"";
+      return '<span class="'+c+'">'+esc(x.l)+"："+fmt(x.d)+(n>=0&&n<=21?"（剩 "+n+" 天）":"")+'</span>'}).join("");
+    h.push('<div class="card '+esc(m.cat)+(de<0?' past':'')+'">'+
+      '<div class="nm">'+esc(m.name)+'</div>'+
+      '<div class="meta">'+esc([m.city,m.country].filter(Boolean).join("，"))+(m.venue?" · "+esc(m.venue):"")+(m.org?" · "+esc(m.org):"")+'</div>'+
+      '<div class="when"><span class="date">'+range(m.start,m.end)+'</span>'+cd+'<span class="tag '+esc(m.cat)+'">'+catLabel(m.cat)+'</span></div>'+
+      (dl?'<div class="dl">'+dl+'</div>':'')+
+      '<div class="acts">'+(m.url?'<a class="btn" href="'+esc(m.url)+'" target="_blank" rel="noopener">官網</a>':'')+
+      '<a class="btn" href="'+esc(m.src)+'" target="_blank" rel="noopener">來源</a>'+
+      '<button class="btn" data-ics="'+esc(m.id)+'">📅 加入行事曆</button></div></div>')});
+  document.getElementById("list").innerHTML=h.join("");
+  try{var q=new URLSearchParams();if(CAT!=="all")q.set("c",CAT);if(document.getElementById("showPast").checked)q.set("past","1");
+    history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:""))}catch(e){}
+}
+function icsDate(s){return s.replace(/-/g,"")}
+function nextDay(s){var d=new Date(pd(s).getTime()+DAY);return d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")}
+function icsEsc(s){return String(s||"").replace(/\\/g,"\\\\").replace(/[,;]/g,function(c){return "\\"+c}).replace(/\n/g,"\\n")}
+function ics(list){var L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//hemaonco//meetings//ZH","CALSCALE:GREGORIAN"];
+  var stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
+  list.forEach(function(m){L.push("BEGIN:VEVENT","UID:"+m.id+"@hemaonco","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+icsDate(m.start),"DTEND;VALUE=DATE:"+nextDay(m.end),
+    "SUMMARY:"+icsEsc(m.name),"LOCATION:"+icsEsc([m.venue,m.city,m.country].filter(Boolean).join(", ")),
+    "DESCRIPTION:"+icsEsc((m.url||m.src)+((m.dl||[]).length?"\n"+m.dl.map(function(x){return x.l+" "+x.d}).join("\n"):"")),"END:VEVENT")});
+  L.push("END:VCALENDAR");return L.join("\r\n")}
+function download(name,text){var b=new Blob([text],{type:"text/calendar;charset=utf-8"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+document.getElementById("filters").addEventListener("click",function(e){var b=e.target.closest(".f");if(b){CAT=b.dataset.c;render()}});
+document.getElementById("showPast").addEventListener("change",render);
+document.getElementById("list").addEventListener("click",function(e){var b=e.target.closest("[data-ics]");if(!b)return;
+  var m=DATA.items.filter(function(x){return x.id===b.dataset.ics})[0];if(m)download(m.id+".ics",ics([m]))});
+document.getElementById("icsAll").addEventListener("click",function(){if(DATA)download("hemaonco-meetings.ics",ics(pick()))});
+fetch("conferences.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;
+  document.getElementById("note").textContent="共 "+d.items.length+" 場 · 資料查核："+d.updated+" · "+(d.note||"");render()})
+ .catch(function(){document.getElementById("list").innerHTML='<div class="empty">資料載入失敗，請重新整理</div>'});
+})();
+</script>
+</body>
+</html>
