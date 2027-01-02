@@ -1475,5 +1475,152 @@
   "doi": "10.1016/S1470-2045(25)00001-4",
   "pmc": "",
   "lv": "摘要"
+ },
+ "34551229": {
+  "t": "Overall Survival Benefit with Tebentafusp in Metastatic Uveal Melanoma",
+  "s": "Nathan et al. N Engl J Med 2021;385:1196-1206",
+  "doi": "10.1056/NEJMoa2103485",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "35732101": {
+  "t": "Diagnosis and treatment of Merkel cell carcinoma: European consensus-based interdisciplinary guideline - Update 2022",
+  "s": "Gauci et al. Eur J Cancer 2022;171:203-231",
+  "doi": "10.1016/j.ejca.2022.03.043",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36094839": {
+  "t": "Neoadjuvant Cemiplimab for Stage II to IV Cutaneous Squamous-Cell Carcinoma",
+  "s": "Gross et al. N Engl J Med 2022;387:1557-1568",
+  "doi": "10.1056/NEJMoa2209813",
+  "pmc": "PMC9844515",
+  "lv": "摘要"
+ },
+ "36600005": {
+  "t": "Advances in the clinical management of uveal melanoma",
+  "s": "Carvajal et al. Nat Rev Clin Oncol 2023;20:99-115",
+  "doi": "10.1038/s41571-022-00714-1",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37875144": {
+  "t": "Neoadjuvant cemiplimab and surgery for stage II-IV cutaneous squamous-cell carcinoma: follow-up and survival outcomes of a single-arm, multicentre, phase 2 study",
+  "s": "Gross et al. Lancet Oncol 2023;24:1196-1205",
+  "doi": "10.1016/S1470-2045(23)00459-X",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38048850": {
+  "t": "Overall survival from tebentafusp versus nivolumab plus ipilimumab in first-line metastatic uveal melanoma: a propensity score-weighted analysis",
+  "s": "Piulats et al. Ann Oncol 2024;35:317-326",
+  "doi": "10.1016/j.annonc.2023.11.013",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38252908": {
+  "t": "Cemiplimab for Kidney Transplant Recipients With Advanced Cutaneous Squamous Cell Carcinoma",
+  "s": "Hanna et al. J Clin Oncol 2024;42:1021-1030",
+  "doi": "10.1200/JCO.23.01498",
+  "pmc": "PMC10950183",
+  "lv": "摘要"
+ },
+ "38704501": {
+  "t": "Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patients with Unresectable Metastatic Uveal Melanoma: Results from an Open-Label, Single-Arm, Multicenter Phase 3 Study",
+  "s": "Zager et al. Ann Surg Oncol 2024;31:5340-5351",
+  "doi": "10.1245/s10434-024-15293-x",
+  "pmc": "PMC11249544",
+  "lv": "摘要"
+ },
+ "38796285": {
+  "t": "Merkel-cell carcinoma: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up",
+  "s": "Lugowska et al. ESMO Open 2024;9:102977",
+  "doi": "10.1016/j.esmoop.2024.102977",
+  "pmc": "PMC11145756",
+  "lv": "全文"
+ },
+ "39245360": {
+  "t": "A phase 2 open-label study of cemiplimab in patients with advanced cutaneous squamous cell carcinoma (EMPOWER-CSCC-1): Final long-term analysis of groups 1, 2, and 3, and primary analysis of fixed-dose treatment group 6",
+  "s": "Hughes et al. J Am Acad Dermatol 2025;92:68-77",
+  "doi": "10.1016/j.jaad.2024.06.108",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40454639": {
+  "t": "Adjuvant Cemiplimab or Placebo in High-Risk Cutaneous Squamous-Cell Carcinoma",
+  "s": "Rischin et al. N Engl J Med 2025;393:774-785",
+  "doi": "10.1056/NEJMoa2502449",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40628555": {
+  "t": "Management of metastatic uveal melanoma: French expert consensus guidelines",
+  "s": "Rodrigues et al. Bull Cancer 2025;112:1334-1341",
+  "doi": "10.1016/j.bulcan.2025.05.011",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40631439": {
+  "t": "Diagnosis and management of gestational trophoblastic disease: 2025 update",
+  "s": "Ngan et al. Int J Gynaecol Obstet 2025;171 Suppl 1:78-86",
+  "doi": "10.1002/ijgo.70275",
+  "pmc": "PMC12411817",
+  "lv": "全文"
+ },
+ "40794619": {
+  "t": "Management of liver metastases from uveal melanoma",
+  "s": "Huibers et al. Br J Surg 2025;112:znaf130",
+  "doi": "10.1093/bjs/znaf130",
+  "pmc": "PMC12485227",
+  "lv": "摘要"
+ },
+ "40938927": {
+  "t": "Incidence and Management of Adverse Events Associated with Tebentafusp Treatment in Metastatic Uveal Melanoma: Pooled Safety Analysis of 410 Patients",
+  "s": "Sato et al. Clin Cancer Res 2025;31:5027-5036",
+  "doi": "10.1158/1078-0432.CCR-25-1513",
+  "pmc": "PMC12666308",
+  "lv": "摘要"
+ },
+ "41514630": {
+  "t": "Metastatic Uveal Melanoma Surveillance: A Delphi Panel Consensus",
+  "s": "Alban et al. Cancers (Basel) 2025;18:121",
+  "doi": "10.3390/cancers18010121",
+  "pmc": "PMC12784650",
+  "lv": "全文"
+ },
+ "41785896": {
+  "t": "Percutaneous hepatic perfusion combined with ipilimumab and nivolumab for metastatic uveal melanoma (CHOPIN): a single-centre, open-label, randomised, phase 2 trial",
+  "s": "van den Hoek et al. Lancet Oncol 2026;27:372-382",
+  "doi": "10.1016/S1470-2045(25)00720-X",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42162665": {
+  "t": "Five-year survival with tebentafusp in metastatic uveal melanoma",
+  "s": "Piperno-Neumann et al. Ann Oncol 2026;37:1266-1277",
+  "doi": "10.1016/j.annonc.2026.05.695",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42248744": {
+  "t": "European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma. Part 1: Diagnostics and prevention - Update 2026",
+  "s": "Stratigos et al. Eur J Cancer 2026;243:116763",
+  "doi": "10.1016/j.ejca.2026.116763",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42263355": {
+  "t": "European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: Part 2. Treatment - update 2026",
+  "s": "Stratigos et al. Eur J Cancer 2026;243:116764",
+  "doi": "10.1016/j.ejca.2026.116764",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "43170117": {
+  "t": "ESTRO guideline on radiotherapy in Merkel cell carcinoma",
+  "s": "McCann et al. Clin Transl Radiat Oncol 2027;62:101357",
+  "doi": "10.1016/j.ctro.2026.101357",
+  "pmc": "PMC13855220",
+  "lv": "全文"
  }
 }

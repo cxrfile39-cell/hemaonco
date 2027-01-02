@@ -1,6 +1,6 @@
 # 血液腫瘤重點筆記
 
-更新：2027-01-01　內容 508 條、來源 234 筆。此檔由 `build.py` 產生，請改 `content.py`。
+更新：2027-01-02　內容 559 條、來源 255 筆。此檔由 `build.py` 產生，請改 `content.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -41,6 +41,7 @@
 - [甲狀腺癌 Thyroid cancer](#thy)
 - [神經內分泌腫瘤與肉瘤 Neuroendocrine neoplasms & sarcoma](#net)
 - [少見實體腫瘤 Rare solid tumors](#rst)
+- [少見實體腫瘤 II Rare solid tumors II](#rst2)
 - [腦瘤 CNS tumors](#cns)
 - [存活者與特殊族群 Survivorship & special populations](#surv)
 - [腫瘤急症與感染 Oncologic emergencies & infection](#emg)
@@ -1074,6 +1075,83 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 - PD-1/PD-L1 inhibitors produce 20%–30% responses in thymic carcinoma but carry a more than 50% risk of severe immune-related adverse events. [[207]](#r207)
 - MARBLE phase 2 (48 untreated patients with advanced thymic carcinoma in Japan): atezolizumab with carboplatin AUC 6 and paclitaxel 200 mg/m² every 3 weeks gave a 56% response rate, with grade ≥3 neutropenia in 56% and febrile neutropenia in 23%. [[208]](#r208)
 
+<a id="rst2"></a>
+
+## 少見實體腫瘤 II Rare solid tumors II
+
+*Cutaneous squamous cell carcinoma · Merkel cell carcinoma · uveal melanoma · gestational trophoblastic disease*
+
+### Cutaneous squamous cell carcinoma
+
+- Invasive cutaneous SCC accounts for 20% of skin cancers in white populations; the 2026 European guideline sorts it into easy-to-treat (the vast majority) and difficult-to-treat tumors, and grades common primary tumors as low or higher risk of recurrence or metastasis. [[209]](#r209)
+- Five difficult-to-treat groups are proposed: groups 1 and 2 are common tumors made complex by tumor or patient factors or multiplicity, group 3 is locally advanced disease, and groups 4 and 5 have locoregional or distant metastases. [[209]](#r209)
+- Diagnosis rests on clinical and dermatoscopic features and is always confirmed histologically; staging then uses examination and imaging when indicated, with AJCC8 or the Brigham and Women's Hospital system, and prevention relies on oral nicotinamide and sun protection. [[209]](#r209)
+- Common primary tumors: excision with postoperative margin assessment or micrographically controlled surgery, aiming for clear histological margins; radiotherapy is considered when the patient or tumor is not suited to surgery. [[210]](#r210)
+- Locally advanced or metastatic disease not amenable to curative surgery or radiotherapy: anti-PD-1 therapy is first line (cemiplimab is the EMA-approved agent); second-line options are trials, cetuximab combined with anti-PD-1, chemotherapy or radiotherapy. [[210]](#r210)
+- EMPOWER-CSCC-1: cemiplimab (3 mg/kg every 2 weeks or 350 mg every 3 weeks) gave a 47.2% response rate in 193 patients at 42.5 months, with estimated 12-month duration of response 88.3%, median PFS 26.0 months and serious grade ≥3 adverse events in 31.1%. [[211]](#r211)
+- Neoadjuvant phase 2 trial (79 patients, resectable stage II–IV M0): up to four doses of cemiplimab 350 mg every 3 weeks before surgery produced pathological complete response in 51% and major response in 13% on central review, with grade ≥3 adverse events in 18%. [[212]](#r212)
+- At a median follow-up of 18.7 months, estimated 12-month event-free survival was 89%, and none of the 40 patients with pathological complete response had recurred. [[213]](#r213)
+- C-POST (415 patients after surgery and postoperative radiotherapy): adjuvant cemiplimab 350 mg every 3 weeks for 12 weeks, then 700 mg every 6 weeks, for up to 48 weeks cut recurrence or death versus placebo (HR 0.32; 24-month DFS 87.1% versus 64.1%), with grade ≥3 adverse events in 23.9% versus 14.2%. [[214]](#r214) The 2026 European guideline asks for tumor board discussion before adjuvant cemiplimab. [[210]](#r210)
+- C-POST high-risk features: extracapsular extension with the largest node ≥20 mm, three or more involved nodes, in-transit metastases, T4 tumor with bone invasion, perineural invasion, or local recurrence with at least one more risk feature. [[214]](#r214)
+- Kidney transplant recipients (phase I, twelve patients): after switching to an mTOR inhibitor with pulsed prednisone, cemiplimab 350 mg every 3 weeks caused no kidney rejection and produced responses in 5 of 11 evaluable patients (46%); one death from angioedema and anaphylaxis was attributed to the mTOR inhibitor switch. [[215]](#r215)
+
+### Merkel cell carcinoma
+
+- Merkel cell carcinoma is a rare neuroendocrine skin cancer (under 1% of skin malignancies); risk factors are older age, UV exposure, male sex, immunosuppression (HIV, hematologic cancers, organ transplant) and Merkel cell polyomavirus, and virus-positive tumors carry a better prognosis than UV-induced ones. [[216]](#r216)
+- At diagnosis 26% have nodal involvement and 8% distant metastases; 5-year OS ranges from 48% to 63%. [[216]](#r216)
+- Pathology: small-cell neuroendocrine morphology with CK20 positivity (membranous or paranuclear dot-like) and TTF-1 negativity; fewer than 10% are CK20-negative, usually with high mutational burden and no polyomavirus, and rare TTF-1- or CK7-positive cases need cautious interpretation. [[216]](#r216)[[217]](#r217)
+- Staging: ultrasound of regional nodes for clinical stage I–II and CT of chest, abdomen and pelvis (plus head and neck for head and neck primaries); whole-body FDG-PET/CT is preferred over contrast CT when available. [[217]](#r217)
+- SLNB is recommended for all patients without clinically detectable nodes or distant metastases, done with surgery of the primary; it is less reliable with immunosuppression, head, neck or midline trunk primaries and aberrant lymphatic drainage. [[216]](#r216)[[217]](#r217)
+- Primary tumor: wide local excision with 1–2 cm margins (0.5–1.0 cm acceptable with adjuvant RT); adjuvant RT of 50–60 Gy to the tumor bed for tumors ≥1 cm or stage ≥IB, observation only for stage IA at referral centers, and definitive RT when excision is not feasible. [[217]](#r217)
+- ESTRO guideline: definitive RT 60 Gy in 30 fractions; postoperative RT at least 50 Gy in 25 fractions with a margin of at least 3 cm around the surgical bed, starting within 8 weeks of surgery; postoperative RT may be omitted for stage I tumors excised with margins over 1 cm and negative histological margins. [[218]](#r218)
+- Nodes: after a positive SLNB, adjuvant RT alone or with completion dissection after MDT review (ESTRO favors nodal RT over dissection); clinically positive, multiple or extranodal-extension nodes need dissection plus postoperative RT, or definitive RT if inoperable. [[217]](#r217)[[218]](#r218)
+- Concurrent systemic therapy with RT is not recommended; palliative RT with 24 Gy in 3 fractions over one week controls oligometastatic disease well, and a single 8 Gy fraction gave a 94% response rate in one series. [[218]](#r218)
+- Advanced disease: anti-PD-(L)1 antibodies (avelumab, pembrolizumab, retifanlimab, nivolumab) are first line, being more effective and safer than chemotherapy; palliative RT or chemotherapy is for contraindications or immunotherapy failure. [[217]](#r217)
+- JAVELIN Merkel 200: avelumab gave a 33.0% response rate after chemotherapy (median duration 40.5 months) and 39.7% first line (median OS 20.3 months); in the expanded access program (494 patients) the response rate was 46.7%. [[217]](#r217)
+- Follow-up every 3–6 months for 3 years, every 6 months to year 5, then a yearly skin check for life; relapse risk peaks in the first 2–3 years, and routine cross-sectional imaging may be offered to higher-risk patients. [[217]](#r217)
+
+### Uveal melanoma
+
+- Uveal melanoma is the commonest primary intraocular cancer in adults, with US incidence of about five to six per million per year and median age 60 at diagnosis. [[219]](#r219)
+- Plaque brachytherapy, proton therapy or enucleation controls the primary in more than 90%, yet 40% or more eventually develop distant metastases, most often in the liver. [[220]](#r220)
+- Class 2 gene expression profile lowered 5-year metastasis-free survival (52.1% versus 92.3% for class 1); adding PRAME status separates high risk (class 2, PRAME-positive: 44.8%) from low risk (class 1, PRAME-negative: 95.6%). [[219]](#r219)
+
+| Risk | Imaging interval | Modality |
+|---|---|---|
+| Intermediate | Every 3–6 months for 5 years, then yearly to at least 10 years from diagnosis | Contrast MRI abdomen preferred over CT or liver ultrasound; add chest CT, possibly less often |
+| High | Every 3–6 months in years 1–5, every 6–12 months in years 6–10; imaging beyond 10 years may be considered | Contrast MRI abdomen preferred over CT; CT or MRI preferred over ultrasound; add chest CT |
+| All risk groups | — | No routine PET/CT or surveillance labs; CT or MRI instead of ultrasound with hepatic steatosis or large body habitus |
+
+North American Delphi consensus 2025; no consensus was reached for low-risk patients [[219]](#r219)
+
+- Once metastases are found, median OS is about 1 year and 2-year survival only 8%. [[221]](#r221)
+- Tebentafusp, a gp100-targeting T-cell receptor fused to an anti-CD3 effector, improved 1-year OS over investigator's choice in 378 untreated HLA-A*02:01-positive patients (73% versus 59%, HR 0.51), with 6-month PFS 31% versus 19%. [[222]](#r222)
+- Final 5-year analysis: median OS 21.6 versus 16.9 months (HR 0.67) and 5-year OS 16% versus 8%, with benefit even for tumors ≥10 cm or best response of progression; undetectable baseline ctDNA or a ≥50% ctDNA fall by week 9 went with longer survival. [[223]](#r223)
+- Pooled safety (410 patients): cytokine release syndrome in 88% (grade 3–4 in 2%) and acute skin reactions in 92%, usually within 1–2 days of infusion and fading with repeated dosing; 2% stopped for toxicity. [[224]](#r224)
+- A propensity-weighted comparison favored tebentafusp over first-line nivolumab plus ipilimumab (HR 0.52; 1-year OS 73% versus 50%). [[225]](#r225)
+- French consensus 2025: workup includes liver biopsy and imaging, ctDNA and high-definition HLA typing; limited liver disease suits local therapy (surgery, isolated hepatic perfusion, chemoembolization); tebentafusp is standard for HLA-A*02:01-positive patients, while HLA-A*02:01-negative extensive disease goes to trials, percutaneous hepatic perfusion or checkpoint inhibitors. [[226]](#r226)
+- FOCUS (melphalan/hepatic delivery system 3.0 mg/kg ideal body weight every 6–8 weeks for up to six cycles; 91 treated): response 36.3%, median PFS 9 months and median OS 20.5 months, with serious thrombocytopenia in 15.8% and neutropenia in 10.5%. [[227]](#r227)
+- CHOPIN (76 patients with liver-only or liver-dominant disease): adding four doses of ipilimumab 1 mg/kg plus nivolumab 3 mg/kg to two percutaneous hepatic perfusions raised 1-year PFS from 15.8% to 54.7% (HR 0.34), with grade 3–4 treatment-related adverse events in 82% versus 41%. [[228]](#r228)
+
+### Gestational trophoblastic disease
+
+- GTD spans premalignant partial and complete mole through malignant invasive mole, choriocarcinoma, PSTT and ETT; GTN follows 13%–20% of complete and 0.5%–5% of partial moles and is detected by a plateauing or rising hCG. [[229]](#r229)
+- Mole risk doubles in teenagers and women over 35 and rises 5–7-fold after 40; p57 immunostaining separates complete mole (no maternal genome expression) from partial mole, and STR genotyping gives a precise diagnosis. [[229]](#r229)
+- Evacuation: suction curettage (7–12 cannula), ideally ultrasound-guided, with oxytocin infusion and Rh immune globulin for Rh-negative women; no routine second curettage; hysterectomy is an alternative when childbearing is complete, whereas medical induction and hysterotomy are not recommended. [[229]](#r229)
+- Prophylactic chemotherapy lowers post-molar GTN by 3%–8% but is reserved for much higher than usual risk or when hCG follow-up is not possible. [[229]](#r229)
+- Check hCG every 1–2 weeks after evacuation; after normalization, a single confirmatory test at 1 month suffices for partial mole, while complete mole needs monthly testing for 6 months; hormonal contraception is safe during follow-up. [[229]](#r229)
+- FIGO post-molar GTN: hCG plateau over four values across 3 weeks or more (days 1, 7, 14, 21), hCG rise over three consecutive weekly values across at least 2 weeks (days 1, 7, 14), or choriocarcinoma histology. [[229]](#r229)
+- Count lung metastases on chest radiograph for scoring (on CT only lesions ≥1 cm count); lung metastases ≥1 cm prompt brain MRI and pelvic and abdominal imaging, which are also needed for choriocarcinoma, PSTT or ETT. [[229]](#r229)
+- The FIGO/WHO prognostic score defines low risk as ≤6 and high risk as above 6; a score of 13 or more, usually with liver, brain or extensive metastases, is ultra-high risk. [[229]](#r229)
+- Low risk: single-agent methotrexate (e.g. 50 mg IM on days 1, 3, 5 and 7 with folinic acid 15 mg, every 2 weeks) or actinomycin-D (1.25 mg/m² pulse every 2 weeks); actinomycin-D had higher complete remission in meta-analysis (80.2% versus 65.1%) but more side effects. [[229]](#r229)
+- About 30% of low-risk patients become resistant; switching from methotrexate to actinomycin-D gives 76%–87% response, avelumab (53% complete response) is not standard salvage, and 2–3 consolidation cycles after hCG normalization reduce relapse. [[229]](#r229)
+- Score 5–6 with metastases, choriocarcinoma or pretreatment hCG ≥411 000 IU/L (≥149 000 IU/L with metastases or choriocarcinoma) predicts single-agent failure, so start multi-agent chemotherapy. [[229]](#r229)
+- High risk: multi-agent chemotherapy, most often EMA-CO; about 20% fail EMA-CO but most are salvaged, and OS now exceeds 96%. [[229]](#r229)
+- Ultra-high risk: gentle induction with etoposide 100 mg/m² and cisplatin 20 mg/m² on days 1–2 weekly for 1–3 weeks avoids early death from tumor collapse; EP/EMA or another more intensive regimen may work better than EMA-CO with liver metastases, and four consolidation cycles should be considered. [[229]](#r229)
+- Brain metastases: raise the methotrexate infusion to 1 g/m², with intrathecal methotrexate 12.5 mg in some centers; whole-brain RT is not recommended. [[229]](#r229) After failure of EP/EMA or TE/TP, PD-1 inhibitors give complete responses above 70% and are recommended before high-dose chemotherapy. [[229]](#r229)
+- PSTT and ETT are less chemosensitive: hysterectomy is primary treatment, EP-EMA or TE/TP are used in advanced stages, and an interval over 48 months from the antecedent pregnancy or stage IV disease are the strongest adverse factors. [[229]](#r229)
+- After GTN treatment, monitor hCG monthly for at least 12 months with reliable contraception. [[229]](#r229)
+
 <a id="cns"></a>
 
 ## 腦瘤 CNS tumors
@@ -1082,9 +1160,9 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Glioblastoma
 
-- WHO 2021 restricts glioblastoma to IDH-wildtype tumors; it is the most common malignant primary brain tumor. [[209]](#r209)
-- After maximal safe resection: radiotherapy with concurrent and adjuvant temozolomide; tumor-treating (alternating electric) fields are conditionally recommended (ASTRO 2025). [[210]](#r210)
-- Elderly: hypofractionated radiotherapy with temozolomide; frail: supportive and palliative care after shared discussion; re-irradiation may be considered at confirmed recurrence. [[210]](#r210)
+- WHO 2021 restricts glioblastoma to IDH-wildtype tumors; it is the most common malignant primary brain tumor. [[230]](#r230)
+- After maximal safe resection: radiotherapy with concurrent and adjuvant temozolomide; tumor-treating (alternating electric) fields are conditionally recommended (ASTRO 2025). [[231]](#r231)
+- Elderly: hypofractionated radiotherapy with temozolomide; frail: supportive and palliative care after shared discussion; re-irradiation may be considered at confirmed recurrence. [[231]](#r231)
 
 <a id="surv"></a>
 
@@ -1094,24 +1172,24 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Fertility preservation (ASCO 2025)
 
-- Discuss reproductive risk and fertility preservation at diagnosis, before cancer-directed therapy, and refer interested or uncertain patients to reproductive specialists. [[211]](#r211)
-- Males: sperm cryopreservation before treatment (testicular sperm extraction if needed); females: embryo, oocyte or ovarian tissue cryopreservation, ovarian transposition or conservative surgery. [[211]](#r211)
-- GnRH agonists should not replace established methods but may be an adjunct in breast cancer or used for menstrual suppression in oncologic emergencies. [[211]](#r211)
+- Discuss reproductive risk and fertility preservation at diagnosis, before cancer-directed therapy, and refer interested or uncertain patients to reproductive specialists. [[232]](#r232)
+- Males: sperm cryopreservation before treatment (testicular sperm extraction if needed); females: embryo, oocyte or ovarian tissue cryopreservation, ovarian transposition or conservative surgery. [[232]](#r232)
+- GnRH agonists should not replace established methods but may be an adjunct in breast cancer or used for menstrual suppression in oncologic emergencies. [[232]](#r232)
 
 ### Older adults (ASCO 2023)
 
-- Use geriatric assessment for all patients ≥65 with cancer, covering physical and cognitive function, emotional health, comorbidity, polypharmacy, nutrition and social support. [[212]](#r212)
-- Those receiving systemic therapy with GA-identified deficits should have GA-guided management in their care plan. [[212]](#r212)
+- Use geriatric assessment for all patients ≥65 with cancer, covering physical and cognitive function, emotional health, comorbidity, polypharmacy, nutrition and social support. [[233]](#r233)
+- Those receiving systemic therapy with GA-identified deficits should have GA-guided management in their care plan. [[233]](#r233)
 
 ### Cancer-related fatigue (ASCO-SIO 2024)
 
-- Recommend exercise, cognitive behavioral therapy, mindfulness programs and tai chi or qigong during treatment; exercise, CBT and mindfulness after treatment. [[213]](#r213)
-- Do not recommend L-carnitine, antidepressants, wakefulness agents or routine psychostimulants for fatigue; at end of life CBT and corticosteroids may be offered. [[213]](#r213)
+- Recommend exercise, cognitive behavioral therapy, mindfulness programs and tai chi or qigong during treatment; exercise, CBT and mindfulness after treatment. [[234]](#r234)
+- Do not recommend L-carnitine, antidepressants, wakefulness agents or routine psychostimulants for fatigue; at end of life CBT and corticosteroids may be offered. [[234]](#r234)
 
 ### Cardio-oncology
 
-- Cancer and coronary atherosclerosis share risk factors (smoking, age, obesity, hypertension, diabetes) and clonal hematopoiesis; anthracyclines, 5-FU, TKIs, androgen deprivation, checkpoint inhibitors and radiotherapy accelerate atherosclerosis (AHA 2026). [[214]](#r214)
-- Because bleeding and thrombotic risks are both high, post-PCI antithrombotic therapy should be individualized, with abbreviated dual antiplatelet therapy emphasized. [[214]](#r214)
+- Cancer and coronary atherosclerosis share risk factors (smoking, age, obesity, hypertension, diabetes) and clonal hematopoiesis; anthracyclines, 5-FU, TKIs, androgen deprivation, checkpoint inhibitors and radiotherapy accelerate atherosclerosis (AHA 2026). [[235]](#r235)
+- Because bleeding and thrombotic risks are both high, post-PCI antithrombotic therapy should be individualized, with abbreviated dual antiplatelet therapy emphasized. [[235]](#r235)
 
 <a id="emg"></a>
 
@@ -1121,34 +1199,34 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Febrile neutropenia
 
-- Give the first dose of empirical antibiotics within 1 hour of triage. [[215]](#r215)
-- Select outpatient candidates by clinical judgment or a validated tool such as the MASCC index, and observe for ≥4 hours before discharge. [[215]](#r215)
-- Outpatient regimen: oral fluoroquinolone plus amoxicillin-clavulanate (clindamycin if penicillin-allergic), unless fluoroquinolone prophylaxis was used; re-evaluate for admission if no defervescence after 2–3 days. [[215]](#r215)
+- Give the first dose of empirical antibiotics within 1 hour of triage. [[236]](#r236)
+- Select outpatient candidates by clinical judgment or a validated tool such as the MASCC index, and observe for ≥4 hours before discharge. [[236]](#r236)
+- Outpatient regimen: oral fluoroquinolone plus amoxicillin-clavulanate (clindamycin if penicillin-allergic), unless fluoroquinolone prophylaxis was used; re-evaluate for admission if no defervescence after 2–3 days. [[236]](#r236)
 
 ### Myeloid growth factors (ASCO 2026)
 
-- Primary CSF prophylaxis is warranted when febrile neutropenia risk is about 20% or higher and no equally effective regimen without CSF exists. [[216]](#r216)
-- Below 20% risk, CSF prophylaxis may be warranted for patients at high risk from age, medical history or disease characteristics. [[216]](#r216)
+- Primary CSF prophylaxis is warranted when febrile neutropenia risk is about 20% or higher and no equally effective regimen without CSF exists. [[237]](#r237)
+- Below 20% risk, CSF prophylaxis may be warranted for patients at high risk from age, medical history or disease characteristics. [[237]](#r237)
 
 ### Tumor lysis syndrome
 
-- TLS releases potassium, phosphorus and nucleic acids into the blood and can be fatal; hydration is central to prophylaxis and management. [[217]](#r217)
-- Uric acid is well controlled with current agents, so monitoring and treating hyperkalemia and hyperphosphatemia remain critical. [[217]](#r217)
+- TLS releases potassium, phosphorus and nucleic acids into the blood and can be fatal; hydration is central to prophylaxis and management. [[238]](#r238)
+- Uric acid is well controlled with current agents, so monitoring and treating hyperkalemia and hyperphosphatemia remain critical. [[238]](#r238)
 
 ### Hypercalcemia of malignancy
 
-- Treat with denosumab or an IV bisphosphonate (strong recommendation); denosumab is suggested over a bisphosphonate. [[218]](#r218)
-- Severe hypercalcemia: calcitonin plus an IV bisphosphonate or denosumab initially; refractory or recurrent on bisphosphonate: denosumab. [[218]](#r218)
-- Treating the underlying malignancy is key to control and preventing recurrence. [[218]](#r218)
+- Treat with denosumab or an IV bisphosphonate (strong recommendation); denosumab is suggested over a bisphosphonate. [[239]](#r239)
+- Severe hypercalcemia: calcitonin plus an IV bisphosphonate or denosumab initially; refractory or recurrent on bisphosphonate: denosumab. [[239]](#r239)
+- Treating the underlying malignancy is key to control and preventing recurrence. [[239]](#r239)
 
 ### Metastatic spinal cord compression
 
-- Diagnose early with history, neurologic examination and urgent imaging; urgency depends on how fast motor deficits develop. [[219]](#r219)
-- Start dexamethasone immediately in most patients, then taper; stratify to surgery (decompression with or without stabilization), radiotherapy or outpatient care with spine surgeons and radiation oncologists. [[219]](#r219)
+- Diagnose early with history, neurologic examination and urgent imaging; urgency depends on how fast motor deficits develop. [[240]](#r240)
+- Start dexamethasone immediately in most patients, then taper; stratify to surgery (decompression with or without stabilization), radiotherapy or outpatient care with spine surgeons and radiation oncologists. [[240]](#r240)
 
 ### CAR T-cell neurotoxicity beyond ICANS
 
-- EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome. [[220]](#r220)
+- EBMT 2025 addresses non-ICANS neurologic complications after CD19 and BCMA CAR T cells, including movement and neurocognitive toxicity, cranial nerve palsies, peripheral neuropathy and Guillain-Barré syndrome. [[241]](#r241)
 
 <a id="tx"></a>
 
@@ -1158,24 +1236,24 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Graft-versus-host disease (EBMT 2024)
 
-- Ruxolitinib is the new standard for steroid-refractory acute and chronic GVHD. [[221]](#r221)
-- Rabbit ATG or post-transplant cyclophosphamide is standard GVHD prophylaxis for peripheral blood stem cell transplants from unrelated donors. [[221]](#r221)
-- Belumosudil was added as an option for steroid-refractory chronic GVHD. [[221]](#r221)
+- Ruxolitinib is the new standard for steroid-refractory acute and chronic GVHD. [[242]](#r242)
+- Rabbit ATG or post-transplant cyclophosphamide is standard GVHD prophylaxis for peripheral blood stem cell transplants from unrelated donors. [[242]](#r242)
+- Belumosudil was added as an option for steroid-refractory chronic GVHD. [[242]](#r242)
 
 ### CRS and ICANS
 
-- The 2019 ASTCT consensus created uniform definitions and grading for CRS and immune effector cell-associated neurotoxicity syndrome (ICANS). [[222]](#r222)
-- ASTCT 2026 updated CRS, ICANS and IEC-associated HLH-like syndrome grading and added criteria for hematotoxicity, non-ICANS neurotoxicity, enterocolitis and on-target off-tumor toxicity. [[223]](#r223)
-- CRS management: premedication, frequent severity assessment, step-up dosing for several bispecifics, corticosteroids and tocilizumab; consider other anti-IL-6 agents, high-dose steroids or anakinra if refractory. [[224]](#r224)
-- ICANS often accompanies CRS; escalate corticosteroids, add anakinra if response is inadequate, and give anticonvulsants for seizures. [[224]](#r224)
-- CD3×CD20 bispecific toxicities differ in timing, quality and severity from CAR T-cell toxicities, so a 2024 consensus gives bispecific-specific guidance. [[225]](#r225)
+- The 2019 ASTCT consensus created uniform definitions and grading for CRS and immune effector cell-associated neurotoxicity syndrome (ICANS). [[243]](#r243)
+- ASTCT 2026 updated CRS, ICANS and IEC-associated HLH-like syndrome grading and added criteria for hematotoxicity, non-ICANS neurotoxicity, enterocolitis and on-target off-tumor toxicity. [[244]](#r244)
+- CRS management: premedication, frequent severity assessment, step-up dosing for several bispecifics, corticosteroids and tocilizumab; consider other anti-IL-6 agents, high-dose steroids or anakinra if refractory. [[245]](#r245)
+- ICANS often accompanies CRS; escalate corticosteroids, add anakinra if response is inadequate, and give anticonvulsants for seizures. [[245]](#r245)
+- CD3×CD20 bispecific toxicities differ in timing, quality and severity from CAR T-cell toxicities, so a 2024 consensus gives bispecific-specific guidance. [[246]](#r246)
 
 ### Transplant indications and infection prophylaxis
 
-- ASTCT 2020 classifies indications for transplant and immune effector cell therapy as standard of care, standard with clinical evidence, standard for rare indication, developmental, or not generally recommended. [[226]](#r226)
-- Give antibacterial and antifungal prophylaxis to patients expected to have profound, protracted neutropenia (&lt;100/µL for >7 days). [[227]](#r227)
-- HSV-seropositive patients undergoing allogeneic transplant or leukemia induction should receive acyclovir-type prophylaxis. [[227]](#r227)
-- Give Pneumocystis prophylaxis when risk exceeds 3.5% (e.g. prednisone ≥20 mg daily for ≥1 month, purine analogs) and entecavir or tenofovir when hepatitis B reactivation risk is high. [[227]](#r227)
+- ASTCT 2020 classifies indications for transplant and immune effector cell therapy as standard of care, standard with clinical evidence, standard for rare indication, developmental, or not generally recommended. [[247]](#r247)
+- Give antibacterial and antifungal prophylaxis to patients expected to have profound, protracted neutropenia (&lt;100/µL for >7 days). [[248]](#r248)
+- HSV-seropositive patients undergoing allogeneic transplant or leukemia induction should receive acyclovir-type prophylaxis. [[248]](#r248)
+- Give Pneumocystis prophylaxis when risk exceeds 3.5% (e.g. prednisone ≥20 mg daily for ≥1 month, purine analogs) and entecavir or tenofovir when hepatitis B reactivation risk is high. [[248]](#r248)
 
 <a id="irae"></a>
 
@@ -1185,10 +1263,10 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Grade-based management
 
-- Grade 1: continue the checkpoint inhibitor with close monitoring, except for some neurologic, hematologic and cardiac toxicities. [[228]](#r228)
-- Grade 2: hold for most toxicities and consider resuming when symptoms return to grade ≤1; corticosteroids may be given. [[228]](#r228)
-- Grade 3: generally hold and start high-dose corticosteroids, tapered over at least 4–6 weeks; refractory cases may need other immunosuppressants. [[228]](#r228)
-- Grade 4: usually discontinue permanently, except endocrinopathies controlled with hormone replacement. [[228]](#r228)
+- Grade 1: continue the checkpoint inhibitor with close monitoring, except for some neurologic, hematologic and cardiac toxicities. [[249]](#r249)
+- Grade 2: hold for most toxicities and consider resuming when symptoms return to grade ≤1; corticosteroids may be given. [[249]](#r249)
+- Grade 3: generally hold and start high-dose corticosteroids, tapered over at least 4–6 weeks; refractory cases may need other immunosuppressants. [[249]](#r249)
+- Grade 4: usually discontinue permanently, except endocrinopathies controlled with hormone replacement. [[249]](#r249)
 
 <a id="sup"></a>
 
@@ -1198,24 +1276,24 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 
 ### Antiemetics (ASCO 2020)
 
-- Keep dexamethasone in guideline-based antiemetic prophylaxis when checkpoint inhibitors are given with chemotherapy. [[229]](#r229)
-- Checkpoint inhibitors alone or in combination with another checkpoint inhibitor do not need routine antiemetic prophylaxis. [[229]](#r229)
-- Olanzapine may be added in hematopoietic stem cell transplantation, and a 5-mg olanzapine dose is an option in adults. [[229]](#r229)
+- Keep dexamethasone in guideline-based antiemetic prophylaxis when checkpoint inhibitors are given with chemotherapy. [[250]](#r250)
+- Checkpoint inhibitors alone or in combination with another checkpoint inhibitor do not need routine antiemetic prophylaxis. [[250]](#r250)
+- Olanzapine may be added in hematopoietic stem cell transplantation, and a 5-mg olanzapine dose is an option in adults. [[250]](#r250)
 
 ### Palliative care
 
-- Refer patients with advanced solid tumors and hematologic malignancies to interdisciplinary specialist palliative care early, alongside active treatment. [[230]](#r230)
-- Caregivers may also be referred to palliative care teams for support. [[230]](#r230)
+- Refer patients with advanced solid tumors and hematologic malignancies to interdisciplinary specialist palliative care early, alongside active treatment. [[251]](#r251)
+- Caregivers may also be referred to palliative care teams for support. [[251]](#r251)
 
 ### Pain and dyspnea
 
-- Offer opioids for moderate-to-severe cancer pain unless contraindicated, starting as needed at the lowest effective dose with early assessment and frequent titration. [[231]](#r231)
-- Dyspnea: assess, treat reversible causes and refer to palliative care; offer a fan to the face, oxygen if hypoxemic, and systemic opioids if non-drug measures are inadequate. [[232]](#r232)
+- Offer opioids for moderate-to-severe cancer pain unless contraindicated, starting as needed at the lowest effective dose with early assessment and frequent titration. [[252]](#r252)
+- Dyspnea: assess, treat reversible causes and refer to palliative care; offer a fan to the face, oxygen if hypoxemic, and systemic opioids if non-drug measures are inadequate. [[253]](#r253)
 
 ### Bone health
 
-- Discuss adjuvant bisphosphonates (oral clodronate, oral ibandronate or IV zoledronic acid) with all postmenopausal patients with early breast cancer who are candidates for adjuvant therapy; adjuvant denosumab is not recommended to prevent recurrence. [[233]](#r233)
-- MRONJ: exposed jaw bone for >8 weeks after bone-modifying or anti-angiogenic therapy without jaw irradiation or metastasis; prevent with dental assessment and avoiding elective dentoalveolar surgery during therapy. [[234]](#r234)
+- Discuss adjuvant bisphosphonates (oral clodronate, oral ibandronate or IV zoledronic acid) with all postmenopausal patients with early breast cancer who are candidates for adjuvant therapy; adjuvant denosumab is not recommended to prevent recurrence. [[254]](#r254)
+- MRONJ: exposed jaw bone for >8 weeks after bone-modifying or anti-angiogenic therapy without jaw irradiation or metastasis; prevent with dental assessment and avoiding elective dentoalveolar surgery during therapy. [[255]](#r255)
 
 <a id="refs"></a>
 
@@ -1429,29 +1507,50 @@ Adjuvant chemotherapy has not shown benefit in resected thymoma [[204]](#r204)
 206. <a id="r206"></a>[Myasthenia Gravis and Thymoma](<https://pubmed.ncbi.nlm.nih.gov/42322024/>). Claytor et al. Muscle Nerve 2026;74:1156-1173 [doi:10.1002/mus.70318](https://doi.org/10.1002/mus.70318)（核對依據：摘要）
 207. <a id="r207"></a>[Thymic epithelial tumors: a narrative review of diagnostic and therapeutic advances](<https://pubmed.ncbi.nlm.nih.gov/41969435/>). Chen et al. Transl Cancer Res 2026;15:213 [doi:10.21037/tcr-2025-2142](https://doi.org/10.21037/tcr-2025-2142)（核對依據：摘要）
 208. <a id="r208"></a>[Activity and safety of atezolizumab plus carboplatin and paclitaxel in patients with advanced or recurrent thymic carcinoma (MARBLE): a multicentre, single-arm, phase 2 trial](<https://pubmed.ncbi.nlm.nih.gov/40049197/>). Shukuya et al. Lancet Oncol 2025;26:331-342 [doi:10.1016/S1470-2045(25)00001-4](https://doi.org/10.1016/S1470-2045(25)00001-4)（核對依據：摘要）
-209. <a id="r209"></a>[Glioblastoma in adults: A Society for Neuro-Oncology (SNO) and European Society of Neuro-Oncology (EANO) consensus review on current management and future directions](<https://pubmed.ncbi.nlm.nih.gov/40827022/>). Wen et al. Neuro Oncol 2025;27:2751-2788 [doi:10.1093/neuonc/noaf177](https://doi.org/10.1093/neuonc/noaf177)（核對依據：摘要）
-210. <a id="r210"></a>[Radiation Therapy for WHO Grade 4 Adult-Type Diffuse Glioma: An ASTRO Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40578479/>). Yeboa et al. Pract Radiat Oncol 2025;15:451-471 [doi:10.1016/j.prro.2025.05.014](https://doi.org/10.1016/j.prro.2025.05.014)（核對依據：摘要）
-211. <a id="r211"></a>[Fertility Preservation in People With Cancer: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/40106739/>). Su et al. J Clin Oncol 2025;43:1488-1515 [doi:10.1200/JCO-24-02782](https://doi.org/10.1200/JCO-24-02782)（核對依據：摘要）
-212. <a id="r212"></a>[Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic Cancer Therapy: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/37459573/>). Dale et al. J Clin Oncol 2023;41:4293-4312 [doi:10.1200/JCO.23.00933](https://doi.org/10.1200/JCO.23.00933)（核對依據：摘要）
-213. <a id="r213"></a>[Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/38754041/>). Bower et al. J Clin Oncol 2024;42:2456-2487 [doi:10.1200/JCO.24.00541](https://doi.org/10.1200/JCO.24.00541)（核對依據：摘要）
-214. <a id="r214"></a>[Coronary Atherosclerosis in Patients With Cancer and Survivors: A Scientific Statement From the American Heart Association](<https://pubmed.ncbi.nlm.nih.gov/41657216/>). Zhang et al. Circulation 2026;153:e916-e933 [doi:10.1161/CIR.0000000000001391](https://doi.org/10.1161/CIR.0000000000001391)（核對依據：摘要）
-215. <a id="r215"></a>[Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: American Society of Clinical Oncology and Infectious Diseases Society of America Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/29461916/>). Taplitz et al. J Clin Oncol 2018;36:1443-1453 [doi:10.1200/JCO.2017.77.6211](https://doi.org/10.1200/JCO.2017.77.6211)（核對依據：摘要）
-216. <a id="r216"></a>[WBC Growth Factors: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/41740078/>). Gyawali et al. J Clin Oncol 2026;44:812-824 [doi:10.1200/JCO-25-02938](https://doi.org/10.1200/JCO-25-02938)（核對依據：摘要）
-217. <a id="r217"></a>[Expert consensus guidelines for the prophylaxis and management of tumor lysis syndrome in the United States: Results of a modified Delphi panel](<https://pubmed.ncbi.nlm.nih.gov/37579533/>). Perissinotti et al. Cancer Treat Rev 2023;120:102603 [doi:10.1016/j.ctrv.2023.102603](https://doi.org/10.1016/j.ctrv.2023.102603)（核對依據：摘要）
-218. <a id="r218"></a>[Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/36545746/>). El-Hajj Fuleihan et al. J Clin Endocrinol Metab 2023;108:507-528 [doi:10.1210/clinem/dgac621](https://doi.org/10.1210/clinem/dgac621)（核對依據：摘要）
-219. <a id="r219"></a>[Initial management and disposition of metastatic spinal cord compression in the emergency department: a review of the literature](<https://pubmed.ncbi.nlm.nih.gov/41033840/>). Singer et al. Ann Med 2025;57:2568117 [doi:10.1080/07853890.2025.2568117](https://doi.org/10.1080/07853890.2025.2568117)（核對依據：摘要）
-220. <a id="r220"></a>[Non-ICANS neurological complications after CAR T-cell therapies: recommendations from the EBMT Practice Harmonisation and Guidelines Committee](<https://pubmed.ncbi.nlm.nih.gov/40179916/>). Graham et al. Lancet Oncol 2025;26:e203-e213 [doi:10.1016/S1470-2045(24)00715-0](https://doi.org/10.1016/S1470-2045(24)00715-0)（核對依據：摘要）
-221. <a id="r221"></a>[Prophylaxis and management of graft-versus-host disease after stem-cell transplantation for haematological malignancies: updated consensus recommendations of the European Society for Blood and Marrow Transplantation](<https://pubmed.ncbi.nlm.nih.gov/38184001/>). Penack et al. Lancet Haematol 2024;11:e147-e159 [doi:10.1016/S2352-3026(23)00342-3](https://doi.org/10.1016/S2352-3026(23)00342-3)（核對依據：摘要）
-222. <a id="r222"></a>[ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells](<https://pubmed.ncbi.nlm.nih.gov/30592986/>). Lee et al. Biol Blood Marrow Transplant 2019;25:625-638 [doi:10.1016/j.bbmt.2018.12.758](https://doi.org/10.1016/j.bbmt.2018.12.758)（核對依據：摘要）
-223. <a id="r223"></a>[ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](<https://pubmed.ncbi.nlm.nih.gov/42711241/>). Perales et al. Transplant Cell Ther 2026;32:1189-1211 [doi:10.1016/j.jtct.2026.05.020](https://doi.org/10.1016/j.jtct.2026.05.020)（核對依據：摘要）
-224. <a id="r224"></a>[Prevention and management of adverse events during treatment with bispecific antibodies and CAR T cells in multiple myeloma: a consensus report of the European Myeloma Network](<https://pubmed.ncbi.nlm.nih.gov/37269857/>). Ludwig et al. Lancet Oncol 2023;24:e255-e269 [doi:10.1016/S1470-2045(23)00159-6](https://doi.org/10.1016/S1470-2045(23)00159-6)（核對依據：摘要）
-225. <a id="r225"></a>[Consensus recommendations on the management of toxicity associated with CD3×CD20 bispecific antibody therapy](<https://pubmed.ncbi.nlm.nih.gov/38252906/>). Crombie et al. Blood 2024;143:1565-1575 [doi:10.1182/blood.2023022432](https://doi.org/10.1182/blood.2023022432)（核對依據：摘要）
-226. <a id="r226"></a>[Indications for Hematopoietic Cell Transplantation and Immune Effector Cell Therapy: Guidelines from the American Society for Transplantation and Cellular Therapy](<https://pubmed.ncbi.nlm.nih.gov/32165328/>). Kanate et al. Biol Blood Marrow Transplant 2020;26:1247-1256 [doi:10.1016/j.bbmt.2020.03.002](https://doi.org/10.1016/j.bbmt.2020.03.002)（核對依據：摘要）
-227. <a id="r227"></a>[Antimicrobial Prophylaxis for Adult Patients With Cancer-Related Immunosuppression: ASCO and IDSA Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/30179565/>). Taplitz et al. J Clin Oncol 2018;36:3043-3054 [doi:10.1200/JCO.18.00374](https://doi.org/10.1200/JCO.18.00374)（核對依據：摘要）
-228. <a id="r228"></a>[Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/34724392/>). Schneider et al. J Clin Oncol 2021;39:4073-4126 [doi:10.1200/JCO.21.01440](https://doi.org/10.1200/JCO.21.01440)（核對依據：摘要）
-229. <a id="r229"></a>[Antiemetics: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/32658626/>). Hesketh et al. J Clin Oncol 2020;38:2782-2797 [doi:10.1200/JCO.20.01296](https://doi.org/10.1200/JCO.20.01296)（核對依據：摘要）
-230. <a id="r230"></a>[Palliative Care for Patients With Cancer: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/38748941/>). Sanders et al. J Clin Oncol 2024;42:2336-2357 [doi:10.1200/JCO.24.00542](https://doi.org/10.1200/JCO.24.00542)（核對依據：摘要）
-231. <a id="r231"></a>[Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/36469839/>). Paice et al. J Clin Oncol 2023;41:914-930 [doi:10.1200/JCO.22.02198](https://doi.org/10.1200/JCO.22.02198)（核對依據：摘要）
-232. <a id="r232"></a>[Management of Dyspnea in Advanced Cancer: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/33617290/>). Hui et al. J Clin Oncol 2021;39:1389-1411 [doi:10.1200/JCO.20.03465](https://doi.org/10.1200/JCO.20.03465)（核對依據：摘要）
-233. <a id="r233"></a>[Use of Adjuvant Bisphosphonates and Other Bone-Modifying Agents in Breast Cancer: ASCO-OH (CCO) Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/35041467/>). Eisen et al. J Clin Oncol 2022;40:787-800 [doi:10.1200/JCO.21.02647](https://doi.org/10.1200/JCO.21.02647)（核對依據：摘要）
-234. <a id="r234"></a>[Medication-Related Osteonecrosis of the Jaw: MASCC/ISOO/ASCO Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/31329513/>). Yarom et al. J Clin Oncol 2019;37:2270-2290 [doi:10.1200/JCO.19.01186](https://doi.org/10.1200/JCO.19.01186)（核對依據：摘要）
+209. <a id="r209"></a>[European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma. Part 1: Diagnostics and prevention - Update 2026](<https://pubmed.ncbi.nlm.nih.gov/42248744/>). Stratigos et al. Eur J Cancer 2026;243:116763 [doi:10.1016/j.ejca.2026.116763](https://doi.org/10.1016/j.ejca.2026.116763)（核對依據：摘要）
+210. <a id="r210"></a>[European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: Part 2. Treatment - update 2026](<https://pubmed.ncbi.nlm.nih.gov/42263355/>). Stratigos et al. Eur J Cancer 2026;243:116764 [doi:10.1016/j.ejca.2026.116764](https://doi.org/10.1016/j.ejca.2026.116764)（核對依據：摘要）
+211. <a id="r211"></a>[A phase 2 open-label study of cemiplimab in patients with advanced cutaneous squamous cell carcinoma (EMPOWER-CSCC-1): Final long-term analysis of groups 1, 2, and 3, and primary analysis of fixed-dose treatment group 6](<https://pubmed.ncbi.nlm.nih.gov/39245360/>). Hughes et al. J Am Acad Dermatol 2025;92:68-77 [doi:10.1016/j.jaad.2024.06.108](https://doi.org/10.1016/j.jaad.2024.06.108)（核對依據：摘要）
+212. <a id="r212"></a>[Neoadjuvant Cemiplimab for Stage II to IV Cutaneous Squamous-Cell Carcinoma](<https://pubmed.ncbi.nlm.nih.gov/36094839/>). Gross et al. N Engl J Med 2022;387:1557-1568 [doi:10.1056/NEJMoa2209813](https://doi.org/10.1056/NEJMoa2209813)（核對依據：摘要）
+213. <a id="r213"></a>[Neoadjuvant cemiplimab and surgery for stage II-IV cutaneous squamous-cell carcinoma: follow-up and survival outcomes of a single-arm, multicentre, phase 2 study](<https://pubmed.ncbi.nlm.nih.gov/37875144/>). Gross et al. Lancet Oncol 2023;24:1196-1205 [doi:10.1016/S1470-2045(23)00459-X](https://doi.org/10.1016/S1470-2045(23)00459-X)（核對依據：摘要）
+214. <a id="r214"></a>[Adjuvant Cemiplimab or Placebo in High-Risk Cutaneous Squamous-Cell Carcinoma](<https://pubmed.ncbi.nlm.nih.gov/40454639/>). Rischin et al. N Engl J Med 2025;393:774-785 [doi:10.1056/NEJMoa2502449](https://doi.org/10.1056/NEJMoa2502449)（核對依據：摘要）
+215. <a id="r215"></a>[Cemiplimab for Kidney Transplant Recipients With Advanced Cutaneous Squamous Cell Carcinoma](<https://pubmed.ncbi.nlm.nih.gov/38252908/>). Hanna et al. J Clin Oncol 2024;42:1021-1030 [doi:10.1200/JCO.23.01498](https://doi.org/10.1200/JCO.23.01498)（核對依據：摘要）
+216. <a id="r216"></a>[Diagnosis and treatment of Merkel cell carcinoma: European consensus-based interdisciplinary guideline - Update 2022](<https://pubmed.ncbi.nlm.nih.gov/35732101/>). Gauci et al. Eur J Cancer 2022;171:203-231 [doi:10.1016/j.ejca.2022.03.043](https://doi.org/10.1016/j.ejca.2022.03.043)（核對依據：摘要）
+217. <a id="r217"></a>[Merkel-cell carcinoma: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](<https://pubmed.ncbi.nlm.nih.gov/38796285/>). Lugowska et al. ESMO Open 2024;9:102977 [doi:10.1016/j.esmoop.2024.102977](https://doi.org/10.1016/j.esmoop.2024.102977)（核對依據：全文）
+218. <a id="r218"></a>[ESTRO guideline on radiotherapy in Merkel cell carcinoma](<https://pubmed.ncbi.nlm.nih.gov/43170117/>). McCann et al. Clin Transl Radiat Oncol 2027;62:101357 [doi:10.1016/j.ctro.2026.101357](https://doi.org/10.1016/j.ctro.2026.101357)（核對依據：全文）
+219. <a id="r219"></a>[Metastatic Uveal Melanoma Surveillance: A Delphi Panel Consensus](<https://pubmed.ncbi.nlm.nih.gov/41514630/>). Alban et al. Cancers (Basel) 2025;18:121 [doi:10.3390/cancers18010121](https://doi.org/10.3390/cancers18010121)（核對依據：全文）
+220. <a id="r220"></a>[Advances in the clinical management of uveal melanoma](<https://pubmed.ncbi.nlm.nih.gov/36600005/>). Carvajal et al. Nat Rev Clin Oncol 2023;20:99-115 [doi:10.1038/s41571-022-00714-1](https://doi.org/10.1038/s41571-022-00714-1)（核對依據：摘要）
+221. <a id="r221"></a>[Management of liver metastases from uveal melanoma](<https://pubmed.ncbi.nlm.nih.gov/40794619/>). Huibers et al. Br J Surg 2025;112:znaf130 [doi:10.1093/bjs/znaf130](https://doi.org/10.1093/bjs/znaf130)（核對依據：摘要）
+222. <a id="r222"></a>[Overall Survival Benefit with Tebentafusp in Metastatic Uveal Melanoma](<https://pubmed.ncbi.nlm.nih.gov/34551229/>). Nathan et al. N Engl J Med 2021;385:1196-1206 [doi:10.1056/NEJMoa2103485](https://doi.org/10.1056/NEJMoa2103485)（核對依據：摘要）
+223. <a id="r223"></a>[Five-year survival with tebentafusp in metastatic uveal melanoma](<https://pubmed.ncbi.nlm.nih.gov/42162665/>). Piperno-Neumann et al. Ann Oncol 2026;37:1266-1277 [doi:10.1016/j.annonc.2026.05.695](https://doi.org/10.1016/j.annonc.2026.05.695)（核對依據：摘要）
+224. <a id="r224"></a>[Incidence and Management of Adverse Events Associated with Tebentafusp Treatment in Metastatic Uveal Melanoma: Pooled Safety Analysis of 410 Patients](<https://pubmed.ncbi.nlm.nih.gov/40938927/>). Sato et al. Clin Cancer Res 2025;31:5027-5036 [doi:10.1158/1078-0432.CCR-25-1513](https://doi.org/10.1158/1078-0432.CCR-25-1513)（核對依據：摘要）
+225. <a id="r225"></a>[Overall survival from tebentafusp versus nivolumab plus ipilimumab in first-line metastatic uveal melanoma: a propensity score-weighted analysis](<https://pubmed.ncbi.nlm.nih.gov/38048850/>). Piulats et al. Ann Oncol 2024;35:317-326 [doi:10.1016/j.annonc.2023.11.013](https://doi.org/10.1016/j.annonc.2023.11.013)（核對依據：摘要）
+226. <a id="r226"></a>[Management of metastatic uveal melanoma: French expert consensus guidelines](<https://pubmed.ncbi.nlm.nih.gov/40628555/>). Rodrigues et al. Bull Cancer 2025;112:1334-1341 [doi:10.1016/j.bulcan.2025.05.011](https://doi.org/10.1016/j.bulcan.2025.05.011)（核對依據：摘要）
+227. <a id="r227"></a>[Efficacy and Safety of the Melphalan/Hepatic Delivery System in Patients with Unresectable Metastatic Uveal Melanoma: Results from an Open-Label, Single-Arm, Multicenter Phase 3 Study](<https://pubmed.ncbi.nlm.nih.gov/38704501/>). Zager et al. Ann Surg Oncol 2024;31:5340-5351 [doi:10.1245/s10434-024-15293-x](https://doi.org/10.1245/s10434-024-15293-x)（核對依據：摘要）
+228. <a id="r228"></a>[Percutaneous hepatic perfusion combined with ipilimumab and nivolumab for metastatic uveal melanoma (CHOPIN): a single-centre, open-label, randomised, phase 2 trial](<https://pubmed.ncbi.nlm.nih.gov/41785896/>). van den Hoek et al. Lancet Oncol 2026;27:372-382 [doi:10.1016/S1470-2045(25)00720-X](https://doi.org/10.1016/S1470-2045(25)00720-X)（核對依據：摘要）
+229. <a id="r229"></a>[Diagnosis and management of gestational trophoblastic disease: 2025 update](<https://pubmed.ncbi.nlm.nih.gov/40631439/>). Ngan et al. Int J Gynaecol Obstet 2025;171 Suppl 1:78-86 [doi:10.1002/ijgo.70275](https://doi.org/10.1002/ijgo.70275)（核對依據：全文）
+230. <a id="r230"></a>[Glioblastoma in adults: A Society for Neuro-Oncology (SNO) and European Society of Neuro-Oncology (EANO) consensus review on current management and future directions](<https://pubmed.ncbi.nlm.nih.gov/40827022/>). Wen et al. Neuro Oncol 2025;27:2751-2788 [doi:10.1093/neuonc/noaf177](https://doi.org/10.1093/neuonc/noaf177)（核對依據：摘要）
+231. <a id="r231"></a>[Radiation Therapy for WHO Grade 4 Adult-Type Diffuse Glioma: An ASTRO Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/40578479/>). Yeboa et al. Pract Radiat Oncol 2025;15:451-471 [doi:10.1016/j.prro.2025.05.014](https://doi.org/10.1016/j.prro.2025.05.014)（核對依據：摘要）
+232. <a id="r232"></a>[Fertility Preservation in People With Cancer: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/40106739/>). Su et al. J Clin Oncol 2025;43:1488-1515 [doi:10.1200/JCO-24-02782](https://doi.org/10.1200/JCO-24-02782)（核對依據：摘要）
+233. <a id="r233"></a>[Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic Cancer Therapy: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/37459573/>). Dale et al. J Clin Oncol 2023;41:4293-4312 [doi:10.1200/JCO.23.00933](https://doi.org/10.1200/JCO.23.00933)（核對依據：摘要）
+234. <a id="r234"></a>[Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/38754041/>). Bower et al. J Clin Oncol 2024;42:2456-2487 [doi:10.1200/JCO.24.00541](https://doi.org/10.1200/JCO.24.00541)（核對依據：摘要）
+235. <a id="r235"></a>[Coronary Atherosclerosis in Patients With Cancer and Survivors: A Scientific Statement From the American Heart Association](<https://pubmed.ncbi.nlm.nih.gov/41657216/>). Zhang et al. Circulation 2026;153:e916-e933 [doi:10.1161/CIR.0000000000001391](https://doi.org/10.1161/CIR.0000000000001391)（核對依據：摘要）
+236. <a id="r236"></a>[Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: American Society of Clinical Oncology and Infectious Diseases Society of America Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/29461916/>). Taplitz et al. J Clin Oncol 2018;36:1443-1453 [doi:10.1200/JCO.2017.77.6211](https://doi.org/10.1200/JCO.2017.77.6211)（核對依據：摘要）
+237. <a id="r237"></a>[WBC Growth Factors: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/41740078/>). Gyawali et al. J Clin Oncol 2026;44:812-824 [doi:10.1200/JCO-25-02938](https://doi.org/10.1200/JCO-25-02938)（核對依據：摘要）
+238. <a id="r238"></a>[Expert consensus guidelines for the prophylaxis and management of tumor lysis syndrome in the United States: Results of a modified Delphi panel](<https://pubmed.ncbi.nlm.nih.gov/37579533/>). Perissinotti et al. Cancer Treat Rev 2023;120:102603 [doi:10.1016/j.ctrv.2023.102603](https://doi.org/10.1016/j.ctrv.2023.102603)（核對依據：摘要）
+239. <a id="r239"></a>[Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/36545746/>). El-Hajj Fuleihan et al. J Clin Endocrinol Metab 2023;108:507-528 [doi:10.1210/clinem/dgac621](https://doi.org/10.1210/clinem/dgac621)（核對依據：摘要）
+240. <a id="r240"></a>[Initial management and disposition of metastatic spinal cord compression in the emergency department: a review of the literature](<https://pubmed.ncbi.nlm.nih.gov/41033840/>). Singer et al. Ann Med 2025;57:2568117 [doi:10.1080/07853890.2025.2568117](https://doi.org/10.1080/07853890.2025.2568117)（核對依據：摘要）
+241. <a id="r241"></a>[Non-ICANS neurological complications after CAR T-cell therapies: recommendations from the EBMT Practice Harmonisation and Guidelines Committee](<https://pubmed.ncbi.nlm.nih.gov/40179916/>). Graham et al. Lancet Oncol 2025;26:e203-e213 [doi:10.1016/S1470-2045(24)00715-0](https://doi.org/10.1016/S1470-2045(24)00715-0)（核對依據：摘要）
+242. <a id="r242"></a>[Prophylaxis and management of graft-versus-host disease after stem-cell transplantation for haematological malignancies: updated consensus recommendations of the European Society for Blood and Marrow Transplantation](<https://pubmed.ncbi.nlm.nih.gov/38184001/>). Penack et al. Lancet Haematol 2024;11:e147-e159 [doi:10.1016/S2352-3026(23)00342-3](https://doi.org/10.1016/S2352-3026(23)00342-3)（核對依據：摘要）
+243. <a id="r243"></a>[ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells](<https://pubmed.ncbi.nlm.nih.gov/30592986/>). Lee et al. Biol Blood Marrow Transplant 2019;25:625-638 [doi:10.1016/j.bbmt.2018.12.758](https://doi.org/10.1016/j.bbmt.2018.12.758)（核對依據：摘要）
+244. <a id="r244"></a>[ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](<https://pubmed.ncbi.nlm.nih.gov/42711241/>). Perales et al. Transplant Cell Ther 2026;32:1189-1211 [doi:10.1016/j.jtct.2026.05.020](https://doi.org/10.1016/j.jtct.2026.05.020)（核對依據：摘要）
+245. <a id="r245"></a>[Prevention and management of adverse events during treatment with bispecific antibodies and CAR T cells in multiple myeloma: a consensus report of the European Myeloma Network](<https://pubmed.ncbi.nlm.nih.gov/37269857/>). Ludwig et al. Lancet Oncol 2023;24:e255-e269 [doi:10.1016/S1470-2045(23)00159-6](https://doi.org/10.1016/S1470-2045(23)00159-6)（核對依據：摘要）
+246. <a id="r246"></a>[Consensus recommendations on the management of toxicity associated with CD3×CD20 bispecific antibody therapy](<https://pubmed.ncbi.nlm.nih.gov/38252906/>). Crombie et al. Blood 2024;143:1565-1575 [doi:10.1182/blood.2023022432](https://doi.org/10.1182/blood.2023022432)（核對依據：摘要）
+247. <a id="r247"></a>[Indications for Hematopoietic Cell Transplantation and Immune Effector Cell Therapy: Guidelines from the American Society for Transplantation and Cellular Therapy](<https://pubmed.ncbi.nlm.nih.gov/32165328/>). Kanate et al. Biol Blood Marrow Transplant 2020;26:1247-1256 [doi:10.1016/j.bbmt.2020.03.002](https://doi.org/10.1016/j.bbmt.2020.03.002)（核對依據：摘要）
+248. <a id="r248"></a>[Antimicrobial Prophylaxis for Adult Patients With Cancer-Related Immunosuppression: ASCO and IDSA Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/30179565/>). Taplitz et al. J Clin Oncol 2018;36:3043-3054 [doi:10.1200/JCO.18.00374](https://doi.org/10.1200/JCO.18.00374)（核對依據：摘要）
+249. <a id="r249"></a>[Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/34724392/>). Schneider et al. J Clin Oncol 2021;39:4073-4126 [doi:10.1200/JCO.21.01440](https://doi.org/10.1200/JCO.21.01440)（核對依據：摘要）
+250. <a id="r250"></a>[Antiemetics: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/32658626/>). Hesketh et al. J Clin Oncol 2020;38:2782-2797 [doi:10.1200/JCO.20.01296](https://doi.org/10.1200/JCO.20.01296)（核對依據：摘要）
+251. <a id="r251"></a>[Palliative Care for Patients With Cancer: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/38748941/>). Sanders et al. J Clin Oncol 2024;42:2336-2357 [doi:10.1200/JCO.24.00542](https://doi.org/10.1200/JCO.24.00542)（核對依據：摘要）
+252. <a id="r252"></a>[Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/36469839/>). Paice et al. J Clin Oncol 2023;41:914-930 [doi:10.1200/JCO.22.02198](https://doi.org/10.1200/JCO.22.02198)（核對依據：摘要）
+253. <a id="r253"></a>[Management of Dyspnea in Advanced Cancer: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/33617290/>). Hui et al. J Clin Oncol 2021;39:1389-1411 [doi:10.1200/JCO.20.03465](https://doi.org/10.1200/JCO.20.03465)（核對依據：摘要）
+254. <a id="r254"></a>[Use of Adjuvant Bisphosphonates and Other Bone-Modifying Agents in Breast Cancer: ASCO-OH (CCO) Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/35041467/>). Eisen et al. J Clin Oncol 2022;40:787-800 [doi:10.1200/JCO.21.02647](https://doi.org/10.1200/JCO.21.02647)（核對依據：摘要）
+255. <a id="r255"></a>[Medication-Related Osteonecrosis of the Jaw: MASCC/ISOO/ASCO Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/31329513/>). Yarom et al. J Clin Oncol 2019;37:2270-2290 [doi:10.1200/JCO.19.01186](https://doi.org/10.1200/JCO.19.01186)（核對依據：摘要）
